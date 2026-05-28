@@ -1,0 +1,278 @@
+.tabs-bar {
+  padding: 0px 0px 0 0px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  margin: 0 16px 16px;
+
+  /deep/ .el-tabs {
+    .el-tabs__nav-wrap::after {
+      height: 1px !important;
+    }
+  }
+
+  &-item {
+    cursor: pointer;
+    padding: 20px 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #525F66;
+    line-height: 16px;
+    position: relative;
+
+    &.active {
+      color: var(--fontColorTitle);
+
+      .bot-line {
+        width: 100%;
+        height: 3px;
+        background: var(--themeColor);
+        position: absolute;
+        bottom: 0px;
+        border-radius: 2px;
+      }
+    }
+
+    .value {
+      margin-left: 8px;
+      background: var(--backgroundWhole);
+      padding: 4px;
+      color: var(--fontColorSecondary);
+      border-radius: 4px;
+    }
+
+    & + .tabs-bar-item {
+      margin-left: 36px;
+    }
+  }
+}
+
+.tab-bot-content {
+  flex: 1;
+  overflow: auto;
+}
+
+.tabs-title {
+  position: sticky;
+  top: 0;
+  display: flex;
+  padding: 20px;
+  margin: 0 16px;
+  background: var(--background2ndLvContainer);
+  align-items: center;
+  border: 1px solid var(--border);
+  z-index: 999;
+
+  .normal-div {
+    flex: 1;
+    display: flex;
+    // align-items: center;
+    padding: 0 5px;
+  }
+
+  .operation-div {
+    flex: .4;
+  }
+
+  .name-div {
+    flex: 2;
+  }
+
+  .state-div {
+    flex: .8;
+  }
+}
+
+.noData {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  color: var(--fontColorDisabled);
+  margin-top: 200px;
+}
+
+.tabs-item {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-top: none;
+  overflow: hidden;
+
+  & + .tabs-item {
+    border-bottom: 1px solid var(--border);
+    // margin-top: 20px;
+  }
+
+  &.tabs-item:last-child {
+    border-bottom: 1px solid var(--border);
+  }
+
+  &-title {
+    &-left {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 16px;
+      line-height: 20px;
+      // font-weight: bold;
+      color: var(--fontColorTitle);
+      position: relative;
+
+      .group-btns {
+        position: absolute;
+        top: -10px;
+        right: 0;
+        width: 60px;
+        display: flex;
+        justify-content: space-around;
+
+        &-icon {
+          width: 16px;
+          height: 16px;
+          color: var(--fontColorTitle);
+          cursor: pointer;
+          margin-left: 10px;
+        }
+      }
+
+      .normal-div {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        padding: 0 5px;
+        overflow: hidden;
+
+        div {
+          box-sizing: border-box;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: normal;
+        }
+      }
+
+      .normal-div:first-child {
+        max-width: 223px;
+      }
+
+      .operation-div {
+        flex: .4;
+        display: flex;
+        align-items: center;
+        font-size: 14px;
+        color: var(--themeColor);
+        cursor: pointer;
+      }
+
+      .state-div {
+        flex: .8;
+      }
+
+      .name-div {
+        flex: 2;
+      }
+
+      .number {
+        color: var(--themeColor);
+      }
+
+      .divide {
+        height: 16px;
+        width: 1px;
+        background: var(--border);
+        margin: 0 16px;
+      }
+
+      .close-time {
+        margin-left: 20px;
+      }
+
+      .expland-icon {
+        width: 14px;
+        height: 14px;
+        cursor: pointer;
+        margin-right: 8px;
+        color: var(--themeColor);
+      }
+    }
+
+    &-des {
+      width: 100%;
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--fontColorSecondary);
+      line-height: 14px;
+      position: relative;
+      margin-bottom: 24px;
+
+      span {
+        // flex: 1;
+        width: 50%;
+        box-sizing: border-box;
+      }
+
+      .right-switch {
+        position: absolute;
+        right: 0px;
+        // top: 10px;
+      }
+    }
+
+    .des-names {
+      width: 400px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .device-list {
+      background: var(--background2ndLvContainer);
+      border: 1px solid var(--border);
+      padding: 16px 16px 7px 16px;
+      margin-left: 20px;
+      margin-top: 10px;
+      border-radius: 4px;
+
+      &-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 9px;
+        font-size: 14px;
+        font-weight: 400;
+        color: var(--fontColorTitle);
+        line-height: 14px;
+
+        & + .device-list-item {
+          border-top: 1px solid var(--border);
+          padding-top: 18px;
+          // padding-bottom: 9px;
+        }
+
+        .device-name-icon {
+          width: 20px;
+          height: 20px;
+          margin-right: 8px;
+        }
+
+        .device-name {
+          flex: .5;
+          display: flex;
+          align-items: center;
+        }
+
+        .device-type {
+          flex: .5;
+
+        }
+
+        .device-address {
+          flex: 2;
+        }
+      }
+    }
+  }
+}

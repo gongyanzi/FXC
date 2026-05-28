@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <g id="2023.8.11（能流图）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.600000024">
+        <g id="用能分析-能源流向图2备份" transform="translate(-1844.000000, -88.000000)">
+            <g id="下载备份" transform="translate(1844.000000, 88.000000)">
+                <rect id="矩形" x="0" y="0" width="28" height="28" rx="8"></rect>
+                <g id="printer-fill" transform="translate(5.000000, 5.000000)" fill="#829199" fill-rule="nonzero">
+                    <path d="M4.5,13.5 L13.5,13.5 L13.5,18 L4.5,18 L4.5,13.5 Z M15.3,16.2 L15.3,11.7 L2.7,11.7 L2.7,16.2 L0.9,16.2 C0.402948,16.2 0,15.79707 0,15.3 L0,6.3 C0,5.802948 0.402948,5.4 0.9,5.4 L17.1,5.4 C17.59707,5.4 18,5.802948 18,6.3 L18,15.3 C18,15.79707 17.59707,16.2 17.1,16.2 L15.3,16.2 Z M2.7,7.2 L2.7,9 L5.4,9 L5.4,7.2 L2.7,7.2 Z M4.5,0 L13.5,0 C13.99707,0 14.4,0.402948 14.4,0.9 L14.4,3.6 L3.6,3.6 L3.6,0.9 C3.6,0.402948 4.002948,0 4.5,0 Z" id="形状"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

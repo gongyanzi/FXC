@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.8.24（电力监控-控制&amp;日志）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round">
+        <g id="电力监控-定时任务" transform="translate(-494.000000, -486.000000)" stroke="#292E33" stroke-width="1.2">
+            <g id="编组-4" transform="translate(494.000000, 486.000000)">
+                <g id="编组" transform="translate(2.000000, 2.000000)">
+                    <polygon id="路径" stroke-linejoin="round" points="1 2 1 12 11 12 11 2"></polygon>
+                    <line x1="0" y1="2" x2="12" y2="2" id="路径"></line>
+                    <polyline id="路径" points="10 0 10 2 2 2 2 0"></polyline>
+                    <line x1="6" y1="2" x2="6" y2="0" id="路径"></line>
+                    <polyline id="路径" stroke-linejoin="round" points="6 9 7 7 5 7 6 5"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

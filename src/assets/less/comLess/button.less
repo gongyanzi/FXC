@@ -1,0 +1,28 @@
+.operation-button {
+  font-size: 14px;
+  line-height: 14px;
+  padding: 9px 10px;
+  border-radius: 4px;
+  display: inline-block;
+  cursor: pointer;
+
+  &.red {
+    color: var(--error);
+    background: var(--errorAlpha10Per);
+
+    &:hover {
+      color: #fff;
+      background: var(--errorHover);
+    }
+  }
+
+  &.green {
+    color: var(--decideButton);
+    background: var(--decideButtonAlpha10Per);
+
+    &:hover {
+      color: #fff;
+      background: var(--decideButton);
+    }
+  }
+}

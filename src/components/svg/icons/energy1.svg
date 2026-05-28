@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="var(--themeColorHover)" offset="0%"></stop>
+            <stop stop-color="var(--themeColor)" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="2023.8.14（综合用能）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="用能统计-综合用能" transform="translate(-452.000000, -130.000000)"
+            fill="url(#linearGradient-1)" fill-rule="nonzero" stroke="var(--themeColor)">
+            <g id="编组" transform="translate(436.000000, 122.000000)">
+                <g id="综合2备份" transform="translate(16.000000, 6.800000)">
+                    <g id="flashlight-fill" transform="translate(2.400000, -0.000000)">
+                        <path d="M10.0810641,2.0124347 C10.2701015,2.0771489 10.3,2.13421219 10.3,2.19515339 L10.3,11.3 L17.8912674,11.3 C17.942551,11.3 17.9889796,11.3207868 18.0225873,11.3543945 C18.0304678,11.362275 18.0376434,11.3708605 18.0440114,11.3800482 L9.23840712,24.310557 C9.20921599,24.352722 9.16569766,24.3790632 9.11893587,24.3875653 C9.07217407,24.3960674 9.02216882,24.3867306 8.98000386,24.3575394 C8.92989848,24.3228511 8.9,24.2657878 8.9,24.2048466 L8.9,15.1 L1.30873257,15.1 C1.25744899,15.1 1.21102041,15.0792132 1.17741274,15.0456055 C1.1695322,15.037725 1.1623566,15.0291395 1.15598865,15.0199518 L9.96159288,2.08944297 C9.99078401,2.04727801 10.0343023,2.02093684 10.0810641,2.0124347 Z" id="路径"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

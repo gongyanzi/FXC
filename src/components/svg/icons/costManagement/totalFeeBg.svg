@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="856px" height="125px" viewBox="0 0 856 125" version="1.1" xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-1">
+            <stop stop-color="var(--themeColorActive)" offset="0.0600961538%"></stop>
+            <stop stop-color="var(--themeColor)" offset="100%"></stop>
+        </linearGradient>
+        <path d="M8,0 L848,0 C852.418278,-8.11624501e-16 856,3.581722 856,8 L856,117 C856,121.418278 852.418278,125 848,125 L8,125 C3.581722,125 5.41083001e-16,121.418278 0,117 L0,8 C-1.42926142e-15,3.581722 3.581722,8.11624501e-16 8,0 Z"
+              id="path-2"></path>
+        <linearGradient x1="50%" y1="67.731399%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.2" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="67.731399%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="0409-费用总览修改" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="费用管理" transform="translate(-104.000000, -178.000000)">
+            <g id="椭圆形" transform="translate(104.000000, 178.000000)">
+                <mask id="mask-3" fill="white">
+                    <use xlink:href="#path-2"></use>
+                </mask>
+                <use id="蒙版" fill="url(#linearGradient-1)" xlink:href="#path-2"></use>
+                <circle fill="url(#linearGradient-4)" mask="url(#mask-3)" cx="601" cy="-13" r="100"></circle>
+                <circle id="椭圆形备份-3" fill="url(#linearGradient-5)" mask="url(#mask-3)"
+                        transform="translate(45.000000, 51.000000) scale(1, -1) translate(-45.000000, -51.000000) "
+                        cx="45" cy="51" r="79"></circle>
+                <circle id="椭圆形备份-2" fill="url(#linearGradient-4)" mask="url(#mask-3)"
+                        transform="translate(717.000000, 128.000000) scale(1, -1) translate(-717.000000, -128.000000) "
+                        cx="717" cy="128" r="54"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

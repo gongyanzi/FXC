@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="239px" height="36px" viewBox="0 0 239 36" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#FFDD99" offset="0%"></stop>
+            <stop stop-color="#F2A230" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="0612-丁工需求" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="电力监控-断路器备份" transform="translate(-555.000000, -650.000000)" stroke-width="2">
+            <g id="编组-7" transform="translate(452.000000, 610.000000)">
+                <g id="编组-10" transform="translate(104.000000, 0.000000)">
+                    <g id="编组-15" transform="translate(0.000000, 41.000000)">
+                        <circle id="椭圆形" stroke="#F2A230" cx="234" cy="31" r="3"></circle>
+                        <path d="M0,18 L0,8 C-5.41083001e-16,3.581722 3.581722,8.11624501e-16 8,0 L140,0 C144.418278,-8.11624501e-16 148,3.581722 148,8 L148,23 C148,27.418278 151.581722,31 156,31 L231,31 L231,31" id="路径" stroke="url(#linearGradient-1)"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

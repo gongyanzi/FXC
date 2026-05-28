@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>详情备份 4</title>
+    <g id="0901-FXC新增" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="运维管理" transform="translate(-1740, -172)" stroke="#FFFFFF" stroke-width="1.2">
+            <g id="编组-8备份" transform="translate(1724, 160)">
+                <g id="连接箭头_connection-arrow" transform="translate(17.6, 13.6)">
+                    <path d="M11.836736,1.30177515 L2.618176,1.30177515 C1.745456,1.30177515 0,1.7889304 0,3.83989388 C0,5.89086696 1.745456,6.40738986 2.618176,6.40738986 L10.238048,6.40738986 C11.110752,6.40738986 12.8,6.90857049 12.8,8.95954357 C12.8,11.0104847 11.110752,11.5224369 10.238048,11.5224369 L0.6607968,11.5224369" id="路径"></path>
+                    <polyline id="路径" points="1.2946144 10.2405907 0.0215616 11.5403681 1.2946144 12.8"></polyline>
+                    <polyline id="路径" points="10.893664 0 12.16672 1.29978385 10.893664 2.55939014"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="08-图标" transform="translate(-279.000000, -847.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="标签栏1-选中备份-10" transform="translate(279.000000, 847.000000)">
+                <g id="分支_branch-one" transform="translate(1.000000, 2.500000)">
+                    <line x1="7" y1="8.25" x2="7" y2="2.0625" id="路径"></line>
+                    <rect id="矩形" x="2.1" y="0" width="9.8" height="2.0625"></rect>
+                    <polyline id="路径" points="1.4 7.90625 3.5 5.5 10.491005 5.5 12.6 7.90625"></polyline>
+                    <rect id="矩形" x="0" y="8.25" width="2.8" height="2.75"></rect>
+                    <rect id="矩形" x="5.6" y="8.25" width="2.8" height="2.75"></rect>
+                    <rect id="矩形" x="11.2" y="8.25" width="2.8" height="2.75"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

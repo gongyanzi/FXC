@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="11.15-储能" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="储能管理-PCS备份-2" transform="translate(-1584.000000, -566.000000)" stroke-width="1.5">
+            <g id="电压偏差2" transform="translate(1584.000000, 566.000000)">
+                <g id="下载3_download-three" transform="translate(2.500000, 2.500000)" stroke="#979797">
+                    <path d="M13.75,0 L1.25,0 C0.559645833,0 0,0.559645833 0,1.25 L0,13.75 C0,14.440375 0.559645833,15 1.25,15 L13.75,15 C14.440375,15 15,14.440375 15,13.75 L15,1.25 C15,0.559645833 14.440375,0 13.75,0 Z" id="路径"></path>
+                </g>
+                <polyline id="路径" stroke="var(--themeColor)" stroke-linecap="round" points="13.0555556 10.3819444 10 13.4375 6.94444444 10.3819444"></polyline>
+                <line x1="10" y1="7.32638889" x2="10" y2="13.2465278" id="路径" stroke="var(--themeColor)" stroke-linecap="round"></line>
+            </g>
+        </g>
+    </g>
+</svg>

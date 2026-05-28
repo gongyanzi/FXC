@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.3.31（未结算）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="电能总览2-展开" transform="translate(-1335.000000, -444.000000)">
+            <g id="编组备份-4" transform="translate(1319.000000, 408.000000)">
+                <g id="频率偏差2" transform="translate(16.000000, 36.000000)">
+                    <path d="M2.2,10 L2.2,12 C2.2,12.9941125 3.00588745,13.8 4,13.8 L12,13.8 C12.9941125,13.8 13.8,12.9941125 13.8,12 L13.8,10 L15,10 L15,12 C15,13.6568542 13.6568542,15 12,15 L4,15 C2.34314575,15 1,13.6568542 1,12 L1,10 L2.2,10 Z M1,4 C1,2.34314575 2.34314575,1 4,1 L12,1 C13.6568542,1 15,2.34314575 15,4 L15,6 L13.8,6 L13.8,4 C13.8,3.00588745 12.9941125,2.2 12,2.2 L4,2.2 C3.00588745,2.2 2.2,3.00588745 2.2,4 L2.2,6 L1,6 L1,4 Z" id="形状结合" fill="#334365" fill-rule="nonzero"></path>
+                    <polyline id="路径" stroke="#334365" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="12 8 11 8 9 11 7.03895045 5 5 8 4 8"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

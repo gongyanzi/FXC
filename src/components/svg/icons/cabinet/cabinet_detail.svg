@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>切片</title>
+    <g id="0510-丁工" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="设备详细信息(断路器)备份-2" transform="translate(-1516.000000, -81.000000)" stroke-width="1.2">
+            <g id="主要按钮备份-5" transform="translate(1500.000000, 69.000000)">
+                <g id="基本信息备份" transform="translate(16.000000, 12.000000)">
+                    <g id="文档详情_doc-detail" transform="translate(2.000000, 1.500000)">
+                        <path d="M11.25,0 L0.75,0 C0.33578625,0 0,0.29101475 0,0.65 L0,12.35 C0,12.708995 0.33578625,13 0.75,13 L11.25,13 C11.664225,13 12,12.708995 12,12.35 L12,0.65 C12,0.29101475 11.664225,0 11.25,0 Z" id="路径" stroke="#6C7680"></path>
+                        <line x1="2.5" y1="8.45" x2="6.875" y2="8.45" id="路径" stroke="#00D8C3"></line>
+                        <line x1="2.5" y1="10.4" x2="4.6875" y2="10.4" id="路径" stroke="#00D8C3"></line>
+                        <rect id="矩形" stroke="#00D8C3" x="2.5" y="2.6" width="7" height="3.25"></rect>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

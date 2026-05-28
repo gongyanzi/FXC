@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="7.13（电力监控）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="电力监控-断路器备份" transform="translate(-1181.000000, -220.000000)" stroke="#29CCBE" stroke-width="1.5">
+            <g id="编组" transform="translate(956.000000, 212.000000)">
+                <g id="编组-12备份-4" transform="translate(217.000000, 0.000000)">
+                    <g id="总额定容量" transform="translate(8.000000, 8.000000)">
+                        <g id="水位线_water-level" transform="translate(5.000000, 2.000000)">
+                            <path d="M7,18.9999525 C10.8660067,18.9999525 14,15.810003 14,11.8749703 C14,5.22498694 7,0 7,0 C7,0 0,5.22498694 0,11.8749703 C0,15.810003 3.13399333,18.9999525 7,18.9999525 Z" id="路径" stroke-linecap="round"></path>
+                            <path d="M0,11.8750178 C0,15.8100505 3.13399333,19 7,19 C10.8660067,19 14,15.8100505 14,11.8750178 C14,11.8750178 9.8,13.3000142 7,11.8750178 C4.2,10.4500214 0,11.8750178 0,11.8750178 Z" id="路径"></path>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

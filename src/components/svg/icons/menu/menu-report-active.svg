@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>切片</title>
+    <defs>
+        <linearGradient x1="80.0692347%" y1="15.1313021%" x2="23.2631672%" y2="92.5773474%" id="linearGradient-1">
+            <stop stop-color="#00D8C3" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="6.16297582e-31%" id="linearGradient-2">
+            <stop stop-color="#00D8C3" stop-opacity="0.5" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-3">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.5" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="系统设置" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="系统设置-导航切图" transform="translate(-528.000000, -736.000000)">
+            <g id="导航栏-首页备份-2" transform="translate(508.000000, 88.000000)">
+                <g id="编组-23" transform="translate(0.000000, 16.000000)">
+                    <g id="编组备份" transform="translate(0.000000, 616.000000)">
+                        <g id="首页备份" transform="translate(20.000000, 16.000000)">
+                            <circle id="椭圆形" stroke="url(#linearGradient-1)" stroke-width="1.2" cx="20" cy="20" r="19.4"></circle>
+                            <g id="编组" transform="translate(7.500000, 13.750000)">
+                                <path d="M4.5,0 L15.8125,0 C18.2977814,-4.56538782e-16 20.3125,2.01471863 20.3125,4.5 L20.3125,25 L20.3125,25 L6,25 C2.6862915,25 -6.85272294e-16,22.3137085 0,19 L0,4.5 C-3.04359188e-16,2.01471863 2.01471863,3.04359188e-16 4.5,0 Z" id="矩形" fill="url(#linearGradient-2)"></path>
+                                <path d="M4.6875,7.8125 L14.0625,7.8125 M14.0625,12.5 L4.6875,12.5" id="形状" stroke="#FFFFFF" stroke-width="2.25"></path>
+                                <path d="M26.6875,15 C27.2570436,15 27.7726686,15.2308532 28.1459077,15.6040923 C28.5191468,15.9773314 28.75,16.4929564 28.75,17.0625 C28.75,17.7395908 28.5276659,18.3252991 28.1444058,18.7404976 C27.7745664,19.1411569 27.2581558,19.375 26.6875,19.375 L20.3125,19.375 C18.8454936,19.375 17.5173686,18.7803782 16.5559952,17.8190048 C15.8042561,17.0672657 15.2767617,16.091282 15.0824582,15 Z" id="矩形备份" stroke="url(#linearGradient-3)" stroke-width="1.875" fill-opacity="0.6" fill="#82FFF3" transform="translate(21.875000, 17.187500) rotate(-90.000000) translate(-21.875000, -17.187500) "></path>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

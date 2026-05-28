@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="var(--themeColorAlpha70Per)" offset="0%"></stop>
+            <stop stop-color="var(--themeColor)" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="0129-丁工" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="资产管理-资产详情" transform="translate(-950.000000, -602.000000)" fill-rule="nonzero">
+            <g id="编组-5备份-3" transform="translate(926.000000, 586.000000)">
+                <g id="电压保护" transform="translate(24.000000, 16.000000)">
+                    <g id="照明" transform="translate(4.000000, 2.000000)" fill="url(#linearGradient-1)">
+                        <path d="M7.87500001,31.5 L20.125,31.5 L20.125,35 L7.87500001,35 L7.87500001,31.5 Z M14,0 C6.30000001,0 0,6.3 0,14 C0,18.8125 2.44999999,23.1 6.12499999,25.55 L6.12499999,28 C6.12499999,28.9625 6.91249999,29.75 7.87500001,29.75 L20.125,29.75 C21.0875,29.75 21.875,28.9625 21.875,28 L21.875,25.55 C25.55,23.0125 28,18.8125 28,14 C28,6.30000004 21.7,0 14,0 L14,0 Z M16.45,18.375 L15.75,19.075 L15.75,24.5 L12.25,24.5 L12.25,19.075 L11.55,18.375 L7.17499999,14 L9.62499998,11.55 L14,15.925 L17.5,12.425 L19.95,14.875 L16.45,18.375 L16.45,18.375 Z" id="形状"></path>
+                    </g>
+                    <circle id="椭圆形" fill-opacity="0.6" fill="var(--themeColorAlpha50Per)" cx="28" cy="29" r="9"></circle>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

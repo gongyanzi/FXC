@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="7.13（电力监控）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="电力监控-断路器备份" transform="translate(-964.000000, -220.000000)" stroke="#29CCBE" stroke-width="1.5">
+            <g id="编组" transform="translate(956.000000, 212.000000)">
+                <g id="总额定容量" transform="translate(8.000000, 8.000000)">
+                    <g id="温度计_thermometer" transform="translate(7.000000, 3.000000)">
+                        <path d="M2,8.99965 L2,3 C2,1.343145 3.34315,0 5,0 C6.65685,0 8,1.343145 8,3 L8,8.99965 C9.21445,9.91185 10,11.3642 10,13 C10,15.7614 7.7614,18 5,18 C2.2386,18 0,15.7614 0,13 C0,11.3642 0.78555,9.91185 2,8.99965 Z" id="路径"></path>
+                        <line x1="5" y1="6.5" x2="5" y2="11" id="路径" stroke-linecap="round"></line>
+                        <path d="M5,15 C6.10455,15 7,14.10455 7,13 C7,11.89545 6.10455,11 5,11 C3.89545,11 3,11.89545 3,13 C3,14.10455 3.89545,15 5,15 Z" id="路径"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

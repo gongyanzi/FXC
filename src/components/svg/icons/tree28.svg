@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>空调2备份 8</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="08-图标" transform="translate(-619, -1867)">
+            <g id="顶部导航备份-3" transform="translate(80, 1781)">
+                <g id="空调2备份-8" transform="translate(540.1, 87.4)">
+                    <path d="M11.8875,0 C12.9437446,0 13.8,0.856255416 13.8,1.9125 L13.8,6.599 L12.6,6.599 L12.6,1.9125 C12.6,1.51899712 12.2810029,1.2 11.8875,1.2 L1.9125,1.2 C1.51899712,1.2 1.2,1.51899712 1.2,1.9125 L1.2,11.2875 C1.2,11.6810029 1.51899712,12 1.9125,12 L5.9,12 L5.9,13.2 L1.9125,13.2 C0.856255416,13.2 0,12.3437446 0,11.2875 L0,1.9125 C0,0.856255416 0.856255416,0 1.9125,0 L11.8875,0 Z" id="形状结合" fill="currentColor" fill-rule="nonzero"></path>
+                    <g id="编组" transform="translate(7.4, 7.6)" stroke="currentColor">
+                        <path d="M4.5,1 L4.5,3 M1.5,5 L1.5,3" id="形状" stroke-width="1.2" fill="currentColor" stroke-linecap="round"></path>
+                        <circle id="椭圆形" cx="1.5" cy="1.5" r="1"></circle>
+                        <circle id="椭圆形备份" cx="4.5" cy="4.5" r="1"></circle>
+                    </g>
+                    <polyline id="路径" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="4.9 7.1 5.9 5.1 3.9 5.1 4.9 3.1"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

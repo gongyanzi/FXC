@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="9.7-电力监控-配电室" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="电力监控-配电室" transform="translate(-629.000000, -682.000000)">
+            <g id="编组-2" transform="translate(452.000000, 682.000000)">
+                <g id="故障图标备份" transform="translate(177.000000, 0.000000)">
+                    <g id="关闭无线网络_close-wifi" transform="translate(1.000000, 3.000000)">
+                        <path d="M14,3.76932187 C11.628855,1.56234375 8.441615,0.689528125 5.425,1.15090937" id="路径" stroke="#829199" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M11.9,6.11840625 C10.95031,5.18564062 9.793525,4.58022813 8.575,4.30216875" id="路径" stroke="#829199" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M2.1,6.11840625 C2.56466,5.66204375 3.078915,5.28402188 3.625685,4.984375" id="路径" stroke="#829199" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M4.2,8.35786875 C4.70358,7.86328125 5.30901,7.529775 5.95,7.35731562" id="路径" stroke="#829199" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M7,11 C7.483245,11 7.875,10.6152406 7.875,10.140625 C7.875,9.66600938 7.483245,9.28125 7,9.28125 C6.516755,9.28125 6.125,9.66600938 6.125,10.140625 C6.125,10.6152406 6.516755,11 7,11 Z" id="路径" fill="#829199"></path>
+                        <line x1="12.6" y1="11" x2="1.4" y2="0" id="路径" stroke="#829199" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <path d="M0,3.7692875 C0.20608,3.577475 0.418327,3.39573437 0.6360935,3.2241 C0.828247,3.07260938 1.0246985,2.92899063 1.2249965,2.79320937" id="路径" stroke="#829199" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#00B9EE" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#00B9EE" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-3">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <path d="M8.03891583,3.78959292 L7.97889879,3.77320281 C8.06254459,4.20133244 8.03702553,4.64088548 7.901554,5.09169638 C7.69866175,5.76633995 7.57421697,5.76633995 7.35872272,6.50008725 C7.31414313,6.43518902 7.02870776,5.97461028 7.272399,5.0908686 C7.45969627,4.06839041 6.97782718,3.04127662 6.30866081,1.98750821 C5.66044528,0.965030019 4.70411078,0.194032455 3.80227993,3.01145887e-16 L3.75754282,3.01145887e-16 L3.7731378,0.047845887 C4.06676447,1.60821781 3.23125167,2.42126677 2.24577503,3.32901417 C1.2602984,4.23758936 0.18298466,5.28390772 0.0183709951,7.31909626 C-0.193500181,9.99631369 1.47658027,11.8795212 2.48584319,12.7480316 C2.54586023,12.7958775 2.60682242,12.8121021 2.67392809,12.8121021 C2.77946986,12.8121021 2.86138288,12.7644218 2.92218755,12.683299 C2.97853604,12.5949256 2.98445702,12.4812628 2.937625,12.3869525 C2.14039078,10.1987895 3.7731378,8.79056423 4.29234033,8.40547934 C3.86324212,11.0694522 5.97061208,13.1637445 6.44050927,12.98991 C8.37145119,12.2800028 9.61873444,10.8457851 9.92795609,8.91208285 C10.2581286,6.83848515 9.42340339,4.54535927 8.03891583,3.78959292 L8.03891583,3.78959292 Z" id="path-4"></path>
+        <filter x="0.0%" y="0.0%" width="100.0%" height="100.0%" filterUnits="objectBoundingBox" id="filter-5">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 0.5 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="首页白色站点信息" transform="translate(-1724.000000, -633.000000)">
+            <g id="能源费用占比分析" transform="translate(1496.000000, 462.000000)">
+                <g id="编组-21备份-2" transform="translate(200.000000, 161.000000)">
+                    <g id="矩形" transform="translate(28.000000, 10.000000)">
+                        <ellipse id="椭圆形备份" stroke="url(#linearGradient-1)" stroke-width="2" opacity="0.5" cx="12" cy="17" rx="8" ry="3"></ellipse>
+                        <ellipse id="椭圆形备份-2" stroke="url(#linearGradient-2)" stroke-width="0.5" opacity="0.200000003" cx="12" cy="17" rx="11.75" ry="6.75"></ellipse>
+                        <ellipse id="椭圆形" stroke="url(#linearGradient-1)" stroke-width="2" cx="12" cy="14" rx="8" ry="3"></ellipse>
+                        <g id="燃气" transform="translate(7.000000, 1.000000)" fill-rule="nonzero">
+                            <g id="路径">
+                                <use fill="url(#linearGradient-3)" xlink:href="#path-4"></use>
+                                <use fill="black" fill-opacity="1" filter="url(#filter-5)" xlink:href="#path-4"></use>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

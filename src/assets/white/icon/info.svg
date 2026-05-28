@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.3.31（未结算）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="能流图" transform="translate(-68.000000, -904.000000)">
+            <g id="icon/info-circle-fill" transform="translate(68.000000, 904.000000)">
+                <path d="M0,0 L20,0 L20,20 L0,20 Z" id="info-circle-filled-(Background)"></path>
+                <path d="M10,18.75 C14.8325,18.75 18.75,14.8325 18.75,10 C18.75,5.1675125 14.8325,1.25 10,1.25 C5.1675125,1.25 1.25,5.1675125 1.25,10 C1.25,14.8325 5.1675125,18.75 10,18.75 Z M9.249875,5 L10.7498125,5 L10.7498125,6.4999375 L9.249875,6.4999375 L9.249875,5 Z M9.382025,8.125 L9.382025,14.99975 L10.632025,14.99975 L10.632025,8.125 L9.382025,8.125 Z" id="形状" fill="#2AD7C3"></path>
+            </g>
+        </g>
+    </g>
+</svg>

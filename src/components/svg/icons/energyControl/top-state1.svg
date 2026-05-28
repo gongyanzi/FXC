@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="11.15-储能" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="储能管理-PCS备份-2" transform="translate(-572.000000, -205.000000)" stroke="currentColor" stroke-width="1.375">
+            <g id="编组备份" transform="translate(540.000000, 184.000000)">
+                <g id="充电" transform="translate(32.000000, 21.000000)">
+                    <g id="下载3_download-three" transform="translate(2.500000, 2.500000)">
+                        <path d="M10.0833333,0 L0.916666667,0 C0.410406944,0 0,0.410406944 0,0.916666667 L0,10.0833333 C0,10.5896083 0.410406944,11 0.916666667,11 L10.0833333,11 C10.5896083,11 11,10.5896083 11,10.0833333 L11,0.916666667 C11,0.410406944 10.5896083,0 10.0833333,0 Z" id="路径"></path>
+                        <polyline id="路径" stroke-linecap="round" points="7.94444444 5.80555556 5.5 8.25 3.05555556 5.80555556"></polyline>
+                        <line x1="5.5" y1="3.36111111" x2="5.5" y2="8.09722222" id="路径" stroke-linecap="round"></line>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

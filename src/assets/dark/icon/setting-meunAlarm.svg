@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="22px" height="20px" viewBox="0 0 22 20" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="icon" transform="translate(-71.000000, -706.000000)" stroke-width="2">
+            <g id="告警规则备份" transform="translate(73.000000, 707.000000)">
+                <path d="M4.10942,10 C4.10942,7.2386 6.34802,5 9.10942,5 C11.87082,5 14.10942,7.2386 14.10942,10 L14.10942,18 L4.10942,18 L4.10942,10 Z" id="路径" stroke="#fff"></path>
+                <line x1="9.10942" y1="0" x2="9.10942" y2="1.5" id="路径" stroke="#2AD7C3" stroke-linecap="square"></line>
+                <line x1="15.05532" y1="2.164115" x2="14.09112" y2="3.3132" id="路径" stroke="#2AD7C3" stroke-linecap="square"></line>
+                <line x1="18.21877" y1="7.64365" x2="16.74152" y2="7.90415" id="路径" stroke="#2AD7C3" stroke-linecap="square"></line>
+                <line x1="0" y1="7.6437" x2="1.47721" y2="7.90415" id="路径" stroke="#2AD7C3" stroke-linecap="square"></line>
+                <line x1="3.16372" y1="2.16401" x2="4.12792" y2="3.3131" id="路径" stroke="#2AD7C3" stroke-linecap="square"></line>
+                <line x1="0.10942" y1="18" x2="18.60942" y2="18" id="路径" stroke="#fff" stroke-linecap="square"></line>
+            </g>
+        </g>
+    </g>
+</svg>

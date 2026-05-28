@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="18px" viewBox="0 0 18 18" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.8.30（故障预警最新）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="告警详情-有工单-待审核-审核弹窗" transform="translate(-664.000000, -484.000000)"
+            stroke="var(--fontColorTitle)" stroke-width="1.2">
+            <g id="编组-2" transform="translate(640.000000, 395.000000)">
+                <g id="客户信息" transform="translate(24.000000, 89.000000)">
+                    <g id="评论_comment" transform="translate(2.250000, 2.250000)">
+                        <polygon id="路径" points="13.5 2.06085149e-15 -1.45316451e-12 2.06085149e-15 -1.45316451e-12 11.5714286 2.41875 11.5714286 2.41875 13.5 6.35625 11.5714286 13.5 11.5714286"></polygon>
+                        <line x1="2.8125" y1="5.20714286" x2="2.8125" y2="6.36428571" id="路径"></line>
+                        <line x1="6.75" y1="5.20714286" x2="6.75" y2="6.36428571" id="路径"></line>
+                        <line x1="10.6875" y1="5.20714286" x2="10.6875" y2="6.36428571" id="路径"></line>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

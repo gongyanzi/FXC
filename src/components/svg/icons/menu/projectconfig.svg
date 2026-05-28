@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>切片</title>
+    <defs>
+        <linearGradient x1="95.1206636%" y1="88.6847455%" x2="22.1339606%" y2="21.588272%" id="linearGradient-1">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.2" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="85.7995233%" y1="50%" x2="4.2184859%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="73.9230224%" y1="22.4279173%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.2" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="88.2041544%" y1="0%" x2="12.0317223%" y2="96.6502527%" id="linearGradient-4">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="93.7465262%" y1="35.7003697%" x2="10.4496124%" y2="67.8623437%" id="linearGradient-5">
+            <stop stop-color="#00EEE3" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="系统设置" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="系统设置-导航切图" transform="translate(-405.000000, -800.000000)">
+            <g id="导航栏-首页" transform="translate(381.000000, 88.000000)">
+                <g id="首页备份-11" transform="translate(24.000000, 712.000000)">
+                    <g id="编组" transform="translate(3.200000, 3.200000)">
+                        <path d="M10.5750776,0.72 C11.1205094,0.72 11.6425347,0.874081711 12.0891832,1.15012567 C12.5358318,1.42616963 12.9071035,1.82417584 13.1509821,2.31193313 L14.753912,5.51893456 L22,5.52 C22.79529,5.52 23.51529,5.84235498 24.0364675,6.36353247 C24.557645,6.88470996 24.88,7.60470996 24.88,8.4 L24.88,22 C24.88,22.79529 24.557645,23.51529 24.0364675,24.0364675 C23.51529,24.557645 22.79529,24.88 22,24.88 L3.6,24.88 C2.80470996,24.88 2.08470996,24.557645 1.56353247,24.0364675 C1.04235498,23.51529 0.72,22.79529 0.72,22 L0.72,3.6 C0.72,2.80470996 1.04235498,2.08470996 1.56353247,1.56353247 C2.08470996,1.04235498 2.80470996,0.72 3.6,0.72 L10.5750776,0.72 Z" id="形状结合" stroke="url(#linearGradient-2)" stroke-width="1.44" fill="url(#linearGradient-1)"></path>
+                        <path d="M4.8,8 L9.6,8" id="形状" stroke="#FFFFFF" stroke-width="1.44" opacity="0.5"></path>
+                        <g id="settings-fill" transform="translate(14.400000, 11.671512)" fill="url(#linearGradient-3)" stroke="url(#linearGradient-4)" stroke-width="1.44">
+                            <path d="M5.57636112,0.81787511 C6.08777587,0.530204313 6.71222413,0.530204313 7.22363888,0.81787511 L11.2236389,3.06787511 C11.4881355,3.21665448 11.7022258,3.43098142 11.8501919,3.6839809 C11.9981581,3.93698039 12.08,4.22865243 12.08,4.53212201 L12.08,8.92485409 C12.08,9.22832367 11.9981581,9.51999571 11.8501919,9.77299519 C11.7022258,10.0259947 11.4881355,10.2403216 11.2236389,10.389101 L7.22363888,12.639101 C6.71222413,12.9267718 6.08777587,12.9267718 5.57636112,12.639101 L1.57636112,10.389101 C1.31186445,10.2403216 1.09777417,10.0259947 0.949808061,9.77299519 C0.801841947,9.51999571 0.72,9.22832367 0.72,8.92485409 L0.72,4.53212201 C0.72,4.22865243 0.801841947,3.93698039 0.949808061,3.6839809 C1.09777417,3.43098142 1.31186445,3.21665448 1.57636112,3.06787511 Z" id="形状"></path>
+                        </g>
+                        <path d="M20.8,0 C23.4509668,0 25.6,2.1490332 25.6,4.8 C25.6,7.4509668 23.4509668,9.6 20.8,9.6 C18.1490332,9.6 16,7.4509668 16,4.8 C16,2.1490332 18.1490332,0 20.8,0 Z M20.8,1.6 C19.0326888,1.6 17.6,3.0326888 17.6,4.8 C17.6,6.5673112 19.0326888,8 20.8,8 C22.5673112,8 24,6.5673112 24,4.8 C24,3.0326888 22.5673112,1.6 20.8,1.6 Z" id="椭圆形" fill="url(#linearGradient-5)" fill-rule="nonzero"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

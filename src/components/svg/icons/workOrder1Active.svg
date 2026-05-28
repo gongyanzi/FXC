@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.8.30（故障预警最新）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="告警详情-有工单" transform="translate(-1282.000000, -152.000000)">
+            <g id="图标标签页未选中" transform="translate(1274.000000, 152.000000)">
+                <g id="数据概览备份-2" transform="translate(8.000000, 0.000000)">
+                    <path
+                        d="M12,1 C13.6568542,1 15,2.34314575 15,4 L15,8 L13.8,8 L13.8,4 C13.8,3.00588745 12.9941125,2.2 12,2.2 L4,2.2 C3.00588745,2.2 2.2,3.00588745 2.2,4 L2.2,12 C2.2,12.9941125 3.00588745,13.8 4,13.8 L8,13.8 L8,15 L4,15 C2.34314575,15 1,13.6568542 1,12 L1,4 C1,2.34314575 2.34314575,1 4,1 L12,1 Z"
+                        id="形状结合" fill="currentColor" fill-rule="nonzero"></path>
+                    <g id="文件设置_file-settings" transform="translate(9.000000, 9.500000)" stroke="currentColor" stroke-width="1.2">
+                        <circle id="椭圆形" cx="2.5" cy="2.5" r="1.5625"></circle>
+                        <line x1="2.5" y1="0" x2="2.5" y2="0.9375" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <line x1="2.5" y1="4.0625" x2="2.5" y2="5" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <line x1="4.32128125" y1="0.625" x2="3.658375" y2="1.28790625" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <line x1="1.19628125" y1="3.75" x2="0.533375" y2="4.41290625" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <line x1="0.625" y1="0.625" x2="1.28790625" y2="1.28790625" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <line x1="3.75" y1="3.75" x2="4.41290625" y2="4.41290625" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <polyline id="路径" stroke-linecap="round" stroke-linejoin="round" points="0 2.5 0.46875 2.5 0.9375 2.5"></polyline>
+                        <polyline id="路径" stroke-linecap="round" stroke-linejoin="round" points="4.0625 2.5 4.53125 2.5 5 2.5"></polyline>
+                    </g>
+                    <path d="M5,5 L11,5 M8,8 L5,8" id="形状" stroke="currentColor" stroke-width="1.2"
+                        stroke-linecap="round"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

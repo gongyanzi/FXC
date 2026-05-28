@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <g id="9.5-电能质量" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="电能质量-事件记录详情" transform="translate(-996.000000, -92.000000)" fill="var(--themeColor)" fill-rule="nonzero">
+            <g id="预警图标" transform="translate(996.000000, 92.000000)">
+                <g id="file-list-2-fill" transform="translate(4.000000, 3.000000)">
+                    <path d="M22.6666667,26 L1.33333333,26 C0.59696,26 0,25.41799 0,24.7 L0,1.3 C0,0.582036 0.59696,0 1.33333333,0 L22.6666667,0 C23.4030667,0 24,0.582036 24,1.3 L24,24.7 C24,25.41799 23.4030667,26 22.6666667,26 Z M6.66666667,6.5 L6.66666667,9.1 L17.3333333,9.1 L17.3333333,6.5 L6.66666667,6.5 Z M6.66666667,11.7 L6.66666667,14.3 L17.3333333,14.3 L17.3333333,11.7 L6.66666667,11.7 Z M6.66666667,16.9 L6.66666667,19.5 L13.3333333,19.5 L13.3333333,16.9 L6.66666667,16.9 Z" id="形状"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

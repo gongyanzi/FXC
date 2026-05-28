@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>空调2备份 6</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="08-图标" transform="translate(-494, -1867)" stroke="currentColor" stroke-width="1.2">
+            <g id="顶部导航备份-3" transform="translate(80, 1781)">
+                <g id="坐标系统_coordinate-system" transform="translate(415, 87.5)">
+                    <polygon id="路径" points="7 2.05263158 11.9 4.78947368 11.9 10.2631579 7 13 2.1 10.2631579 2.1 4.78947368"></polygon>
+                    <line x1="7" y1="0" x2="7" y2="2.05263158" id="路径" stroke-linecap="round"></line>
+                    <polyline id="路径" stroke-linecap="round" points="2.1 4.78947368 7 7.52631579 11.9 4.78947368"></polyline>
+                    <line x1="11.9" y1="10.2631579" x2="14" y2="11.2894737" id="路径" stroke-linecap="round"></line>
+                    <line x1="0" y1="11.2894737" x2="2.1" y2="10.2631579" id="路径" stroke-linecap="round"></line>
+                    <line x1="7" y1="7.52631579" x2="7" y2="13" id="路径" stroke-linecap="round"></line>
+                    <path d="M9.45,3.42105263 L11.9,4.78947368 L11.9,7.52631579 M4.55,3.42105263 L2.1,4.78947368 L2.1,7.52631579 M4.55,11.6315789 L7,13 L9.45,11.6315789" id="形状"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

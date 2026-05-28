@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.3.31（未结算）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="事件记录" transform="translate(-1777.000000, -287.000000)" stroke="#FF4D5A" stroke-width="1.5">
+            <g id="编组备份-31" transform="translate(1709.000000, 277.000000)">
+                <g id="详情备份" transform="translate(68.000000, 10.000000)">
+                    <g id="电波_waves" transform="translate(1.000000, 2.000000)">
+                        <path d="M10,-1 L2,-1 C1.447715,-1 1,-0.5970565 1,-0.1 L1,16.1 C1,16.59707 1.447715,17 2,17 L16,17 C16.5523,17 17,16.59707 17,16.1 L17,8.9" id="路径" transform="translate(9.000000, 8.000000) rotate(90.000000) translate(-9.000000, -8.000000) "></path>
+                        <polygon id="矩形" points="15 11 18 16 12 16"></polygon>
+                        <polyline id="路径" points="2.375 6.8387 4.67613636 6.8387 6.43750284 2 9.25000284 12 11.3238636 6.8387 13.625 6.8387"></polyline>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

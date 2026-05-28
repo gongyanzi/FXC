@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="130px" height="130px" viewBox="0 0 130 130" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <rect id="path-1" x="0" y="0.496183206" width="130" height="129.007634" rx="10"></rect>
+        <filter id="filter-3">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.941176 0 0 0 0 0.952941 0 0 0 0 0.964706 0 0 0 1.000000 0"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="0509" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon" transform="translate(-469.000000, -138.000000)">
+            <g id="编组-96" transform="translate(469.000000, 138.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <use id="蒙版" fill-opacity="0" fill="#D8D8D8" xlink:href="#path-1"></use>
+                <g id="编组-2">
+                    <g mask="url(#mask-2)">
+                        <g transform="translate(12.000000, -23.816794)">
+                            <path d="M71.6138535,3.78936114 L114.601411,28.4187821 C118.739221,30.7895114 121.291651,35.1935924 121.291651,39.9624317 L121.291651,89.0452018 C121.291651,93.8140412 118.739221,98.2181222 114.601411,100.588852 L71.6138535,125.218272 C67.5170088,127.565531 62.4829912,127.565531 58.3861465,125.218272 L15.3985889,100.588852 C11.2607789,98.2181222 8.70834875,93.8140412 8.70834875,89.0452018 L8.70834875,39.9624317 C8.70834875,35.1935924 11.2607789,30.7895114 15.3985889,28.4187821 L58.3861465,3.78936114 C62.4829912,1.44210263 67.5170088,1.44210263 71.6138535,3.78936114 Z" id="多边形" stroke="#17242B" stroke-width="13.3040936"></path>
+                            <g id="编组" stroke="none" stroke-width="1" fill-rule="evenodd" transform="translate(45.740741, 51.364150)" stroke-linecap="round">
+                                <polyline id="路径-11" stroke="#17242B" stroke-width="13.3040936" stroke-linejoin="round" points="0 -3.18282767e-15 19.2592593 11.4107256 38.5185185 -3.18282767e-15"></polyline>
+                                <line x1="19.2592593" y1="10.8570739" x2="19.2592593" y2="33.4464235" id="路径-12" stroke="#17242B" stroke-width="13.3040936"></line>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="6.19（单线图）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="单线图中压" transform="translate(-364.000000, -132.000000)" stroke="#F2A230" stroke-width="1.2">
+            <g id="编组备份" transform="translate(352.000000, 120.000000)">
+                <g id="编辑备份" transform="translate(12.000000, 12.000000)">
+                    <g id="图形设计_graphic-design" transform="translate(2.000000, 2.000000)">
+                        <path d="M4.30769231,8.4 C1.92861538,8.4 0,6.5196 0,4.2 C0,1.8804 1.92861538,0 4.30769231,0 C6.68676923,0 8.61538462,1.8804 8.61538462,4.2" id="路径"></path>
+                        <polygon id="路径" points="12 4.2 4 4.2 4 12 12 12"></polygon>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

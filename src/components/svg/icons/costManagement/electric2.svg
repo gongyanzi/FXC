@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>切片</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#66B3FF" offset="0%"></stop>
+            <stop stop-color="#0080FF" offset="100%"></stop>
+        </linearGradient>
+        <polygon id="path-2" points="9.27513812 18 11.1447514 12.4150943 8.4 12.4150943 11.2640884 6 14.1281768 6 12.2585635 10.1509434 15.6 10.1509434"></polygon>
+        <filter x="-6.9%" y="-4.2%" width="113.9%" height="108.3%" filterUnits="objectBoundingBox" id="filter-3">
+            <feOffset dx="0" dy="1" in="SourceAlpha" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 0.5 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="0410-基本电费/电度电费" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="基本电费" transform="translate(-1423.000000, -258.000000)" fill-rule="nonzero">
+            <g id="电压保护备份" transform="translate(1423.000000, 258.000000)">
+                <path d="M30,7.2 C32.6509668,7.2 34.8,9.3490332 34.8,12 L34.8,36 C34.8,38.6509668 32.6509668,40.8 30,40.8 L10.8,40.8 C8.1490332,40.8 6,38.6509668 6,36 L6,12 C6,9.3490332 8.1490332,7.2 10.8,7.2 L30,7.2 Z M28.3512195,13.5049682 C27.7707317,13.0622894 26.9512195,13.0963416 26.4390244,13.641177 L21.5902439,19.0895312 L17.3219512,15.2756833 C16.8439024,14.8330045 16.0926829,14.8670567 15.6146341,15.3097355 L11.1756098,19.702471 C10.9365854,19.9408365 10.8,20.2473064 10.8,20.5878286 C10.8,20.9283507 10.9707317,21.2348206 11.2097561,21.4731861 C11.7560976,21.9839693 12.6780488,21.9839693 13.1902439,21.4391339 L16.502439,18.102017 L20.7707317,21.7456038 C21.3170732,22.2223348 22.1365854,22.1542304 22.6146341,21.6434472 L28.4878049,15.07137 L28.5560976,15.0032656 C28.7268293,14.7989523 28.795122,14.4924824 28.7609756,14.2200647 C28.7268293,13.947647 28.5902439,13.6752293 28.3512195,13.5049682 Z" id="形状结合" fill="url(#linearGradient-1)"></path>
+                <g id="编组" transform="translate(21.600000, 19.200000)">
+                    <circle id="椭圆形" fill-opacity="0.6" fill="#99CCFF" cx="12" cy="12" r="12"></circle>
+                    <g id="路径">
+                        <use fill="#FFFFFF" xlink:href="#path-2"></use>
+                        <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-2"></use>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

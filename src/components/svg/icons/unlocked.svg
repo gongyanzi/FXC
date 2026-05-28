@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>切片</title>
+    <g id="6.8（智慧管理平台）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="用户管理" transform="translate(-1802.000000, -903.000000)" stroke="currentColor" stroke-width="1.27914923">
+            <g id="编辑备份" transform="translate(1802.000000, 903.000000)">
+                <g id="解锁_unlock" transform="translate(2.000000, 1.500000)">
+                    <rect id="矩形" x="0" y="5.30915203" width="12" height="7.69084797" rx="0.852766156"></rect>
+                    <path d="M2.47058098,5.29251183 L2.47058098,3.49748289 C2.46875294,1.70255084 3.85507059,0.19827691 5.67737647,0.0178880707 C6.57709338,-0.0711760285 7.43854075,0.17679594 8.12405041,0.662420083" id="路径" stroke-linecap="round"></path>
+                    <line x1="6" y1="8.08918382" x2="6" y2="10.1866878" id="路径" stroke-linecap="round"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

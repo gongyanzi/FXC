@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon" transform="translate(-939.000000, -107.000000)" stroke="currentColor">
+            <g id="良信备份-17" transform="translate(939.000000, 107.000000)">
+                <rect id="矩形" x="1.5" y="1.5" width="11" height="5" rx="2"></rect>
+                <line x1="7" y1="5" x2="7" y2="3" id="路径"></line>
+                <line x1="4" y1="5" x2="4" y2="3" id="路径"></line>
+                <path d="M11.5,6.5 L11.5,11 C11.5,11.4142136 11.3321068,11.7892136 11.0606602,12.0606602 C10.7892136,12.3321068 10.4142136,12.5 10,12.5 L10,12.5 L4,12.5 C3.58578644,12.5 3.21078644,12.3321068 2.93933983,12.0606602 C2.66789322,11.7892136 2.5,11.4142136 2.5,11 L2.5,11 L2.5,6.5 L11.5,6.5 Z" id="矩形备份"></path>
+                <line x1="10" y1="5" x2="10" y2="3" id="路径"></line>
+            </g>
+        </g>
+    </g>
+</svg>

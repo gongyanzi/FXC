@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>展开</title>
+    <g id="0703-FXC" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.5" stroke-linecap="round" stroke-linejoin="round">
+        <g id="事件管理-事件列表-详情" transform="translate(-1880, -131)" stroke="currentColor"
+            stroke-width="1.5">
+            <g id="编组" transform="translate(1120, 0)">
+                <g id="展开" transform="translate(768, 138.5) scale(1, -1) translate(-768, -138.5)translate(763, 136)">
+                    <path d="M10,0 L6.41421356,3.58578644 C5.63316498,4.36683502 4.36683502,4.36683502 3.58578644,3.58578644 L0,0 L0,0" id="路径"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon" transform="translate(-896.000000, -107.000000)" stroke="currentColor">
+            <g id="良信备份-16" transform="translate(896.000000, 106.928932)">
+                <rect id="矩形" transform="translate(7.353553, 6.717514) rotate(-315.000000) translate(-7.353553, -6.717514) " x="3.85355339" y="1.71751442" width="7" height="10" rx="2"></rect>
+                <line x1="2" y1="12.0710678" x2="3.41421356" y2="10.6568542" id="路径" stroke-linecap="round"></line>
+                <line x1="11" y1="3.07106781" x2="12.4142136" y2="1.65685425" id="路径" stroke-linecap="round"></line>
+            </g>
+        </g>
+    </g>
+</svg>

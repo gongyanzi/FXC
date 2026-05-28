@@ -1,0 +1,63 @@
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: magics-web
+  name: magics-web
+  namespace: magiclinkpower-frontend-dev
+spec:
+  ports:
+    - name: http
+      port: 80
+      protocol: TCP
+      targetPort: 80
+      nodePort: 31030 # 指定端口，暴露端口
+  selector:
+    app: magics-web
+  sessionAffinity: None
+  type: NodePort # 指定类型 NodePort暴露端口到外部，ClusterIP不暴露端口到外部，默认为ClusterIP
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+    labels:
+        app: magics-web
+    name: magics-web
+    namespace: magiclinkpower-frontend-dev
+spec:
+    progressDeadlineSeconds: 600
+    replicas: 3
+    selector:
+        matchLabels:
+            app: magics-web
+    template:
+        metadata:
+            labels:
+                app: magics-web
+        spec:
+            # 节点亲和性 节点选择器，指定pod调度到哪些节点上
+            affinity:
+              nodeAffinity:
+                requiredDuringSchedulingIgnoredDuringExecution:
+                  nodeSelectorTerms:
+                    - matchExpressions:
+                        - key: profile   # 根据自定义的label键名进行匹配
+                          operator: In     # 操作符In表示等于任意一个值
+                          values: [ "dev" ] # 与之前设置的label值相同
+            #hostNetwork: true # 与宿主机共享网络，当容器内部需要使用宿主机的网络时，可以使用该配置
+            containers:
+                - image: $REGISTRY/$DOCKERHUB_NAMESPACE/dev/$APP_NAME:SNAPSHOT-$BUILD_NUMBER
+                  imagePullPolicy: Always
+                  name: magics-web
+                  ports:
+                      - containerPort: 80
+                  terminationMessagePath: /dev/termination-log
+                  terminationMessagePolicy: File
+            restartPolicy: Always
+            terminationGracePeriodSeconds: 30
+    strategy:
+        type: RollingUpdate # 更新策略，RollingUpdate为滚动更新，Recreate为重新创建
+        rollingUpdate:
+            maxUnavailable: 25%
+            maxSurge: 25%
+    revisionHistoryLimit: 10

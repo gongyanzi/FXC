@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>详情</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="区域类型弹窗" transform="translate(-1049, -478)" fill="#00D8C3" fill-rule="nonzero">
+            <g id="编组" transform="translate(560, 306)">
+                <g id="编组-12备份-6" transform="translate(24, 152)">
+                    <g id="edit-line" transform="translate(466.6, 20.8)">
+                        <path d="M2.42788267,10.0736359 L9.64003556,2.76053034 L8.63438222,1.7407919 L1.42222222,9.0539119 L1.42222222,10.0736359 L2.42788267,10.0736359 Z M3.01698844,11.5157573 L0,11.5157573 L0,8.45651313 L8.13155556,0.211191463 C8.40931556,-0.0703971542 8.85952,-0.0703971542 9.13720889,0.211191463 L11.1485867,2.25066112 C11.4262756,2.53224974 11.4262756,2.98880373 11.1485867,3.27039235 L3.01698844,11.5157573 Z M0,12.9578786 L12.8,12.9578786 L12.8,14.4 L0,14.4 L0,12.9578786 Z" id="形状"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

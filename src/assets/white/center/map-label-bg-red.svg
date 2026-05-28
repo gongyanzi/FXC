@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="114px" height="21px" viewBox="0 0 114 21" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <linearGradient x1="100%" y1="50%" x2="-5.06539255e-14%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#F93E3A" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#F93E3A" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="20230707" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" fill-opacity="0.49571132">
+        <g id="集团首页0710" transform="translate(-774, -888)" fill="#0A0A0A" stroke="url(#linearGradient-1)" stroke-width="0.5">
+            <g id="红色框" transform="translate(774, 888)">
+                <rect id="矩形" x="0.25" y="0.25" width="113.5" height="20.5" rx="2"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

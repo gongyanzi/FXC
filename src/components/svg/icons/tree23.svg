@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="08-图标" transform="translate(-369.000000, -1729.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="顶部导航备份-3" transform="translate(80.000000, 1643.000000)">
+                <g id="空调2备份-4" transform="translate(289.000000, 86.000000)">
+                    <g id="收件箱_inbox-r" transform="translate(1.700000, 2.000000)">
+                        <path d="M1.3125,0 L11.2875,0 C12.0123737,9.32432666e-16 12.6,0.587626266 12.6,1.3125 L12.6,10.6875 C12.6,11.4123737 12.0123737,12 11.2875,12 L1.3125,12 C0.587626266,12 8.87714298e-17,11.4123737 0,10.6875 L0,1.3125 C-8.87714298e-17,0.587626266 0.587626266,-8.88874602e-17 1.3125,0 Z" id="矩形"></path>
+                        <polyline id="路径" stroke-linecap="round" points="0.3 8.02777778 3.15 8.02777778 3.85 9.47222222 8.75 9.47222222 9.45 8.02777778 12.3 8.02777778"></polyline>
+                        <line x1="3.85" y1="3.25" x2="8.75" y2="3.25" id="路径" stroke-linecap="round"></line>
+                        <line x1="7.29999512" y1="2.7605042" x2="7.29999512" y2="3.72689076" id="路径" stroke-linecap="round"></line>
+                        <line x1="7.29999512" y1="5.7605042" x2="7.29999512" y2="6.72689076" id="路径" stroke-linecap="round"></line>
+                        <line x1="3.85" y1="6.13888889" x2="8.75" y2="6.13888889" id="路径" stroke-linecap="round"></line>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

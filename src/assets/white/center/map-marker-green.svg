@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <defs>
+        <polygon id="path-1" points="0 9.7254902 7.51298702 0 15 9.7254902 7.51298702 31"></polygon>
+    </defs>
+    <g id="20230707" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="集团首页0710" transform="translate(-965.3333, -917)">
+            <g id="编组-27备份-2" transform="translate(927, 888)">
+                <g id="编组-60" transform="translate(38.3333, 29)">
+                    <g id="编组" transform="translate(7.6667, 0)">
+                        <mask id="mask-2" fill="white">
+                            <use xlink:href="#path-1"></use>
+                        </mask>
+                        <use id="蒙版" fill="#00DAC2" xlink:href="#path-1"></use>
+                        <polygon id="路径-15" fill="#00FFE6" mask="url(#mask-2)" points="7.51298702 0 9.38474027 9.7254902 0.0259740455 9.7254902"></polygon>
+                        <polygon id="路径-15" fill="#00DAC2" mask="url(#mask-2)" points="7.51298702 31 9.38474027 9.7254902 0.0259740455 9.7254902"></polygon>
+                        <polygon id="路径-15" fill="#08AD9B" mask="url(#mask-2)" points="7.51298702 31 9.38474027 9.7254902 15 9.7254902"></polygon>
+                        <polygon id="路径-15" fill="#03BDA9" mask="url(#mask-2)" points="7.51298702 0 9.38474027 9.7254902 15 9.7254902"></polygon>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

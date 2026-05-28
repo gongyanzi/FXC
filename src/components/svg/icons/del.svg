@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>详情备份</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="项目层级" transform="translate(-1796, -357)" stroke="currentColor" stroke-width="1.5">
+            <g id="编组-6备份" transform="translate(472, 337)">
+                <g id="删除_delete-one" transform="translate(1325, 21)">
+                    <polyline id="路径" stroke-linejoin="round" points="3.5 2.76315789 3.96666667 0 10.0333333 0 10.5 2.76315789"></polyline>
+                    <line x1="0" y1="2.76315789" x2="14" y2="2.76315789" id="路径" stroke-linecap="round"></line>
+                    <polygon id="路径" stroke-linecap="round" stroke-linejoin="round" points="12.0555556 2.76315789 11.2777778 14 2.72222222 14 1.94444444 2.76315789"></polygon>
+                    <line x1="5.05555556" y1="10.8421053" x2="8.94444444" y2="10.8421053" id="路径" stroke-linecap="round"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

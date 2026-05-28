@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <linearGradient x1="49.9995879%" y1="2.94106765%" x2="49.9245394%" y2="99.6383727%" id="linearGradient-1">
+            <stop stop-color="#66AFF3" stop-opacity="0.15418078" offset="0%"></stop>
+            <stop stop-color="#8BCFFF" offset="71.3857797%"></stop>
+            <stop stop-color="#FFFFFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#0E88FF" stop-opacity="0.113558683" offset="0%"></stop>
+            <stop stop-color="#19ADFF" stop-opacity="0.3" offset="100%"></stop>
+        </linearGradient>
+        <radialGradient cx="50%" cy="102.285264%" fx="50%" fy="102.285264%" r="25.1018518%" gradientTransform="translate(0.500000,1.022853),rotate(90.000000),scale(1.000000,2.327442),translate(-0.500000,-1.022853)" id="radialGradient-3">
+            <stop stop-color="#2EBAFF" stop-opacity="0.5" offset="0%"></stop>
+            <stop stop-color="#34C0FF" stop-opacity="0" offset="100%"></stop>
+        </radialGradient>
+        <radialGradient cx="50%" cy="100%" fx="50%" fy="100%" r="12.0400276%" gradientTransform="translate(0.500000,1.000000),rotate(90.000000),scale(1.000000,2.327442),translate(-0.500000,-1.000000)" id="radialGradient-4">
+            <stop stop-color="#2EBAFF" stop-opacity="0.8" offset="0%"></stop>
+            <stop stop-color="#34C0FF" stop-opacity="0" offset="100%"></stop>
+        </radialGradient>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="6.16297582e-31%" id="linearGradient-5">
+            <stop stop-color="#3ACDFF" offset="0%"></stop>
+            <stop stop-color="#77D0FF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <circle id="path-6" cx="13.6888889" cy="13.6888889" r="11.4074074"></circle>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#1CEECC" stop-opacity="0.113558683" offset="0%"></stop>
+            <stop stop-color="#1CEECC" stop-opacity="0.3" offset="100%"></stop>
+        </linearGradient>
+        <radialGradient cx="50%" cy="102.285264%" fx="50%" fy="102.285264%" r="25.1018518%" gradientTransform="translate(0.500000,1.022853),rotate(90.000000),scale(1.000000,2.327442),translate(-0.500000,-1.022853)" id="radialGradient-8">
+            <stop stop-color="#1CEECC" stop-opacity="0.5" offset="0%"></stop>
+            <stop stop-color="#1CEECC" stop-opacity="0" offset="100%"></stop>
+        </radialGradient>
+        <radialGradient cx="50%" cy="100%" fx="50%" fy="100%" r="12.0400276%" gradientTransform="translate(0.500000,1.000000),rotate(90.000000),scale(1.000000,2.327442),translate(-0.500000,-1.000000)" id="radialGradient-9">
+            <stop stop-color="#1CEECC" stop-opacity="0.8" offset="0%"></stop>
+            <stop stop-color="#1CEECC" stop-opacity="0" offset="100%"></stop>
+        </radialGradient>
+        <linearGradient x1="90.2776841%" y1="0%" x2="-12.2467214%" y2="100%" id="linearGradient-10">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#9AF3E5" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-2" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="集团首页2" transform="translate(-341.000000, -315.000000)">
+            <g id="框1" transform="translate(60.000000, 86.000000)">
+                <g id="图标-圆2" transform="translate(281.000000, 229.000000)">
+                    <g id="ico_企业">
+                        <circle id="椭圆形" stroke="url(#linearGradient-1)" stroke-width="0.77" cx="13.6888889" cy="13.6888889" r="13.3038889"></circle>
+                        <g id="椭圆形">
+                            <use fill="url(#linearGradient-7)" xlink:href="#path-6"></use>
+                            <use fill="url(#radialGradient-8)" xlink:href="#path-6"></use>
+                            <circle stroke="url(#linearGradient-5)" stroke-width="0.77" stroke-linejoin="square" fill="url(#radialGradient-9)" cx="13.6888889" cy="13.6888889" r="11.0224074"></circle>
+                        </g>
+                    </g>
+                    <path d="M11.7533823,9.96153777 L17.7493941,9.96153777 C18.0531507,9.96153777 18.2993941,10.2077812 18.2993941,10.5115378 L18.2993941,16.5075496 C18.2993941,16.8113062 18.0531507,17.0575496 17.7493941,17.0575496 C17.6035251,17.0575496 17.4636304,16.9996033 17.3604854,16.8964583 L16.0953613,15.6313342 C15.8805729,15.4165458 15.5323322,15.4165458 15.3175438,15.6313342 L12.5441472,18.4047308 C12.1145705,18.8343075 11.418089,18.8343075 10.9885123,18.4047308 L9.85620111,17.2724196 C9.42662439,16.8428429 9.42662439,16.1463614 9.85620111,15.7167847 L12.6295977,12.9433881 C12.8443861,12.7285997 12.8443861,12.380359 12.6295977,12.1655706 L11.3644736,10.9004465 C11.1496852,10.6856581 11.1496852,10.3374174 11.3644736,10.122629 C11.4676186,10.019484 11.6075133,9.96153777 11.7533823,9.96153777 Z" id="矩形" fill="url(#linearGradient-10)" transform="translate(13.688889, 14.572043) rotate(-45.000000) translate(-13.688889, -14.572043) "></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

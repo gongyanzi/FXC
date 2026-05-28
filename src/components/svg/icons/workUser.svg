@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>用户</title>
+    <g id="0901-FXC新增" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="工单详情" transform="translate(-1554, -478)" stroke="currentColor" stroke-width="1.2">
+            <g id="编组-10" transform="translate(1528, 229)">
+                <g id="编组-10备份-7" transform="translate(4, 225)">
+                    <g id="用户" transform="translate(24, 25)">
+                        <circle id="椭圆形" cx="6" cy="4" r="4"></circle>
+                        <path d="M12,14 C12,10.6862915 9.3137085,8 6,8 C2.6862915,8 0,10.6862915 0,14" id="路径"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

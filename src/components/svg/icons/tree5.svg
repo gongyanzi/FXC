@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="资产信息-黑" transform="translate(-100.000000, -339.000000)" stroke="currentColor">
+            <g id="良信备份-3" transform="translate(100.000000, 339.000000)">
+                <polygon id="路径" points="2 7 2 13 12 13 12 7"></polygon>
+                <line x1="8.2" y1="9.11947013" x2="9.4" y2="9.11947013" id="路径"></line>
+                <polygon id="路径备份" points="2 1 2 7 12 7 12 1"></polygon>
+                <line x1="4.2" y1="4.92466494" x2="5.4" y2="4.92466494" id="路径"></line>
+                <line x1="4.2" y1="3.11947013" x2="5.4" y2="3.11947013" id="路径"></line>
+                <line x1="8.2" y1="10.9246649" x2="9.4" y2="10.9246649" id="路径"></line>
+            </g>
+        </g>
+    </g>
+</svg>

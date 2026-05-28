@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.5.7" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="系统报表" transform="translate(-40.000000, -390.000000)" stroke="#334365" stroke-width="1.2">
+            <g id="电压偏差备份-2" transform="translate(40.000000, 390.000000)">
+                <path d="M8,0.790571809 L14.9142323,6.72281234 L12.2663565,14.872136 L3.7336435,14.872136 L1.08576775,6.72281234 L8,0.790571809 Z" id="多边形"></path>
+                <path d="M8,3.9627164 L10.8084781,7.48677788 L9.31542511,9.00967505 L5.72173106,11.457382 L5.0309411,7.68827366 L8,3.9627164 Z" id="多边形"></path>
+            </g>
+        </g>
+    </g>
+</svg>

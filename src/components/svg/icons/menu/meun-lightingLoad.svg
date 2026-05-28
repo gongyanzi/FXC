@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="08-图标" transform="translate(-120.000000, -903.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="标签栏1-选中备份-17" transform="translate(120.000000, 903.000000)">
+                <g id="提示_tips" transform="translate(2.500000, 1.000000)">
+                    <path d="M11,5.6 C11,7.982695 9.5385125,10.01784 7.47845313,10.82676 L5.5,10.82676 L3.52154687,10.82676 C1.4614875,10.01784 0,7.982695 0,5.6 C0,2.50719 2.46241875,0 5.5,0 C8.53758125,0 11,2.50719 11,5.6 Z" id="路径"></path>
+                    <path d="M7.47852188,10.82676 L7.24508125,13.679085 C7.23023125,13.86049 7.08128438,14 6.9025,14 L4.09760313,14 C3.91881875,14 3.76987188,13.86049 3.75505625,13.679085 L3.52158125,10.82676" id="路径"></path>
+                    <polyline id="路径" points="3.4375 4.55 3.4375 6.65 5.5 5.6 7.5625 6.65 7.5625 4.55"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="逆变器详情-白" transform="translate(-814.000000, -432.000000)">
+            <g id="编组-10" transform="translate(376.000000, 146.000000)">
+                <g id="编组-30" transform="translate(414.000000, 114.000000)">
+                    <g id="电压保护" transform="translate(24.000000, 172.000000)">
+                        <g id="编组-2" fill="#2AD7C3">
+                            <rect id="矩形" opacity="0.100000001" x="0" y="0" width="40" height="40" rx="8"></rect>
+                            <circle id="椭圆形" cx="20" cy="20" r="10"></circle>
+                        </g>
+                        <polyline id="路径" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="13.75 20 16.2667758 20 18.7879033 23.75 21.2604499 16.25 23.7870147 20 26.25 20"></polyline>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

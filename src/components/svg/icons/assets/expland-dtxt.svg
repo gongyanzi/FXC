@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="08-图标" transform="translate(-610.000000, -3476.000000)">
+            <g id="配电系统备份-4" transform="translate(610.000000, 3476.000000)">
+                <g id="电梯_elevator" transform="translate(1.000000, 2.000000)">
+                    <polygon id="路径" points="13.3 11.8285714 13.3 0.171428571 0.7 0.171428571 0.7 11.8285714"></polygon>
+                    <path d="M13.3,0.171428571 L13.3,11.8285714 M13.3,0.171428571 L0,0.171428571 L0.7,0.171428571 L0.7,11.8285714 M13.3,0.171428571 L14,0.171428571 M13.3,11.8285714 L14,11.8285714 M13.3,11.8285714 L0.7,11.8285714 M0.7,11.8285714 L0,11.8285714" id="形状" stroke="var(--fontColorTitle)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <line x1="7" y1="0.171428571" x2="7" y2="11.8285714" id="路径" stroke="var(--fontColorTitle)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></line>
+                    <line x1="10.15" y1="4.62857143" x2="10.15" y2="7.37142857" id="路径" stroke="var(--fontColorTitle)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></line>
+                    <polyline id="路径" stroke="var(--fontColorTitle)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="9.1 5.65714286 10.15 4.62857143 11.2 5.65714286"></polyline>
+                    <line x1="3.85" y1="7.37142857" x2="3.85" y2="4.62857143" id="路径" stroke="var(--fontColorTitle)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></line>
+                    <polyline id="路径" stroke="var(--fontColorTitle)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="2.8 6.34285714 3.85 7.37142857 4.9 6.34285714"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: 'myFont';
+  src: url('../../../font/myFont.TTF');
+}
+
+//html中的代码中加一个h1或者其他的，里面写你自己想要的特殊文字
+html,
+body,
+#app,
+.wrapper {
+  min-width: 1520px;
+  height: 100%;
+  //min-height:800px;
+  overflow: auto;
+  margin: 0;
+  padding: 0;
+  font-family: 'PingFang SC', 'Microsoft YaHei Regular', 'Microsoft YaHei', arial, sans-serif !important;
+  position: relative;
+  font-size: 1.3rem;
+}
+
+iframe {
+  border: none !important;
+}
+
+//html {
+//
+//  filter: grayscale(100%);
+//
+//  -webkit-filter: grayscale(100%);
+//
+//  -moz-filter: grayscale(100%);
+//
+//  -ms-filter: grayscale(100%);
+//
+//  -o-filter: grayscale(100%);
+//
+//  filter:progid:DXImageTransform.Microsoft.BasicImage(grayscale=1);
+//
+//  -webkit-filter: grayscale(1);
+//
+//}
+div {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'PingFang SC', 'Microsoft YaHei Regular', 'Microsoft YaHei', arial, sans-serif !important;
+}
+
+a {
+  text-decoration: none
+}
+
+input:focus {
+  outline-color: none !important;
+}
+
+
+
+.content {
+  width: 100%;
+  height: 90%;
+  padding: 10px 0 0 0px;
+  // padding: 5px;
+
+}
+
+
+/*滚动条样式*/
+.el-drawer::-webkit-scrollbar {
+  /*滚动条整体样式*/
+  width: 4px;
+  /*高宽分别对应横竖滚动条的尺寸*/
+  height: 4px;
+}
+
+.el-drawer::-webkit-scrollbar-thumb {
+  /*滚动条里面小方块*/
+  border-radius: 8px;
+  -webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.el-drawer::-webkit-scrollbar-track {
+  /*滚动条里面轨道*/
+  -webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+div {
+  box-sizing: border-box;
+}
+
+//dawer弹窗
+.dialog-footer {
+  text-align: right;
+}
+
+.demo-drawer__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  // position: absolute;
+  width: 140px;
+  margin: auto;
+  margin-top: 50px;
+
+  .button {
+    width: 60px;
+  }
+}
+
+.el-form--inline {
+  .el-select {
+    width: 200px !important;
+  }
+}
+
+
+// .el-form-item--small {
+//   width: 200px !important;
+// }
+
+// .el-input {
+//   width: 200px !important;
+// }
+
+.el-pagination .el-input {
+  width: 100px !important;
+}
+
+.demo-drawer__footer .el-form-item {
+  margin-bottom: 20px !important;
+}
+
+.el-cascader-menu__wrap {
+  height: 134px !important;
+}
+
+.el-cascader-menu {
+  min-height: 104px !important;
+}
+
+.el-table__empty-text {
+  padding-top: 70px;
+  line-height: 70px !important;
+  background: url('../../white/center/tableBg.png') no-repeat;
+  background-position: 50% 24%;
+  color: #C0C4CC !important;
+}
+
+
+.el-dialog__headerbtn {
+  top: 20px !important;
+}
+
+.el-dialog__title {
+  font-size: 1.4rem !important;
+}
+
+.el-dialog {
+  border-radius: 24px !important;
+}
+
+.el-pagination {
+  text-align: right;
+}
+
+#delsits .el-dialog {
+  z-index: 1000000 !important;
+}
+
+
+
+///////////////////////////////////////homecenterset
+
+.scrollWarrphome::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+/*正常情况下滑块的样式*/
+.scrollWarrphome::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  -webkit-box-shadow: inset1px1px0rgba(0, 0, 0, 0.1);
+}
+
+/*鼠标悬浮在该类指向的控件上时滑块的样式*/
+.scrollWarrphome:hover::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  -webkit-box-shadow: inset1px1px0rgba(0, 0, 0, 0.1);
+}
+
+/*鼠标悬浮在滑块上时滑块的样式*/
+.scrollWarrphome::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+  -webkit-box-shadow: inset1px1px0rgba(0, 0, 0, 0.1);
+}
+
+/*正常时候的主干部分*/
+.scrollWarrphome::-webkit-scrollbar-track {
+  border-radius: 10px;
+  -webkit-box-shadow: inset006pxrgba(0, 0, 0, 0);
+  background-color: #DDE1E7;
+}
+
+/*鼠标悬浮在滚动条上的主干部分*/
+.scrollWarrphome::-webkit-scrollbar-track:hover {
+  -webkit-box-shadow: inset006pxrgba(0, 0, 0, 0.4);
+  background-color: #DDE1E7;
+}
+
+.contents {
+  height: 100%;
+}
+
+.scrollWarrp2::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+/*正常情况下滑块的样式*/
+.scrollWarrp2::-webkit-scrollbar-thumb {
+  background-color: #ddd;
+  border-radius: 10px;
+  -webkit-box-shadow: inset1px1px0rgba(0, 0, 0, 0.1);
+}
+
+/*鼠标悬浮在该类指向的控件上时滑块的样式*/
+.scrollWarrp2:hover::-webkit-scrollbar-thumb {
+  background-color: #ddd;
+  border-radius: 10px;
+  -webkit-box-shadow: inset1px1px0rgba(0, 0, 0, 0.1);
+}
+
+/*鼠标悬浮在滑块上时滑块的样式*/
+.scrollWarrp2::-webkit-scrollbar-thumb:hover {
+  background-color: #ddd;
+  -webkit-box-shadow: inset1px1px0rgba(0, 0, 0, 0.1);
+}
+
+/*正常时候的主干部分*/
+.scrollWarrp2::-webkit-scrollbar-track {
+  border-radius: 10px;
+  -webkit-box-shadow: inset006pxrgba(0, 0, 0, 0);
+  // background-color: #ddd;
+}
+
+/*鼠标悬浮在滚动条上的主干部分*/
+.scrollWarrp2::-webkit-scrollbar-track:hover {
+  -webkit-box-shadow: inset006pxrgba(0, 0, 0, 0.4);
+  // background-color: #ddd;
+}
+
+.routerBox {
+  height: 100%;
+  width: 100%;
+}
+
+.router-con {
+  height: 100%;
+  width: 100%;
+  padding: 16px;
+  background: var(--background1stLvContainer);
+  // border: 1px solid var(--border);
+  margin: 0 20px 0 0 !important;
+}
+
+.fathermax-h {
+  max-height: 500px !important;
+  overflow: auto !important;
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="80px" height="80px" viewBox="0 0 80 80" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="80" height="80"></rect>
+        <circle id="path-3" cx="40" cy="40" r="24"></circle>
+        <filter x="-12.5%" y="-12.5%" width="125.0%" height="125.0%" filterUnits="objectBoundingBox" id="filter-4">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0.847058824   0 0 0 0 0.764705882  0 0 0 1 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#EFF0F0" offset="0%"></stop>
+            <stop stop-color="#CDD0D0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-6">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.8" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="9.20-陈伟" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="陈伟备份-2" transform="translate(-812.000000, -311.000000)">
+            <g id="编组-4" transform="translate(812.000000, 311.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="矩形"></g>
+                <path d="M76,40 C76,20.117749 59.882251,4 40,4 C20.117749,4 4,20.117749 4,40 C4,59.882251 20.117749,76 40,76" id="路径" stroke="#E6EDF0" stroke-width="4" stroke-linecap="round" mask="url(#mask-2)" transform="translate(40.000000, 40.000000) rotate(-315.000000) translate(-40.000000, -40.000000) "></path>
+                <g id="椭圆形" mask="url(#mask-2)">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-4)" xlink:href="#path-3"></use>
+                    <use fill="#00D8C3" fill-rule="evenodd" xlink:href="#path-3"></use>
+                </g>
+                <circle id="椭圆形" stroke="url(#linearGradient-6)" fill="url(#linearGradient-5)" mask="url(#mask-2)" cx="40" cy="40" r="21.5"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

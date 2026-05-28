@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="round">
+        <g id="后台配置-白" transform="translate(-40.000000, -768.000000)" stroke-width="2.16216216">
+            <g id="权限管理备份" transform="translate(42.000000, 770.000000)">
+                <circle id="椭圆形" stroke="#334365" cx="10.8108108" cy="3.78378378" r="3.78378378"></circle>
+                <path d="M0,20 C0,15.2234595 4.35616216,11.3513514 9.72972973,11.3513514" id="路径" stroke="#334365"></path>
+                <rect id="矩形" stroke="#2AD7C3" x="12.4324324" y="14.5945946" width="7.56756757" height="5.40540541"></rect>
+                <path d="M17.8378378,14.5945946 L17.8378378,12.972973 C17.8378378,12.0773514 17.1118378,11.3513514 16.2162162,11.3513514 C15.3205946,11.3513514 14.5945946,12.0773514 14.5945946,12.972973 L14.5945946,14.5945946" id="路径" stroke="#2AD7C3"></path>
+            </g>
+        </g>
+    </g>
+</svg>

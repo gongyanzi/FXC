@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="18px" viewBox="0 0 18 18" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="10-18-有序用电" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="负载调控" transform="translate(-104.000000, -170.000000)" stroke="currentColor" stroke-width="1.5">
+            <g id="客户信息备份" transform="translate(104.000000, 170.000000)">
+                <g id="配置_config" transform="translate(1.000000, 1.000000)">
+                    <polygon id="路径" points="8 0 5.6 2.4 2.4 2.4 2.4 5.6 0 8 2.4 10.4 2.4 13.6 5.6 13.6 8 16 10.4 13.6 13.6 13.6 13.6 10.4 16 8 13.6 5.6 13.6 2.4 10.4 2.4"></polygon>
+                    <path d="M8,10.4 C9.32548,10.4 10.4,9.32548 10.4,8 C10.4,6.67452 9.32548,5.6 8,5.6 C6.67452,5.6 5.6,6.67452 5.6,8 C5.6,9.32548 6.67452,10.4 8,10.4 Z" id="路径"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

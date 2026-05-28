@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round">
+        <g id="资产信息-白" transform="translate(-137.000000, -909.000000)" stroke="currentColor">
+            <g id="编组-6" transform="translate(10.000000, 107.000000)">
+                <g id="良信备份-19" transform="translate(127.000000, 802.000000)">
+                    <path d="M2,3 L2,7 C2,9.76142375 4.23857625,12 7,12 C9.76142375,12 12,9.76142375 12,7 L12,3 L12,3 L2,3 Z" id="路径" stroke-linejoin="round"></path>
+                    <polyline id="路径" points="11 1 11 3 3 3 3 1"></polyline>
+                    <line x1="7" y1="13" x2="7" y2="12" id="路径"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

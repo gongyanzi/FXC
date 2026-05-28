@@ -1,0 +1,22 @@
+.stepsBox {
+  height: 100%;
+}
+.title {
+  padding:  24px 24px 0 24px;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: var(--fontColorTitle);
+  display: flex;
+  align-items: center;
+  position: relative;
+  &::after{
+    content: "";
+    width: 3px;
+    height: 18px;
+    border-radius: 4px;
+    background: var(--decideButton);
+    position: absolute;
+    left: 15px;
+    top: 27px;
+  }
+}

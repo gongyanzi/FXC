@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="08-图标" transform="translate(-1232.000000, -847.000000)" stroke="currentColor">
+            <g id="数据概览" transform="translate(1232.000000, 847.000000)">
+                <path d="M14,7.1 L14,12 C14,13.1045695 13.1045695,14 12,14 L7.11764706,14 M2.11764706,9 L2.11764706,4.1 C2.11764706,2.9954305 3.01307756,2.1 4.11764706,2.1 L9,2.1" id="形状" stroke-width="1.27941176"></path>
+                <polyline id="路径-5" stroke-width="1.2" points="2.38278967 13.8395799 6.10521586 7.41096777 9.71020711 9 13.5680655 2.32230901"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>

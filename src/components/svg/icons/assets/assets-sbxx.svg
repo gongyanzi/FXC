@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="0129-丁工" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="资产管理-资产详情" transform="translate(-436.000000, -1002.000000)" stroke="var(--fontColorTitle)">
+            <g id="配电系统备份-2" transform="translate(436.000000, 1002.000000)">
+                <polygon id="路径" points="2.28571429 8 2.28571429 14.8571429 13.7142857 14.8571429 13.7142857 8"></polygon>
+                <line x1="9.37142857" y1="10.4222516" x2="10.7428571" y2="10.4222516" id="路径"></line>
+                <polygon id="路径备份" points="2.28571429 1.14285714 2.28571429 8 13.7142857 8 13.7142857 1.14285714"></polygon>
+                <line x1="4.8" y1="5.6281885" x2="6.17142857" y2="5.6281885" id="路径"></line>
+                <line x1="4.8" y1="3.56510872" x2="6.17142857" y2="3.56510872" id="路径"></line>
+                <line x1="9.37142857" y1="12.4853314" x2="10.7428571" y2="12.4853314" id="路径"></line>
+            </g>
+        </g>
+    </g>
+</svg>

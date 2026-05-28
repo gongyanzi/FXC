@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#D0E1E8" offset="0%"></stop>
+            <stop stop-color="#A3BECC" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="组件库亮白" transform="translate(-1171.000000, -1295.000000)">
+            <g id="编组-26" transform="translate(1072.000000, 1104.000000)">
+                <g id="编组-12备份-3" transform="translate(20.000000, 162.000000)">
+                    <g id="异常" transform="translate(79.000000, 29.000000)">
+                        <circle id="椭圆形" fill="url(#linearGradient-1)" cx="12" cy="12" r="10.5"></circle>
+                        <g id="关闭-小_close-small" transform="translate(9.000000, 9.000000)" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+                            <line x1="0" y1="0" x2="6" y2="6" id="路径"></line>
+                            <line x1="0" y1="6" x2="6" y2="0" id="路径"></line>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

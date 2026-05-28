@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="26px" viewBox="0 0 24 26" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="9.9-电力参数/监控" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="环境监测" transform="translate(-1824.000000, -84.000000)">
+            <g id="编组" transform="translate(1824.000000, 84.000000)">
+                <path d="M9.00007175,1.37803399 L9.00011922,3.45776484 C4.9429507,4.73199167 2,8.52231435 2,13 C2,17.4776856 4.9429507,21.2680083 9.00011922,22.5422352 L9.00007175,24.621966 C3.82435371,23.2898626 0,18.5915441 0,13 C0,7.40845587 3.82435371,2.71013741 9.00007175,1.37803399 Z M24,13 C24,18.5911826 20.1761409,23.289255 15.0009322,24.6217076 L15.0008825,22.5419205 C19.0575337,21.2673844 22,17.4773171 22,13 C22,8.52268289 19.0575337,4.7326156 15.0008825,3.45807951 L15.0009322,1.37829244 C20.1761409,2.71074502 24,7.40881743 24,13 Z" id="形状结合" fill="var(--themeColor)" fill-rule="nonzero"></path>
+                <polyline id="路径" stroke="var(--themeColor)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(12.646447, 11.560660) rotate(-45.000000) translate(-12.646447, -11.560660) " points="16.6464466 13.5606602 8.64644661 13.5606602 8.64644661 9.56066017"></polyline>
+                <circle id="椭圆形" fill="var(--themeColor)" cx="14" cy="2" r="2"></circle>
+                <circle id="椭圆形备份" fill="var(--themeColor)" cx="10" cy="24" r="2"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

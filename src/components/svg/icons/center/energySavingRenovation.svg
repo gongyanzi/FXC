@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.8.14（项目首页自定义）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="项目首页自定义" transform="translate(-700.000000, -1031.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="节能改造" transform="translate(700.000000, 1031.000000)">
+                <g id="树叶_leaves" transform="translate(2.000000, 2.000000)">
+                    <path d="M8.1,11.700468 C8.1,11.700468 4.2,12 2.1,9.60374415 C0,7.2074883 0,0.0187207488 0,0.0187207488 C0,0.0187207488 7.2,-0.280811232 9.6,1.51638066 C12,3.31357254 11.4,8.40561622 11.4,8.40561622" id="路径"></path>
+                    <path d="M12,12 C12,12 8.64621,9.46940406 6.6,7.2074883 C4.55379,4.94557254 3.6,2.71450858 3.6,2.71450858" id="路径"></path>
+                    <line x1="6.6" y1="7.2074883" x2="6.9" y2="3.31357254" id="路径"></line>
+                    <line x1="6.6" y1="7.2074883" x2="3.6" y2="6.90795632" id="路径"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

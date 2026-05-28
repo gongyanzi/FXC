@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="6.8（智慧管理平台）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="用户管理-显示更多" transform="translate(-996.000000, -628.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="编组-2" transform="translate(996.000000, 624.000000)">
+                <g id="1号楼" transform="translate(0.000000, 4.000000)">
+                    <g id="城市_city-one" transform="translate(2.000000, 2.000000)">
+                        <line x1="0" y1="11.8441558" x2="12" y2="11.8441558" id="路径" stroke-linecap="round"></line>
+                        <rect id="矩形" x="1.2" y="5.61038961" width="3.6" height="6.23376623" rx="0.857142857"></rect>
+                        <rect id="矩形" x="4.8" y="0" width="6" height="11.8441558" rx="0.857142857"></rect>
+                        <line x1="7.2" y1="5.92466494" x2="8.4" y2="5.92466494" id="路径" stroke-linecap="round"></line>
+                        <line x1="7.2" y1="3.11947013" x2="8.4" y2="3.11947013" id="路径" stroke-linecap="round"></line>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

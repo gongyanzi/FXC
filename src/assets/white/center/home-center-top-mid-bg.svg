@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1086px" height="110px" viewBox="0 0 1086 110" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#7FFEF0" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <filter x="-3.0%" y="-64.6%" width="106.1%" height="229.2%" filterUnits="objectBoundingBox" id="filter-2">
+            <feGaussianBlur stdDeviation="10" in="SourceGraphic"></feGaussianBlur>
+        </filter>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-3">
+            <stop stop-color="#00D8C3" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00D8C3" stop-opacity="0.2" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-4">
+            <stop stop-color="#7FFEF0" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00D8C3" stop-opacity="0.8" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round">
+        <g id="首页暗黑站点异常" transform="translate(-417.000000, -198.000000)" stroke-width="2">
+            <g id="编组-35" transform="translate(448.000000, 213.000000)">
+                <path d="M0,64 C-3.24649801e-15,37.490332 21.490332,16 48,16 L976,16 C1002.50967,16 1024,37.490332 1024,64 L1024,64 L1024,64" id="路径" stroke="url(#linearGradient-1)" filter="url(#filter-2)" transform="translate(512.000000, 40.000000) scale(1, -1) translate(-512.000000, -40.000000) "></path>
+                <path d="M0,64 C-4.32866401e-15,28.653776 28.653776,6.49299601e-15 64,0 L960,0 C995.346224,-6.49299601e-15 1024,28.653776 1024,64 L1024,64 L1024,64" id="路径" stroke="url(#linearGradient-4)" fill="url(#linearGradient-3)" transform="translate(512.000000, 32.000000) scale(1, -1) translate(-512.000000, -32.000000) "></path>
+            </g>
+        </g>
+    </g>
+</svg>

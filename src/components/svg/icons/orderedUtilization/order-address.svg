@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="10-18-有序用电" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="负载调控" transform="translate(-562.000000, -734.000000)" stroke="currentColor">
+            <g id="编组-2备份-2" transform="translate(546.000000, 658.000000)">
+                <g id="良信" transform="translate(16.000000, 76.000000)">
+                    <g id="已定位_local" transform="translate(2.000000, 1.000000)">
+                        <path d="M5,12 C5,12 10,8.71122581 10,4.90908387 C10,2.19787355 7.76142308,0 5,0 C2.23857692,0 0,2.19787355 0,4.90908387 C0,8.71122581 5,12 5,12 Z" id="路径"></path>
+                        <path d="M5,6.96774194 C6.06207692,6.96774194 6.92307692,6.1011871 6.92307692,5.03225806 C6.92307692,3.96332903 6.06207692,3.09677419 5,3.09677419 C3.93792308,3.09677419 3.07692308,3.96332903 3.07692308,5.03225806 C3.07692308,6.1011871 3.93792308,6.96774194 5,6.96774194 Z" id="路径"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

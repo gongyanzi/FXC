@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="var(--background3stLvContainer)" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="var(--background3stLvContainer)" stop-opacity="0.8" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="2023.8.14（项目首页自定义）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="项目首页自定义-白色背景" transform="translate(-624.000000, -540.000000)">
+            <g id="编组-10" transform="translate(488.000000, 429.000000)">
+                <g id="编组-4" transform="translate(136.000000, 111.000000)">
+                    <circle id="椭圆形" stroke="var(--background2ndLvContainer)" stroke-width="2" fill="url(#linearGradient-1)" cx="24" cy="24" r="23"></circle>
+                    <path d="M25,16 L24.999,23 L32,23 L32,25 L24.999,25 L25,32 L23,32 L22.999,25 L16,25 L16,23 L22.999,23 L23,16 L25,16 Z" id="形状结合" fill="var(--fontColorSecondary)"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

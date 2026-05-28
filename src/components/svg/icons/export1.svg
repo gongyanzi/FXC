@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="7.27（新增）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="电力监控-故障预警" transform="translate(-700.000000, -204.000000)" stroke="currentColor"
+            stroke-width="1.2">
+            <g id="编组-8" transform="translate(420.000000, 176.000000)">
+                <g id="次要文字图标按钮" transform="translate(264.000000, 16.000000)">
+                    <g id="全屏备份-2" transform="translate(16.000000, 12.000000)">
+                        <g id="导出_export" transform="translate(1.500000, 1.500000)">
+                            <path d="M13,7.22222222 C13,9.38888889 11.5555556,13 6.5,13 C1.44444444,13 0,9.38888889 0,7.22222222" id="路径"></path>
+                            <line x1="6.50281667" y1="0.0363241667" x2="6.50281667" y2="10.1111472" id="路径"></line>
+                            <polyline id="路径" points="2.16666667 4.33333333 6.5 0 10.8333333 4.33333333"></polyline>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

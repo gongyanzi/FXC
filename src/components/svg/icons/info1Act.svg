@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>详情备份 3</title>
+    <g id="事件管理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="事件管理-事件列表" transform="translate(-1540, -291)" stroke="#00D8C3" stroke-width="0.96">
+            <g id="编组-12备份-6" transform="translate(152, 271)">
+                <g id="详情备份-3" transform="translate(1389.6, 22.4)">
+                    <g id="消息_message-one" transform="translate(0, 0)">
+                        <polygon id="路径" points="0 0 12.8 0 12.8 9.6 8 9.6 6.4 11.2 4.8 9.6 0 9.6"></polygon>
+                    </g>
+                    <polyline id="路径" points="9.06666667 2.4 5.21666667 6.4 3.46666667 4.58181538"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

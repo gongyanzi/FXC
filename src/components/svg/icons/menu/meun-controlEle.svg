@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="08-图标" transform="translate(-597.000000, -847.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="标签栏1-选中备份-12" transform="translate(597.000000, 847.000000)">
+                <g id="编组" transform="translate(2.000000, 1.500000)">
+                    <g id="文件设置_file-settings" transform="translate(7.000000, 8.000000)">
+                        <circle id="椭圆形" cx="2.5" cy="2.5" r="1.5625"></circle>
+                        <line x1="2.5" y1="0" x2="2.5" y2="0.9375" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <line x1="2.5" y1="4.0625" x2="2.5" y2="5" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <line x1="4.32128125" y1="0.625" x2="3.658375" y2="1.28790625" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <line x1="1.19628125" y1="3.75" x2="0.533375" y2="4.41290625" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <line x1="0.625" y1="0.625" x2="1.28790625" y2="1.28790625" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <line x1="3.75" y1="3.75" x2="4.41290625" y2="4.41290625" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                        <polyline id="路径" stroke-linecap="round" stroke-linejoin="round" points="0 2.5 0.46875 2.5 0.9375 2.5"></polyline>
+                        <polyline id="路径" stroke-linecap="round" stroke-linejoin="round" points="4.0625 2.5 4.53125 2.5 5 2.5"></polyline>
+                    </g>
+                    <path d="M1.71428571,0 L10.2857143,0 C11.2324881,-1.73919536e-16 12,0.767511857 12,1.71428571 L12,3.48571429 C12,4.43248814 11.2324881,5.2 10.2857143,5.2 L1.71428571,5.2 C0.767511857,5.2 -3.28142853e-16,4.43248814 0,3.48571429 L0,1.71428571 C1.06098248e-16,0.767511857 0.767511857,1.73919536e-16 1.71428571,0 Z M6,13 L1.71428571,13 C0.767511857,13 -3.28142853e-16,12.2324881 0,11.2857143 L0,9.51428571 C1.06098248e-16,8.56751186 0.767511857,7.8 1.71428571,7.8 L6,7.8 L6,7.8" id="形状"></path>
+                    <line x1="3" y1="2.5" x2="6" y2="2.5" id="路径" stroke-linecap="round"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

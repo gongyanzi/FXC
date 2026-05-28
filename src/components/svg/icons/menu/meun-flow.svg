@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round">
+        <g id="08-图标" transform="translate(-756.000000, -791.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="标签栏1-选中备份-5" transform="translate(756.000000, 791.000000)">
+                <g id="洗牌_shuffle-one" transform="translate(1.000000, 2.000000)">
+                    <polyline id="路径" stroke-linejoin="round" points="12.6 9.17647059 14 10.5882353 12.6 12"></polyline>
+                    <polyline id="路径" stroke-linejoin="round" points="12.6 0 14 1.41176471 12.6 2.82352941"></polyline>
+                    <path d="M14,1.41176471 L11.55,1.41176471 C9.037105,1.41176471 7,3.46598824 7,6 C7,8.53401176 9.037105,10.5882353 11.55,10.5882353 L14,10.5882353" id="路径"></path>
+                    <path d="M0,10.5882353 L2.45,10.5882353 C4.962895,10.5882353 7,8.53401176 7,6 C7,3.46598824 4.962895,1.41176471 2.45,1.41176471 L0,1.41176471" id="路径"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

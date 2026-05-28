@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="11.15-储能" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="储能管理-PCS备份-2" transform="translate(-1584.000000, -522.000000)">
+            <g id="电压偏差2" transform="translate(1584.000000, 522.000000)">
+                <g id="电池充电_battery-charge" transform="translate(1.875000, 3.750000)">
+                    <path d="M4.28571429,0 L0.952380952,0 C0.426395238,0 0,0.426380952 0,0.952380952 L0,11.0714286 C0,11.5974286 0.426395238,12.0238095 0.952380952,12.0238095 L4.28571429,12.0238095" id="路径" stroke="#979797" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M11.6071429,12.0238095 L13.6904762,12.0238095 C14.2164762,12.0238095 14.6428571,11.5974286 14.6428571,11.0714286 L14.6428571,0.952380952 C14.6428571,0.426380952 14.2164762,0 13.6904762,0 L11.6071429,0" id="路径" stroke="#979797" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M15.5952381,4.10714286 L16.547619,4.10714286 C17.073619,4.10714286 17.5,4.53352381 17.5,5.05952381 L17.5,6.96428571 C17.5,7.49028571 17.073619,7.91666667 16.547619,7.91666667 L15.5952381,7.91666667 L15.5952381,4.10714286 Z" id="路径" fill="#979797" fill-rule="nonzero"></path>
+                </g>
+                <polyline id="路径" stroke="var(--themeColor)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="9.19738095 5 6.81547619 9.76247619 11.5792857 9.76247619 9.19642857 14.5238095"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>

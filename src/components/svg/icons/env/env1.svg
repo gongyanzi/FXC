@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="var(--themeColor)" offset="0%"></stop>
+            <stop stop-color="var(--themeColor)" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="var(--themeColor)" offset="0%"></stop>
+            <stop stop-color="var(--themeColor)" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="11.29-逆变器/配电室修改" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="电力监控-配电室" transform="translate(-1450.000000, -193.000000)" fill-rule="nonzero">
+            <g id="编组-25" transform="translate(1450.000000, 190.000000)">
+                <g id="温度" transform="translate(0.000000, 3.000000)">
+                    <path d="M5.44,7.36 L10.56,7.36 C11.2669245,7.36 11.84,7.93307552 11.84,8.64 C11.84,9.34692448 11.2669245,9.92 10.56,9.92 L5.44,9.92 C4.73307552,9.92 4.16,9.34692448 4.16,8.64 C4.16,7.93307552 4.73307552,7.36 5.44,7.36 Z M5.44,12.48 L10.56,12.48 C11.2669245,12.48 11.84,13.0530755 11.84,13.76 C11.84,14.4669245 11.2669245,15.04 10.56,15.04 L5.44,15.04 C4.73307552,15.04 4.16,14.4669245 4.16,13.76 C4.16,13.0530755 4.73307552,12.48 5.44,12.48 Z" id="形状结合" fill="url(#linearGradient-1)"></path>
+                    <path d="M16,0.96 C20.2415469,0.96 23.68,4.39845312 23.68,8.64 L23.6799052,15.6789379 C24.8855507,17.283588 25.6,19.2783597 25.6,21.44 C25.6,26.7419336 21.3019336,31.04 16,31.04 C10.6980664,31.04 6.4,26.7419336 6.4,21.44 C6.4,19.2792559 7.11385698,17.2852421 8.31859552,15.6809339 L8.32,8.64 C8.32,4.39845312 11.7584531,0.96 16,0.96 Z" id="形状结合" fill-opacity="0.5" fill="var(--themeColor)"></path>
+                    <rect id="矩形" fill="url(#linearGradient-2)" x="14.4" y="6.08" width="3.2" height="17.92" rx="1.6"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="130px" height="131px" viewBox="0 0 130 131" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <rect id="path-1" x="0" y="0.496183206" width="130" height="129.007634" rx="10"></rect>
+        <filter id="filter-3">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.941176 0 0 0 0 0.952941 0 0 0 0 0.964706 0 0 0 1.000000 0"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="0509" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon" transform="translate(-990.000000, -109.000000)">
+            <g id="编组-14" transform="translate(990.000000, 109.500000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <use id="蒙版" fill-opacity="0" fill="#D8D8D8" xlink:href="#path-1"></use>
+                <g id="编组-3">
+                    <g mask="url(#mask-2)">
+                        <g transform="translate(12.000000, -23.816794)">
+                            <g id="编组-4" stroke-width="1" fill="none">
+                                <g id="编组-2" stroke="#F0F3F6" stroke-width="13.3078947">
+                                    <g id="编组">
+                                        <path d="M70.6103628,3.41042503 L114.632058,28.6323478 C118.356087,30.7660042 120.653274,34.7296771 120.653274,39.0216325 L120.653274,89.3070135 C120.653274,93.598969 118.356087,97.5626418 114.632058,99.6962982 L70.6103628,124.918221 C66.9232027,127.030754 62.3925868,127.030754 58.7054266,124.918221 L14.6837314,99.6962982 C10.9597024,97.5626418 8.66251534,93.598969 8.66251534,89.3070135 L8.66251534,39.0216325 C8.66251534,34.7296771 10.9597024,30.7660042 14.6837314,28.6323478 L58.7054266,3.41042503 C62.3925868,1.29789237 66.9232027,1.29789237 70.6103628,3.41042503 Z" id="多边形"></path>
+                                    </g>
+                                </g>
+                            </g>
+                            <rect id="矩形" fill="#F0F3F6" x="43.1052632" y="43.9644436" width="43.1052632" height="13.2063078" rx="6.60315388"></rect>
+                            <rect id="矩形" fill="#F0F3F6" x="43.1052632" y="68.9172358" width="26.3421053" height="13.2063078" rx="6.60315388"></rect>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

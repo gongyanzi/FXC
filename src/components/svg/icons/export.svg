@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="7.4（项目配置）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round">
+        <g id="项目层级-基本信息" transform="translate(-253.000000, -132.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="主要图标文字按钮备份-3" transform="translate(241.000000, 120.000000)">
+                <g id="全屏备份-2" transform="translate(12.000000, 12.000000)">
+                    <g id="导出_export" transform="translate(2.000000, 2.000000)">
+                        <line x1="6.0026" y1="0" x2="6.0026" y2="8.57379327" id="路径" stroke-linejoin="round"></line>
+                        <polyline id="路径" stroke-linejoin="round" transform="translate(6.000000, 7.612741) scale(1, -1) translate(-6.000000, -7.612741) " points="2.75 9.24229451 6 5.98318802 9.25 9.24229451"></polyline>
+                        <path d="M1,3.72688353 C0.447716667,3.72688353 0,4.1758547 0,4.72968553 L0,10.997198 C0,11.5510455 0.447716667,12 1,12 L11,12 C11.5523,12 12,11.5510455 12,10.997198 L12,4.72968553 C12,4.1758547 11.5523,3.72688353 11,3.72688353" id="路径"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

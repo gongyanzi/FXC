@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.800000012">
+        <g id="06-导航" transform="translate(-104.000000, -3293.000000)" stroke="currentColor" stroke-width="1.5">
+            <g id="顶部导航-+-导航栏蒙版备份-2" transform="translate(80.000000, 3176.000000)">
+                <g id="项目首页" transform="translate(24.000000, 117.000000)">
+                    <rect id="矩形" x="2.75" y="2.75" width="14.5" height="14.5" rx="3"></rect>
+                    <polyline id="路径" stroke-linecap="round" stroke-linejoin="round" points="14 10 13 10 11 13 9 7 7 10 6 10"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

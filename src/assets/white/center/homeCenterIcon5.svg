@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="61px" height="60px" viewBox="0 0 61 60" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="60" height="60"></rect>
+        <linearGradient x1="28.2833056%" y1="72.7453999%" x2="50%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#E5F2FF" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" offset="39.118784%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="56.6747209%" y1="39.7173162%" x2="13.6159429%" y2="83.3418748%" id="linearGradient-4">
+            <stop stop-color="#A3B8CC" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="28.2833056%" y1="72.7453999%" x2="50%" y2="50%" id="linearGradient-5">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" offset="10.381539%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.0845008263" offset="100%"></stop>
+        </linearGradient>
+        <path d="M3,12 C3,16.9590002 7.04099979,21 12,21 C16.9590002,21 21,16.9590002 21,12 C21,7.04099979 16.9590002,3 12,3 C7.04099979,3 3,7.04099979 3,12 Z M15.3299998,15.5459996 C15.2129998,15.5459996 15.0959997,15.5189999 14.9879997,15.4469999 L12.1980002,13.7819996 C11.5050003,13.3679996 10.9920001,12.4589999 10.9920001,11.6579999 L10.9920001,7.96799998 C10.9920001,7.59899999 11.2980001,7.29299998 11.6670001,7.29299998 C12.0360001,7.29299998 12.3420001,7.59899999 12.3420001,7.96799998 L12.3420001,11.6579999 C12.3420001,11.9819999 12.6119998,12.4589996 12.8909998,12.6209996 L15.6810001,14.286 C16.0050002,14.475 16.1130003,14.8889997 15.9150003,15.2129997 C15.7890003,15.4289997 15.5639998,15.5459996 15.3299998,15.5459996 Z" id="path-6"></path>
+        <filter x="-66.7%" y="-66.7%" width="233.3%" height="233.3%" filterUnits="objectBoundingBox" id="filter-7">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="4" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.64   0 0 0 0 0.72   0 0 0 0 0.8  0 0 0 0.5 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="页面-2" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="项目首页白-切图" transform="translate(-1200.000000, -965.000000)">
+            <g id="编组-31" transform="translate(64.000000, 545.985907)">
+                <g id="编组-35" transform="translate(660.881205, 415.014093)">
+                    <g id="编组-50" transform="translate(476.000000, 4.000000)">
+                        <mask id="mask-2" fill="white">
+                            <use xlink:href="#path-1"></use>
+                        </mask>
+                        <g id="矩形"></g>
+                        <g id="编组-49" mask="url(#mask-2)">
+                            <g transform="translate(0.000000, -1.000000)" id="矩形">
+                                <path d="M13.2252695,19.3579019 L34.7838404,26.6119631 C37.7126485,27.597453 40.0116867,29.8964913 40.9971766,32.8252993 L48.2512379,54.3838702 C48.4559659,54.9923077 48.1286946,55.6515086 47.5202571,55.8562366 C47.2789106,55.9374452 47.0175742,55.9371531 46.7764098,55.8554052 L25.2394895,48.5549952 C22.3275995,47.5679465 20.0411933,45.2815403 19.0541445,42.3696502 L11.7537345,20.83273 C11.547647,20.2247516 11.8734438,19.5648208 12.4814222,19.3587332 C12.7225866,19.2769853 12.983923,19.2766932 13.2252695,19.3579019 Z" stroke="url(#linearGradient-3)" stroke-width="1.2" fill="none" opacity="0.811548869" transform="translate(30.000000, 37.609140) rotate(-45.000000) translate(-30.000000, -37.609140) "></path>
+                                <path d="M11.0120661,9.53555868 L35.882622,17.9040418 C38.8114301,18.8895317 41.1104683,21.1885699 42.0959582,24.117378 L50.4644413,48.9879339 C50.6691693,49.5963714 50.3418981,50.2555723 49.7334606,50.4603003 C49.492114,50.541509 49.2307777,50.5412169 48.9896133,50.4594689 L24.1468678,42.0384772 C21.2349777,41.0514285 18.9485715,38.7650223 17.9615228,35.8531322 L9.54053107,11.0103867 C9.33444352,10.4024084 9.66024037,9.74247761 10.2682187,9.53639006 C10.5093831,9.45464211 10.7707195,9.45435002 11.0120661,9.53555868 Z" stroke="none" fill="url(#linearGradient-4)" fill-rule="evenodd" transform="translate(30.000000, 30.000000) rotate(-45.000000) translate(-30.000000, -30.000000) "></path>
+                                <path d="M11.0120661,9.53555868 L35.882622,17.9040418 C38.8114301,18.8895317 41.1104683,21.1885699 42.0959582,24.117378 L50.4644413,48.9879339 C50.6691693,49.5963714 50.3418981,50.2555723 49.7334606,50.4603003 C49.492114,50.541509 49.2307777,50.5412169 48.9896133,50.4594689 L24.1468678,42.0384772 C21.2349777,41.0514285 18.9485715,38.7650223 17.9615228,35.8531322 L9.54053107,11.0103867 C9.33444352,10.4024084 9.66024037,9.74247761 10.2682187,9.53639006 C10.5093831,9.45464211 10.7707195,9.45435002 11.0120661,9.53555868 Z" stroke="url(#linearGradient-5)" stroke-width="1.2" fill="none" transform="translate(30.000000, 30.000000) rotate(-45.000000) translate(-30.000000, -30.000000) "></path>
+                            </g>
+                        </g>
+                        <g id="clock" mask="url(#mask-2)">
+                            <g transform="translate(18.118795, 5.905362)" id="Vector">
+                                <path d="M24,0 L24,24 L0,24 L0,0 L24,0 Z" opacity="0" transform="translate(12.000000, 12.000000) rotate(-180.000000) translate(-12.000000, -12.000000) "></path>
+                                <g>
+                                    <use fill="black" fill-opacity="1" filter="url(#filter-7)" xlink:href="#path-6"></use>
+                                    <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#path-6"></use>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

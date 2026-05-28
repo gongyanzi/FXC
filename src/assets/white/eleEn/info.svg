@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.3.31（未结算）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="电能总览2-展开暗黑" transform="translate(-1818.000000, -508.000000)">
+            <g id="详情" transform="translate(1818.000000, 508.000000)">
+                <g id="文档搜索_doc-search" transform="translate(2.000000, 2.000000)">
+                    <path d="M15,0 L1,0 C0.447715,0 0,0.358172 0,0.8 L0,15.2 C0,15.64184 0.447715,16 1,16 L15,16 C15.5523,16 16,15.64184 16,15.2 L16,0.8 C16,0.358172 15.5523,0 15,0 Z" id="路径" stroke="#00D8C3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M9.75,4.4 C9.75,5.021315 9.505175,5.583815 9.10928125,5.990975 C8.71343125,6.39818 8.16655625,6.65 7.5625,6.65 C6.3543875,6.65 5.375,5.64263 5.375,4.4 C5.375,3.15737 6.3543875,2.15 7.5625,2.15 C8.7706125,2.15 9.75,3.15737 9.75,4.4 Z" id="路径"></path>
+                    <path d="M10.625,8.55 L9.10928125,6.990975 M9.10928125,6.990975 C9.505175,6.583815 9.75,6.021315 9.75,5.4 C9.75,4.15737 8.7706125,3.15 7.5625,3.15 C6.3543875,3.15 5.375,4.15737 5.375,5.4 C5.375,6.64263 6.3543875,7.65 7.5625,7.65 C8.16655625,7.65 8.71343125,7.39818 9.10928125,6.990975 Z" id="形状" stroke="#00D8C3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <line x1="5" y1="12" x2="11" y2="12" id="路径" stroke="#00D8C3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

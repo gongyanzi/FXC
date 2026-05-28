@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="25px" height="24px" viewBox="0 0 25 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="24" height="24"></rect>
+    </defs>
+    <g id="0509" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="配电柜列表备份-6" transform="translate(-1915.000000, -671.000000)">
+            <g id="编组-47" transform="translate(663.000000, 455.000000)">
+                <g id="编组-50" transform="translate(1233.000000, 93.000000)">
+                    <g id="编组-49" transform="translate(18.500000, 15.000000)">
+                        <g id="编组-59" transform="translate(1.000000, 108.000000)">
+                            <mask id="mask-2" fill="white">
+                                <use xlink:href="#path-1"></use>
+                            </mask>
+                            <use id="蒙版" fill-opacity="0" fill="#D8D8D8" xlink:href="#path-1"></use>
+                            <g mask="url(#mask-2)" id="矩形" stroke="#26BFA6" stroke-width="1.44">
+                                <g transform="translate(5.552906, 5.944922)">
+                                    <rect x="0" y="0" width="10.8333333" height="10.8333333" rx="1"></rect>
+                                    <rect x="2.38618866" y="2.46490743" width="10.8333333" height="10.8333333" rx="1"></rect>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

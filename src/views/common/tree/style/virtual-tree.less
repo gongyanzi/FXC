@@ -1,0 +1,38 @@
+@import "assets-tree";
+
+/deep/ .virtual-tree {
+  &.border {
+    div[role=listitem]:not(:first-of-type) {
+      .custom-tree-node:after {
+        content: "";
+        position: absolute;
+        margin-left: -14px;
+        right: auto;
+        border-top: 1px solid var(--border);
+        height: 20px;
+        top: 18px;
+        width: 12px;
+        z-index: 9;
+      }
+    }
+  }
+
+  div[role=listitem] {
+    .el-tree-node {
+      padding: 0;
+
+      &:before, &:after {
+        border: none !important;
+        display: none !important;
+      }
+    }
+
+    .custom-tree-node {
+      &:before {
+        border: none !important;
+        display: none !important;
+      }
+    }
+  }
+}
+

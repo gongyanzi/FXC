@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="9.29-照明控制" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="智能照明-定时任务" transform="translate(-490.000000, -426.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="编组-11备份" transform="translate(436.000000, 359.000000)">
+                <g id="编组-4" transform="translate(54.000000, 67.000000)">
+                    <g id="提示_tips" transform="translate(2.000000, 1.000000)">
+                        <path d="M12,6 C12,8.5528875 10.40565,10.7334 8.1583125,11.6001 L6,11.6001 L3.8416875,11.6001 C1.59435,10.7334 0,8.5528875 0,6 C0,2.686275 2.686275,0 6,0 C9.313725,0 12,2.686275 12,6 Z" id="路径"></path>
+                        <path d="M8.1583875,11.6001 L7.903725,13.6561625 C7.887525,13.850525 7.7250375,14 7.53,14 L4.4701125,14 C4.275075,14 4.1125875,13.850525 4.096425,13.6561625 L3.841725,11.6001" id="路径"></path>
+                        <polyline id="路径" points="3.75 4.875 3.75 7.125 6 6 8.25 7.125 8.25 4.875"></polyline>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

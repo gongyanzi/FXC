@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>详情</title>
+    <g id="0906-陈伟" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="消防-设备管理" transform="translate(-1808, -636)" stroke="currentColor" stroke-width="1.2">
+            <g id="编组-9备份" transform="translate(436, 616)">
+                <g id="文档详情_doc-detail" transform="translate(1374.4, 21.6)">
+                    <path d="M10.5,0 L0.7,0 C0.3134005,0 0,0.2865376 0,0.64 L0,12.16 C0,12.513472 0.3134005,12.8 0.7,12.8 L10.5,12.8 C10.88661,12.8 11.2,12.513472 11.2,12.16 L11.2,0.64 C11.2,0.2865376 10.88661,0 10.5,0 Z" id="路径"></path>
+                    <line x1="2.8" y1="8.56" x2="7.7" y2="8.56" id="路径"></line>
+                    <line x1="2.8" y1="10.72" x2="5.25" y2="10.72" id="路径"></line>
+                    <rect id="矩形" x="2.8" y="2.08" width="4.9" height="3.6"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="80px" height="81px" viewBox="0 0 80 81" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="var(--warnHover)" offset="0%"></stop>
+            <stop stop-color="var(--warnActive)" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="环境监测-白" transform="translate(-1448.000000, -218.000000)" fill-rule="nonzero">
+            <g id="编组-16" transform="translate(424.000000, 186.000000)">
+                <g id="编组-47" transform="translate(984.134328, 0.000000)">
+                    <g id="粉尘" transform="translate(39.865672, 32.877500)">
+                        <circle id="椭圆形" fill="url(#linearGradient-1)" cx="49.6" cy="52.8" r="16"></circle>
+                        <circle id="椭圆形备份-2" fill="url(#linearGradient-1)" cx="21.6" cy="41.6" r="6.4"></circle>
+                        <circle id="椭圆形备份-3" fill="url(#linearGradient-1)" cx="53.6" cy="18.4" r="6.4"></circle>
+                        <circle id="椭圆形备份" fill="url(#linearGradient-1)" cx="22.4" cy="16.8" r="9.6"></circle>
+                        <rect id="矩形" fill-opacity="0.5" fill="var(--warn)" x="8.8" y="53.6" width="64" height="19.2" rx="9.6"></rect>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

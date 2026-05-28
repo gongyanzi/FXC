@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120px" height="120px" viewBox="0 0 120 120" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="120" height="120"></rect>
+    </defs>
+    <g id="0129-丁工" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="资产管理-资产详情2" transform="translate(-1409.000000, -120.000000)">
+            <g id="编组-4" transform="translate(1409.000000, 120.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="蒙版"></g>
+                <g id="广告产品_ad-product" opacity="0.604109991" mask="url(#mask-2)" stroke="#E5EAEF" stroke-linejoin="round" stroke-width="10.4">
+                    <g transform="translate(16.000000, -18.000000)" id="路径">
+                        <polygon points="130 32.5 65 0 0 32.5 0 97.5 65 130 130 97.5"></polygon>
+                        <line x1="0" y1="32.5" x2="65" y2="65" stroke-linecap="round"></line>
+                        <line x1="65" y1="130" x2="65" y2="65" stroke-linecap="round"></line>
+                        <line x1="130" y1="32.5" x2="65" y2="65" stroke-linecap="round"></line>
+                        <line x1="97.5" y1="16.25" x2="32.5" y2="48.75" stroke-linecap="round"></line>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

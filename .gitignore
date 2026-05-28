@@ -1,0 +1,27 @@
+.DS_Store
+node_modules
+/dist
+/magicsWeb
+infoStation.js
+# local env files
+.env.local
+.env.*.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+magics-web-standard
+4.0.fire.20240726
+fxc_web_dist
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.husky
+*.zip
+*.rar

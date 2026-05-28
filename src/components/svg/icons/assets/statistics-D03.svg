@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="var(--themeColorAlpha70Per)" offset="0%"></stop>
+            <stop stop-color="var(--themeColor)" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="0129-丁工" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="资产管理-资产详情" transform="translate(-950.000000, -914.000000)" fill-rule="nonzero">
+            <g id="编组-5备份-8" transform="translate(926.000000, 890.000000)">
+                <g id="编组-12备份-2" transform="translate(24.000000, 24.000000)">
+                    <g id="楼层" transform="translate(4.000000, 5.000000)">
+                        <polygon id="路径" fill="url(#linearGradient-1)" points="0 8.07692308 16 0 32 8.07692308 16 16.1538462 1.26882631e-15 8.07692308"></polygon>
+                        <polygon id="路径" fill-opacity="0.6" fill="var(--themeColorAlpha50Per)" points="4.57142857 12.6923077 16 18.4615385 27.4285714 12.6923077 32 15 16 23.0769231 0 15"></polygon>
+                        <polygon id="路径" fill-opacity="0.6" fill="var(--themeColorAlpha50Per)" points="4.57142857 19.6153846 16 25.3846154 27.4285714 19.6153846 32 21.9230769 16 30 0 21.9230769 4.57142857 19.6153846"></polygon>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

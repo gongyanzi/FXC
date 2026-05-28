@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="23px" viewBox="0 0 24 23" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="后台配置-白" transform="translate(-100.000000, -830.000000)">
+            <g id="设备大类备份-2" transform="translate(102.000000, 832.000000)">
+                <rect id="矩形" stroke="#2AD7C3" stroke-width="2.10526316" stroke-linecap="square" stroke-linejoin="round" x="0" y="11.6111111" width="20" height="7.38888889"></rect>
+                <rect id="矩形" stroke="#2AD7C3" stroke-width="2.10526316" stroke-linecap="square" stroke-linejoin="round" x="0" y="0" width="20" height="7.38888889"></rect>
+                <rect id="矩形" fill="#2AD7C3" fill-rule="nonzero" x="3.15789474" y="2.63888889" width="2.10526316" height="2.11111111" rx="1.05263158"></rect>
+                <rect id="矩形" fill="#2AD7C3" fill-rule="nonzero" x="3.15789474" y="14.25" width="2.10526316" height="2.11111111" rx="1.05263158"></rect>
+                <rect id="矩形" fill="#2AD7C3" fill-rule="nonzero" x="7.36842105" y="2.63888889" width="2.10526316" height="2.11111111" rx="1.05263158"></rect>
+                <rect id="矩形" fill="#2AD7C3" fill-rule="nonzero" x="7.36842105" y="14.25" width="2.10526316" height="2.11111111" rx="1.05263158"></rect>
+                <line x1="13.6842105" y1="3.69444444" x2="15.7894737" y2="3.69444444" id="路径" stroke="#2AD7C3" stroke-width="2.10526316" stroke-linecap="square" stroke-linejoin="round"></line>
+                <line x1="13.6842105" y1="15.3055556" x2="15.7894737" y2="15.3055556" id="路径" stroke="#2AD7C3" stroke-width="2.10526316" stroke-linecap="square" stroke-linejoin="round"></line>
+            </g>
+        </g>
+    </g>
+</svg>

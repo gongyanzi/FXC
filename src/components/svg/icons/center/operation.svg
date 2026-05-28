@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.8.14（项目首页自定义）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="项目首页自定义" transform="translate(-729.000000, -1031.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="运维" transform="translate(729.000000, 1031.000000)">
+                <g id="回传数据_date-comes-back" transform="translate(2.000000, 1.000000)">
+                    <path d="M10,1.36839963 L1,1.36839963 C0.447716667,1.36839963 0,1.82789916 0,2.39471731 L0,11.9736823 C0,12.5405176 0.447716667,13 1,13 L11,13 C11.5523,13 12,12.5405176 12,11.9736823 L12,7.18419981 L12,4.78945856" id="路径"></path>
+                    <polyline id="路径" points="8.74756667 2.9028814 10.1617667 1.45143215 8.74756667 0"></polyline>
+                    <line x1="6" y1="4.44735267" x2="6" y2="10.2631529" id="路径"></line>
+                    <line x1="8.66666667" y1="6.84209392" x2="8.66666667" y2="10.2631529" id="路径"></line>
+                    <line x1="3.33333333" y1="6.84209392" x2="3.33333333" y2="10.2631529" id="路径"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

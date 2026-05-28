@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="56px" height="56px" viewBox="0 0 56 56" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="7.5（配电结构）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="配电结构备份-2" transform="translate(-463.000000, -673.000000)">
+            <g id="编组-15" transform="translate(444.000000, 209.000000)">
+                <g id="编组-5备份-3" transform="translate(0.000000, 460.000000)">
+                    <g id="图标" transform="translate(19.000000, 4.000000)">
+                        <rect id="矩形" x="0" y="0" width="56" height="56"></rect>
+                        <polygon id="矩形" fill="var(--themeColor)" points="14 24 27 31 27 43 14 36"></polygon>
+                        <g id="编组-14" transform="translate(12.000000, 10.000000)">
+                            <polygon id="矩形" fill="var(--themeColor)" opacity="0.300000012" points="15 4.25828963e-16 30 8 15 16 -2.74538456e-14 8"></polygon>
+                            <polygon id="矩形" fill="var(--themeColor)" points="-9.01639874e-14 12 15 20 15 16 -2.74538456e-14 8"></polygon>
+                            <polygon id="矩形" fill="var(--themeColor)" opacity="0.600000024" transform="translate(22.500000, 14.000000) scale(-1, 1) translate(-22.500000, -14.000000) " points="15 12 30 20 30 16 15 8"></polygon>
+                        </g>
+                        <g id="编组-7" transform="translate(20.500000, 14.000000)" fill="var(--themeColor)">
+                            <path d="M4,1 L4,7 C4,7.55228475 3.1045695,8 2,8 C0.8954305,8 0,7.55228475 0,7 L0,1 C0,1.55228475 0.8954305,2 2,2 C3.04320453,2 3.89986223,1.60064905 3.99182665,1.09102038 L4,1 Z" id="形状结合"></path>
+                            <ellipse id="椭圆形" opacity="0.300000012" cx="2" cy="1" rx="2" ry="1"></ellipse>
+                        </g>
+                        <g id="编组-7" transform="translate(25.500000, 11.000000)" fill="var(--themeColor)">
+                            <path d="M4,1 L4,7 C4,7.55228475 3.1045695,8 2,8 C0.8954305,8 0,7.55228475 0,7 L0,1 C0,1.55228475 0.8954305,2 2,2 C3.04320453,2 3.89986223,1.60064905 3.99182665,1.09102038 L4,1 Z" id="形状结合"></path>
+                            <ellipse id="椭圆形" opacity="0.300000012" cx="2" cy="1" rx="2" ry="1"></ellipse>
+                        </g>
+                        <g id="编组-7" transform="translate(30.500000, 8.000000)" fill="var(--themeColor)">
+                            <path d="M4,1 L4,7 C4,7.55228475 3.1045695,8 2,8 C0.8954305,8 0,7.55228475 0,7 L0,1 C0,1.55228475 0.8954305,2 2,2 C3.04320453,2 3.89986223,1.60064905 3.99182665,1.09102038 L4,1 Z" id="形状结合"></path>
+                            <ellipse id="椭圆形" opacity="0.300000012" cx="2" cy="1" rx="2" ry="1"></ellipse>
+                        </g>
+                        <path d="M40,24 L40,36 L27,43 L27,31 L40,24 Z M35.4779006,28 L33.4889503,29.0919118 L31.5,35.0752347 L33.4060773,34.0288193 L32.1077348,39 L36.5,30.6039094 L34.179558,31.8778065 L35.4779006,28 Z" id="形状结合" fill="var(--themeColor)" opacity="0.600000024"></path>
+                        <path d="M14.9999964,31.3959996 L14.9999964,33.7609996 L9.932,36.962 L26.992,45.839 L44.994,36.037 L40.7329964,33.6939996 L40.7329964,31.4119996 L47.4819187,35.1237841 C48.1579633,35.4956086 48.1760946,36.4605336 47.5144958,36.8574929 L27.5144958,47.8574929 C27.2026166,48.0446204 26.8137284,48.0476584 26.4989637,47.8654263 L7.49896373,37.8654263 C6.84840351,37.4887862 6.83043417,36.5559255 7.46600701,36.1545111 L14.9999964,31.3959996 Z" id="形状结合" fill="var(--themeColor)" fill-rule="nonzero" opacity="0.5"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.3.31（未结算）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="电能总览2-详情备份" transform="translate(-664.000000, -173.000000)" stroke="#7A8499" stroke-width="1.5">
+            <g id="事件信息备份" transform="translate(664.000000, 173.000000)">
+                <g id="排行榜_ranking-list" transform="translate(2.000000, 2.000000)">
+                    <path d="M11.3,0 L0.7,0 C0.3134005,0 0,0.307804063 0,0.6875 L0,11.3125 C0,11.6922063 0.3134005,12 0.7,12 L11.3,12 C11.68661,12 12,11.6922063 12,11.3125 L12,0.6875 C12,0.307804063 11.68661,0 11.3,0 Z" id="路径"></path>
+                    <line x1="6" y1="3.09375" x2="6" y2="8.90625" id="路径" stroke-linecap="round"></line>
+                    <line x1="8.8" y1="5.5" x2="8.8" y2="8.90625" id="路径" stroke-linecap="round"></line>
+                    <line x1="3.2" y1="4.8125" x2="3.2" y2="8.90625" id="路径" stroke-linecap="round"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

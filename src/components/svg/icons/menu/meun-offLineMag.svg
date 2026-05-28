@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="08-图标" transform="translate(-277.000000, -1015.000000)">
+            <g id="标签栏1-选中备份-34" transform="translate(277.000000, 1015.000000)">
+                <g id="关闭无线网络_close-wifi" transform="translate(1.000000, 4.000000)">
+                    <path d="M14,2.86959322 C11.628855,0.693220339 8.441615,-0.167491525 5.425,0.287491525" id="路径" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M11.9,5.18610169 C10.95031,4.26627119 9.793525,3.66925424 8.575,3.39505085" id="路径" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M2.1,5.18610169 C2.56466,4.7360678 3.078915,4.36328814 3.625685,4.06779661" id="路径" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M4.2,7.39450847 C4.70358,6.90677966 5.30901,6.57789831 5.95,6.40783051" id="路径" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M7,10 C7.483245,10 7.875,9.62057627 7.875,9.15254237 C7.875,8.68450847 7.483245,8.30508475 7,8.30508475 C6.516755,8.30508475 6.125,8.68450847 6.125,9.15254237 C6.125,9.62057627 6.516755,10 7,10 Z" id="路径" fill="currentColor"></path>
+                    <line x1="11.725" y1="9.15254237" x2="2.275" y2="3.30619059e-15" id="路径" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></line>
+                    <path d="M0,2.86955932 C0.20608,2.68040678 0.418327,2.50118644 0.6360935,2.3319322 C0.828247,2.18254237 1.0246985,2.04091525 1.2249965,1.90701695" id="路径" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

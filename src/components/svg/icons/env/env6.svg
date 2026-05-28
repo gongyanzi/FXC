@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="var(--themeColor)" offset="0%"></stop>
+            <stop stop-color="var(--themeColor)" offset="100%"></stop>
+        </linearGradient>
+        <rect id="path-2" x="0" y="0" width="26" height="17.94" rx="2.08"></rect>
+    </defs>
+    <g id="11.29-逆变器/配电室修改" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="电力监控-配电室" transform="translate(-1450.000000, -451.000000)">
+            <g id="编组-13" transform="translate(1450.000000, 448.000000)">
+                <g id="开" transform="translate(0.000000, 3.000000)">
+                    <g id="编组" transform="translate(3.200000, 3.600000)">
+                        <path d="M13.52,0 C17.2534449,-6.85822704e-16 20.28,3.02655509 20.28,6.76 L20.28,13.52 C20.28,14.0943761 19.8143761,14.56 19.24,14.56 L6.76,14.56 C6.18562386,14.56 5.72,14.0943761 5.72,13.52 L5.72,6.76 C5.72,3.02655509 8.74655509,6.85822704e-16 12.48,0 L13.52,0 Z M13,3.2 C10.790861,3.2 9,4.990861 9,7.2 C9,9.409139 10.790861,11.2 13,11.2 C15.209139,11.2 17,9.409139 17,7.2 C17,4.990861 15.209139,3.2 13,3.2 Z" id="形状结合" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+                        <g id="矩形" transform="translate(0.000000, 7.200507)">
+                            <mask id="mask-3" fill="white">
+                                <use xlink:href="#path-2"></use>
+                            </mask>
+                            <use id="蒙版" fill-opacity="0.5" fill="var(--themeColor)" fill-rule="nonzero" xlink:href="#path-2"></use>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

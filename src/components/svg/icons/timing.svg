@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="18px" viewBox="0 0 18 18" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.8.24（电力监控-控制&amp;日志）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="电力监控-定时任务" transform="translate(-432.000000, -147.000000)" stroke="currentColor" stroke-width="1.5">
+            <g id="客户信息备份" transform="translate(432.000000, 147.000000)">
+                <g id="闹钟_alarm-clock" transform="translate(1.500000, 1.500000)">
+                    <path d="M7.499925,15 C11.2969125,15 14.37495,11.94739 14.37495,8.18180635 C14.37495,4.41622272 11.2969125,1.36359782 7.499925,1.36359782 C3.702975,1.36359782 0.6249375,4.41622272 0.6249375,8.18180635 C0.6249375,11.94739 3.702975,15 7.499925,15 Z" id="路径"></path>
+                    <polyline id="路径" stroke-linecap="round" points="7.409775 4.22242451 7.409325 8.31662088 10.3239375 11.2071559"></polyline>
+                    <line x1="0" y1="1.85951074" x2="2.625" y2="-8.8817842e-16" id="路径" stroke-linecap="round"></line>
+                    <line x1="15" y1="1.85951074" x2="12.375" y2="-8.8817842e-16" id="路径" stroke-linecap="round"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

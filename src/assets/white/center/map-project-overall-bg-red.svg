@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="336.947674px" height="84px" viewBox="0 0 336.947674 84" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="-24.4643758%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#00FFE7" offset="0%"></stop>
+            <stop stop-color="#00FFE7" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="99.7869318%" id="linearGradient-2">
+            <stop stop-color="#F93E3A" offset="0%"></stop>
+            <stop stop-color="#F93E3A" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="20230707" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="集团首页弹窗0710" transform="translate(-916.0291, -153)">
+            <g id="编组-56备份-3" transform="translate(898, 45)">
+                <g id="编组-8" transform="translate(18, 22.0629)">
+                    <g id="编组-53" transform="translate(0.0291, 81.9371)">
+                        <g id="红色底板" transform="translate(0, 4)">
+                            <rect id="矩形" fill="url(#linearGradient-1)" opacity="0.0714431036" x="0" y="0" width="336.947674" height="84" rx="4"></rect>
+                            <rect id="矩形" fill="url(#linearGradient-2)" opacity="0.31703404" x="0" y="0" width="336.947674" height="84" rx="4"></rect>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

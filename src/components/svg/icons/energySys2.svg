@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#00D8C3" stop-opacity="0.4" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#00AAFF" stop-opacity="0.4" offset="0%"></stop>
+            <stop stop-color="#00AAFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="11.24-综合用能/趋势分析/工单列表" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="用能统计-综合用能2" transform="translate(-658.000000, -146.000000)" fill="url(#linearGradient-2)" fill-rule="nonzero" stroke="#00AAFF" stroke-width="0.666666667">
+            <g id="编组-4备份" transform="translate(624.000000, 122.000000)">
+                <g id="综合2备份" transform="translate(34.000000, 24.000000)">
+                    <g id="drop-fill" transform="translate(2.400000, 0.800000)">
+                        <path d="M5.59999297,0.472808282 L9.32340853,4.21835463 C10.3523593,5.25342816 10.8666667,6.61010738 10.8666667,7.96670081 C10.8666667,9.32329424 10.3523593,10.6799735 9.32341188,11.7150436 C8.29520032,12.7493441 6.94763444,13.2666667 5.599986,13.2666667 C4.2523395,13.2666667 2.90478693,12.7493454 1.87660013,11.7150463 C0.847643681,10.679973 0.333333333,9.32329404 0.333333333,7.96670081 C0.333333333,6.61010759 0.847643681,5.25342865 1.87660074,4.21835469 L5.59999297,0.472808282 Z" id="路径"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

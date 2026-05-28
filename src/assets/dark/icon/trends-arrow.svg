@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="列表-白" transform="translate(-420.000000, -191.000000)">
+            <g id="概况" transform="translate(420.000000, 191.000000)">
+                <g id="编组" transform="translate(2.000000, 1.025874)">
+                    <polyline id="路径" stroke="#fff" stroke-width="1.1053637" stroke-linecap="round" stroke-linejoin="round" points="-3.74234711e-14 8.37412643 3.3160911 5.01412643 7.73754591 8.37412643 12.1590007 3.89412643"></polyline>
+                    <polyline id="路径备份" stroke="#fff" stroke-width="1.1053637" stroke-linecap="round" stroke-linejoin="round" points="-3.74234711e-14 13.9741264 3.3160911 10.6141264 7.73754591 13.9741264 12.1590007 9.49412643"></polyline>
+                    <polygon id="矩形" fill="#fff" transform="translate(13.266952, 2.758922) rotate(-315.000000) translate(-13.266952, -2.758922) " points="13.2449973 1.08258087 15.4923155 4.43526272 11.0415881 4.40599013"></polygon>
+                    <polygon id="矩形备份" fill="#fff" transform="translate(13.266952, 8.358922) rotate(-315.000000) translate(-13.266952, -8.358922) " points="13.2449973 6.68258087 15.4923155 10.0352627 11.0415881 10.0059901"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

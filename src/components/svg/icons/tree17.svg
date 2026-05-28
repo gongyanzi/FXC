@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="9.22-光伏" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="设备运行" transform="translate(-120.000000, -420.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="树-1级备份-6" transform="translate(80.000000, 408.000000)">
+                <g id="良信" transform="translate(40.000000, 12.000000)">
+                    <g id="城市_city-one" transform="translate(1.800000, 1.424665)">
+                        <rect id="矩形" x="0" y="2.41949091" width="12" height="9" rx="0.857142866"></rect>
+                        <line x1="2.4" y1="4.5" x2="4.6" y2="4.5" id="路径" stroke-linecap="round"></line>
+                        <line x1="7.4" y1="9.5" x2="9.6" y2="9.5" id="路径" stroke-linecap="round"></line>
+                        <line x1="8.2" y1="0.5" x2="10.2" y2="0.5" id="路径" stroke-linecap="round"></line>
+                        <line x1="2.2" y1="0.5" x2="4.2" y2="0.5" id="路径" stroke-linecap="round"></line>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <text id="text-1" font-family="Helvetica-Bold, Helvetica" font-size="30" font-weight="bold" fill="#FFFFFF">
+            <tspan x="0" y="32">Magic </tspan>
+            <tspan x="93.3544922" y="32" font-family="Beirut">      </tspan>
+            <tspan x="119.985352" y="32">ink</tspan>
+            <tspan x="163.330078" y="32" font-family="Beirut"> </tspan>
+            <tspan x="167.768555" y="32">Power</tspan>
+        </text>
+        <filter x="-17.8%" y="-118.9%" width="135.7%" height="348.6%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="15" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 1   0 0 0 0 0.807843137  0 0 0 1 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="20230707" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="集团首页0710" transform="translate(-809, -43)">
+            <g id="编组-47" transform="translate(719.5, 35.5)">
+                <g id="LOGO" transform="translate(92.5, 10.5)" stroke-width="3">
+                    <line x1="17.2188009" y1="18.797335" x2="7.46158723" y2="7.95509018" id="路径-11" stroke="#2AD7C3"></line>
+                    <path d="M14.2243845,0.623764068 C13.1012568,0.220007211 11.8904861,0 10.62833,0 C4.75846543,0 0,4.75846543 0,10.62833 C0,16.4981946 4.75846543,21.25666 10.62833,21.25666 C16.4981946,21.25666 21.25666,16.4981946 21.25666,10.62833 C21.25666,8.77393054 20.7817434,7.03045379 19.9469027,5.5128922 C19.4546919,4.61815854 18.8373672,3.80195572 18.1184959,3.08785114" id="路径" stroke="#FFFFFF"></path>
+                    <line x1="14.1164212" y1="7.95509018" x2="22.5051036" y2="0" id="路径-11" stroke="#2AD7C3"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="44px" height="43px" viewBox="0 0 44 43" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon-黑" transform="translate(-1220.000000, -493.000000)">
+            <g id="编组-85" transform="translate(895.000000, 388.000000)">
+                <g id="编组-90" transform="translate(30.579519, 94.000000)">
+                    <g id="编组-43" transform="translate(283.000000, 0.000000)">
+                        <g id="编组-66" transform="translate(12.286203, 11.143102)">
+                            <circle id="椭圆形" fill="#FF3737" opacity="0.100000001" cx="21.3568984" cy="21.3568984" r="21.3568984"></circle>
+                            <path d="M21.3568984,9.35689841 C14.7294814,9.35689841 9.35689841,14.7294814 9.35689841,21.3568984 C9.35689841,27.9843154 14.7294814,33.3568984 21.3568984,33.3568984 C27.9843154,33.3568984 33.3568984,27.9843154 33.3568984,21.3568984" id="路径" stroke="#FF3737" stroke-width="2.4" stroke-linecap="round"></path>
+                            <text id="C" font-family="Helvetica" font-size="14" font-weight="normal" fill="#FF3333">
+                                <tspan x="16.8568984" y="25.5">C</tspan>
+                            </text>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

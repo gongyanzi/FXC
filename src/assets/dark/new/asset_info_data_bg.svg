@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="130px" height="131px" viewBox="0 0 130 131" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <rect id="path-1" x="0" y="0.496183206" width="130" height="129.007634" rx="10"></rect>
+        <filter id="filter-3">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.941176 0 0 0 0 0.952941 0 0 0 0 0.964706 0 0 0 1.000000 0"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="0509" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon" transform="translate(-1157.000000, -109.000000)">
+            <g id="编组-15" transform="translate(1157.000000, 109.500000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="蒙版"></g>
+                <g id="编组-3">
+                    <g mask="url(#mask-2)">
+                        <g transform="translate(11.000000, -23.816794)">
+                            <g id="编组-4" stroke="none" stroke-width="1" fill-rule="evenodd">
+                                <g id="编组-2" stroke="#17242B" stroke-width="13.3078947">
+                                    <g id="编组">
+                                        <path d="M70.9839627,3.42846961 L115.238577,28.7838417 C118.98231,30.9287873 121.291651,34.913432 121.291651,39.2280962 L121.291651,89.7795374 C121.291651,94.0942016 118.98231,98.0788463 115.238577,100.223792 L70.9839627,125.579164 C67.2772937,127.702874 62.7227063,127.702874 59.0160373,125.579164 L14.7614231,100.223792 C11.0176903,98.0788463 8.70834875,94.0942016 8.70834875,89.7795374 L8.70834875,39.2280962 C8.70834875,34.913432 11.0176903,30.9287873 14.7614231,28.7838417 L59.0160373,3.42846961 C62.7227063,1.30475953 67.2772937,1.30475953 70.9839627,3.42846961 Z" id="多边形"></path>
+                                    </g>
+                                </g>
+                            </g>
+                            <polyline id="路径-16" stroke="#17242B" stroke-width="13.3078947" stroke-linecap="round" stroke-linejoin="round" points="42.4726754 71.9556036 57.4908918 57.05203 72.5091082 71.9556036 87.5273246 57.05203"></polyline>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="var(--themeColorAlpha70Per)" offset="0%"></stop>
+            <stop stop-color="var(--themeColor)" offset="100%"></stop>
+        </linearGradient>
+        <polygon id="path-2" points="7.72928177 15 9.28729282 10.3459119 7 10.3459119 9.38674033 5 11.7734807 5 10.2154696 8.4591195 13 8.4591195"></polygon>
+        <filter x="-8.3%" y="-5.0%" width="116.7%" height="110.0%" filterUnits="objectBoundingBox" id="filter-3">
+            <feOffset dx="0" dy="1" in="SourceAlpha" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 0.5 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="0129-丁工" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="资产管理-资产详情" transform="translate(-705.000000, -778.000000)" fill-rule="nonzero">
+            <g id="编组-5备份-18" transform="translate(681.000000, 762.000000)">
+                <g id="电压保护" transform="translate(24.000000, 16.000000)">
+                    <g id="风电" transform="translate(2.000000, 4.000000)" fill="url(#linearGradient-1)">
+                        <path d="M14.4765421,0.240495705 C14.6025432,0.430492313 17.7205702,4.18442528 17.7845708,12.3302798 C24.6586303,15.5762219 27.7766574,21.110123 27.9046585,21.3661185 C28.0317805,21.5590587 28.0317805,21.8091668 27.9046585,22.0021071 C27.8386579,22.1301048 27.6486563,22.2561026 27.3946541,22.2561026 C27.1066516,22.2561026 21.1626,22.2041035 15.7485531,18.6341672 L15.7485531,28 L12.2485228,28 L12.2485228,18.6741665 C6.85247604,22.2061035 0.952424912,22.2561026 0.668422451,22.2561026 C0.438825329,22.2424199 0.227775881,22.1255002 0.0944174767,21.9381082 C-0.00514493232,21.78569 -0.0273619946,21.5953688 0.0344169568,21.4241174 L0.0944174767,21.3041196 C0.220418569,21.0481241 3.33844559,14.9382332 10.2125052,12.266281 C10.3385062,4.18442528 13.3925327,0.366493455 13.5205338,0.238495741 C13.776536,-0.0794985804 14.2845404,-0.0794985804 14.4765421,0.238495741 L14.4765421,0.240495705 Z M14.0305382,12.0762844 C13.328026,12.0762844 12.7585272,12.645768 12.7585272,13.3482616 C12.7585272,14.0507553 13.328026,14.6202389 14.0305382,14.6202389 C14.7336028,14.6202389 15.3035493,14.0503076 15.3035493,13.3472617 C15.3035493,12.6442157 14.7336028,12.0742844 14.0305382,12.0742844 L14.0305382,12.0762844 Z" id="形状"></path>
+                    </g>
+                    <g id="编组" transform="translate(19.000000, 17.000000)">
+                        <circle id="椭圆形" fill-opacity="0.6" fill="var(--themeColorAlpha50Per)" cx="10" cy="10" r="10"></circle>
+                        <g id="路径">
+                            <use fill="#FFFFFF" xlink:href="#path-2"></use>
+                            <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-2"></use>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>切片</title>
+    <defs>
+        <linearGradient x1="76.4418033%" y1="28.8901242%" x2="50%" y2="88.28125%" id="linearGradient-1">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.2" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="92.2265514%" y1="11.71875%" x2="8.03415999%" y2="85.7165997%" id="linearGradient-2">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="11.9040822%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.2" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="8.03415999%" y1="0%" x2="8.03415999%" y2="96.6502527%" id="linearGradient-4">
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0.8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="93.7465262%" y1="35.7003697%" x2="10.4496124%" y2="67.8623437%" id="linearGradient-5">
+            <stop stop-color="#00EEE3" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="系统设置" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="系统设置-导航切图" transform="translate(-405.000000, -112.000000)">
+            <g id="导航栏-首页" transform="translate(381.000000, 88.000000)">
+                <g id="首页备份-13" transform="translate(24.000000, 24.000000)">
+                    <g id="编组" transform="translate(3.200000, 2.400000)">
+                        <rect id="矩形" stroke="url(#linearGradient-2)" stroke-width="1.8" fill="url(#linearGradient-1)" x="0.9" y="0.9" width="23.8" height="20.6" rx="3.6"></rect>
+                        <path d="M9.32830808,10.0050253 L13.2553434,6.07798991 C13.3646902,5.9686431 13.5419764,5.9686431 13.6513232,6.07798991 C13.7038334,6.13050009 13.7333333,6.20171919 13.7333333,6.27597981 L13.7333333,10.5 C13.7333333,10.8865993 14.046734,11.2 14.4333333,11.2 L15.7767172,11.2 C16.1633165,11.2 16.4767172,11.5134007 16.4767172,11.9 C16.4767172,12.0856515 16.4029674,12.2636993 16.2716919,12.3949747 L12.3446566,16.3220101 C12.2353098,16.4313569 12.0580236,16.4313569 11.9486768,16.3220101 C11.8961666,16.2694999 11.8666667,16.1982808 11.8666667,16.1240202 L11.8666667,11.9 C11.8666667,11.5134007 11.553266,11.2 11.1666667,11.2 L9.82328283,11.2 C9.4366835,11.2 9.12328283,10.8865993 9.12328283,10.5 C9.12328283,10.3143485 9.19703262,10.1363007 9.32830808,10.0050253 Z" id="矩形" fill="#FFFFFF" opacity="0.5"></path>
+                        <path d="M18.4,21.7 C18.8142136,21.7 19.1892136,21.8678932 19.4606602,22.1393398 C19.7321068,22.4107864 19.9,22.7857864 19.9,23.2 L19.9,26 L6,26.3 L5.7,23.2 C5.7,22.7857864 5.86789322,22.4107864 6.13933983,22.1393398 C6.41078644,21.8678932 6.78578644,21.7 7.2,21.7 Z" id="矩形" stroke="url(#linearGradient-4)" stroke-width="1.8" fill="url(#linearGradient-3)"></path>
+                    </g>
+                    <path d="M24,1.6 C26.6509668,1.6 28.8,3.7490332 28.8,6.4 C28.8,9.0509668 26.6509668,11.2 24,11.2 C21.3490332,11.2 19.2,9.0509668 19.2,6.4 C19.2,3.7490332 21.3490332,1.6 24,1.6 Z M24,3.2 C22.2326888,3.2 20.8,4.6326888 20.8,6.4 C20.8,8.1673112 22.2326888,9.6 24,9.6 C25.7673112,9.6 27.2,8.1673112 27.2,6.4 C27.2,4.6326888 25.7673112,3.2 24,3.2 Z" id="椭圆形" fill="url(#linearGradient-5)" fill-rule="nonzero"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

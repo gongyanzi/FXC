@@ -1,0 +1,367 @@
+@cardWidthL: calc(calc(100% - 36px * 2 - 10px * 2) / 3);
+@cardWidthS: calc(20.8%);
+@cardLeft: 36px;
+@cardBottom: 22px;
+@cardMargin: 16px;
+@cardTop: 8px;
+@cardHeight: calc(calc(100% - @cardBottom - @cardTop - @cardMargin * 2) / 3);
+@card_6_width: calc(calc(78% - @cardLeft * 2 - @cardMargin) * 0.5);
+@card_7_width: calc(calc(78% - @cardLeft * 2 - @cardMargin) * 0.51);
+@card_4_width: calc(calc(78% - @cardLeft * 2 - @cardMargin) * 0.49);
+@card_8_width: calc(100% - @cardWidthS * 2 - @cardMargin * 2);
+.dark-theme{
+  .card {
+    position: absolute;
+    height: @cardHeight;
+    z-index: 9;
+
+    &.invisible {
+      display: none !important;
+    }
+
+    /deep/ .card-header {
+      background-size: auto 100%;
+      background-repeat: no-repeat;
+      background-image: url("../../../assets/dark/center/cardHeader.png");
+    }
+
+    &.card_1, &.card_3 {
+      left: 0;
+      width: @cardWidthS;
+
+      &.card_1 {
+        top: 0;
+        height: 34%;
+      }
+
+      &.card_3 {
+        bottom: 0;
+        height: 65%;
+      }
+    }
+    &.card_8, &.card_9, &.card_10 {
+      right: 0;
+      width: @cardWidthS;
+      height: 32.7%;
+
+      &.card_8 {
+        top: 0;
+      }
+      &.card_9 {
+        top: calc(32% + 13px);
+      }
+      &.card_10 {
+        bottom: 0;
+      }
+    }
+
+    &.card_4 {
+      bottom: calc(35% + 16px);
+      left: calc(@cardLeft + @cardWidthS + @cardMargin);
+      width: @card_4_width;
+      height: 20%;
+    }
+
+    &.card_5, &.card_6, &.card_66, &.card_7 {
+      bottom: @cardBottom;
+
+      &.card_5 {
+        left: 36px;
+        display: none;
+      }
+
+      &.card_6, &.card_66 {
+        // height: 35%;
+        height: 32.6%;
+        bottom: 0;
+        left: calc(@cardWidthS + @cardMargin);
+        // width: @card_6_width;
+        width: @card_8_width;
+
+        /deep/ .card-header {
+          background-image: url("../../../assets/dark/center/cardHeaderLong.png");
+        }
+      }
+
+      &.card_7 {
+        right: @cardLeft;
+        width: @card_7_width;
+        height: 35%;
+        bottom: 0px;
+        /deep/ .card-header {
+          background-image: url("../../../assets/dark/center/card-header-bg-m.png");
+        }
+      }
+    }
+
+    &.card_2 {
+      top: @cardTop;
+      right: calc(@cardWidthS + @cardMargin);
+      width: 600px;
+      height: 15%;
+    }
+  }
+}
+.light-theme{
+  .card {
+    position: absolute;
+    height: @cardHeight;
+    z-index: 9;
+
+    &.invisible {
+      display: none !important;
+    }
+
+    /deep/ .card-header {
+      background-size: auto 100%;
+      background-repeat: no-repeat;
+      background-image: url("../../../assets/white/center/cardHeader.png");
+    }
+
+    &.card_1, &.card_3 {
+      left: 0;
+      width: @cardWidthS;
+
+      &.card_1 {
+        top: 0;
+        height: 34%;
+      }
+
+      &.card_3 {
+        bottom: 0;
+        height: 65%;
+      }
+    }
+    &.card_8, &.card_9, &.card_10 {
+      right: 0;
+      width: @cardWidthS;
+      height: 32.7%;
+
+      &.card_8 {
+        top: 0;
+      }
+      &.card_9 {
+        top: calc(32% + 13px);
+      }
+      &.card_10 {
+        bottom: 0;
+      }
+    }
+
+    &.card_4 {
+      bottom: calc(35% + 16px);
+      left: calc(@cardLeft + @cardWidthS + @cardMargin);
+      width: @card_4_width;
+      height: 20%;
+    }
+
+    &.card_5, &.card_6, &.card_66, &.card_7 {
+      bottom: @cardBottom;
+
+      &.card_5 {
+        left: 36px;
+        display: none;
+      }
+
+      &.card_6, &.card_66 {
+        // height: 35%;
+        height: 32.6%;
+        bottom: 0;
+        left: calc(@cardWidthS + @cardMargin);
+        // width: @card_6_width;
+        width: @card_8_width;
+
+        /deep/ .card-header {
+          background-image: url("../../../assets/white/center/cardHeaderLong.png");
+        }
+      }
+
+      &.card_7 {
+        right: @cardLeft;
+        width: @card_7_width;
+        height: 35%;
+        bottom: 0px;
+        /deep/ .card-header {
+          background-image: url("../../../assets/dark/center/card-header-bg-m.png");
+        }
+      }
+    }
+
+    &.card_2 {
+      top: @cardTop;
+      right: calc(@cardWidthS + @cardMargin);
+      width: 600px;
+      height: 15%;
+    }
+  }
+}
+.project-home {
+
+  &:has(.card_6.fold) {
+    .shadeLeft {
+      bottom: 65%;
+      // box-shadow: -20px 20px 30px 0px rgba(0, 25, 38, 1)
+    }
+  }
+
+  &:has(.card_3.fold):has(.card_4.fold) {
+    .shadeLeft {
+      bottom: unset !important;
+      height: calc(@cardTop + @cardHeight) !important;
+      // box-shadow: -20px 20px 30px 0px rgba(0, 25, 38, 1)
+    }
+  }
+  &:has(.card_1.fold):has(.card_3.fold) {
+    .shadeLeft {
+      display: none;
+    }
+  }
+
+  &:has(.card_1.fold):has(.card_3:not(.fold)) {
+    .shadeLeft {
+      top: calc(@cardTop + @cardHeight) !important;
+      // box-shadow: -60px 0px 30px 20px rgba(0, 25, 38, 1)
+    }
+  }
+
+  &:has(.card_6.fold):not(:has(.card_7.fold)):not(:has(.card_66.visible)) {
+    .shadeBottom {
+      left: 60%;
+      box-shadow: -30px 30px 30px 0px rgba(0, 25, 38, 1)
+    }
+  }
+
+  &:has(.card_7.fold):not(:has(.card_6.fold)), &:has(.card_7.fold):has(.card_66.visible) {
+    .shadeBottom {
+      right: 40%;
+      box-shadow: 30px 30px 30px 0px rgba(0, 25, 38, 1)
+    }
+  }
+
+  &:has(.card_6.fold):has(.card_7.fold):not(:has(.card_66.visible)) {
+    .shadeBottom {
+      width: 0;
+    }
+  }
+
+  &:has(.card_3.fold) {
+    @keyframes moveToLeft {
+      from {
+        left: calc(@cardLeft + @cardWidthS + @cardMargin);
+      }
+
+      to {
+        left: calc(@cardLeft * 2);
+      }
+    }
+
+    .card_4, .card_6, .card_66 {
+      left: calc(@cardLeft * 2);
+      animation: moveToLeft .5s linear 0s 1;
+    }
+  }
+
+  &:has(.card_3.expand) {
+    @keyframes moveToRight {
+      from {
+        left: calc(@cardLeft * 2);
+      }
+      to {
+        left: calc(@cardLeft + @cardWidthS + @cardMargin);
+      }
+    }
+
+    .card_4 {
+      left: calc(@cardLeft + @cardWidthS + @cardMargin);
+      animation: moveToRight .5s linear 0s 1;
+    }
+  }
+
+  &:has(.card_1.fold):has(.card_3.fold):has(.card_6.fold) {
+    .shadeLeft {
+      width: 0;
+    }
+  }
+}
+
+.shadeBottom, .shadeRight, .shadeLeft, .shadeTop, .shadeBottomThin, .shadeLeftThin {
+  position: absolute;
+  bottom: 0;
+  pointer-events: none;
+  opacity: .9;
+  z-index: 8;
+
+  &.shadeTop {
+    top: 0;
+    right: 0;
+    left: 0;
+    height: calc(@cardLeft * 3);
+    // background: linear-gradient(180deg, rgba(0, 25, 38, 1) 0%, rgba(0, 25, 38, 0) 100%);
+    border-radius: 0 0 40px 40px;
+  }
+
+  &.shadeLeft {
+    width: calc(@cardWidthS * 1.2 + @cardLeft);
+    top: 0;
+    left: 0;
+    // background: linear-gradient(90deg, rgba(0, 25, 38, 1) 0%, rgba(0, 25, 38, 1) 80%, rgba(0, 25, 38, 0) 100%);
+    border-radius: 0 40px 40px 0;
+  }
+
+  &.shadeLeftThin {
+    width: calc(@cardLeft * 3);
+    top: 0;
+    left: 0;
+    // background: linear-gradient(90deg, rgba(0, 25, 38, 1) 0%, rgba(0, 25, 38, 0) 100%);
+    border-radius: 0 40px 40px 0;
+  }
+
+  &.shadeRight {
+    right: 0;
+    width: calc(@cardLeft * 3);
+    // background: linear-gradient(270deg, rgba(0, 25, 38, 1) 0%, rgba(0, 25, 38, 0) 100%);
+    border-radius: 40px 0 0 40px;
+    top: 0;
+    bottom: 0;
+  }
+
+  &.shadeBottomThin {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 40px 40px 0 0;
+    height: calc(@cardLeft * 3);
+    // background: linear-gradient(0deg, rgba(0, 25, 38, 1) 0%, rgba(0, 25, 38, 0) 100%);
+  }
+
+  &.shadeBottom {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: calc(@cardHeight * 1.2 + @cardBottom);
+    // background: linear-gradient(0deg, rgba(0, 25, 38, 1) 0%, rgba(0, 25, 38, 1) 80%, rgba(0, 25, 38, 0) 100%);
+    border-radius: 40px 40px 0 0;
+  }
+}
+
+.map-north {
+  position: absolute;
+  left: calc(@cardWidthS + 36px + 44px);
+  top: 8px;
+  width: 84px;
+  height: 84px;
+  background-image: url("../../../assets/dark/center/map-north.png");
+  background-size: 100% 100%;
+  z-index: 9;
+
+  img {
+    width: 37px;
+    object-fit: contain;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    margin: auto;
+  }
+}

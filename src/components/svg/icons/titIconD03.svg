@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="56px" height="56px" viewBox="0 0 56 56" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="7.5（配电结构）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="配电结构备份-2" transform="translate(-1676.000000, -439.000000)">
+            <g id="编组-15" transform="translate(444.000000, 209.000000)">
+                <g id="编组-5备份-14" transform="translate(1216.000000, 226.000000)">
+                    <g id="图标" transform="translate(16.000000, 4.000000)">
+                        <rect id="矩形" x="0" y="0" width="56" height="56"></rect>
+                        <g id="编组-14" transform="translate(13.000000, 27.000000)">
+                            <polygon id="矩形" fill="var(--themeColor)" opacity="0.300000012" points="15 4.25828963e-16 30 8 15 16 -2.74538456e-14 8"></polygon>
+                            <polygon id="矩形" fill="var(--themeColor)" points="-1.10564335e-13 11 15 19 15 16 -2.74538456e-14 8"></polygon>
+                            <polygon id="矩形" fill="var(--themeColor)" opacity="0.600000024" transform="translate(22.500000, 13.500000) scale(-1, 1) translate(-22.500000, -13.500000) " points="15 11 30 19 30 16 15 8"></polygon>
+                        </g>
+                        <g id="编组-14" transform="translate(13.000000, 19.000000)">
+                            <polygon id="矩形" fill="var(--themeColor)" opacity="0.300000012" points="15 4.25828963e-16 30 8 15 16 -2.74538456e-14 8"></polygon>
+                            <polygon id="矩形" fill="var(--themeColor)" points="-1.10564335e-13 11 15 19 15 16 -2.74538456e-14 8"></polygon>
+                            <polygon id="矩形" fill="var(--themeColor)" opacity="0.600000024" transform="translate(22.500000, 13.500000) scale(-1, 1) translate(-22.500000, -13.500000) " points="15 11 30 19 30 16 15 8"></polygon>
+                        </g>
+                        <g id="编组-14" transform="translate(13.000000, 11.000000)">
+                            <polygon id="矩形" fill="var(--themeColor)" opacity="0.300000012" points="15 4.25828963e-16 30 8 15 16 -2.74538456e-14 8"></polygon>
+                            <polygon id="矩形" fill="var(--themeColor)" points="-1.10564335e-13 11 15 19 15 16 -2.74538456e-14 8"></polygon>
+                            <polygon id="矩形" fill="var(--themeColor)" opacity="0.600000024" transform="translate(22.500000, 13.500000) scale(-1, 1) translate(-22.500000, -13.500000) " points="15 11 30 19 30 16 15 8"></polygon>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

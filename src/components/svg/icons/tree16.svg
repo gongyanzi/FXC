@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="7.4（项目配置）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="项目层级-基本信息" transform="translate(-144.000000, -324.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="树-1级备份-2" transform="translate(80.000000, 312.000000)">
+                <g id="良信" transform="translate(64.000000, 12.000000)">
+                    <g id="图层_layers" transform="translate(2.000000, 2.500000)">
+                        <polygon id="路径" points="-3.05286099e-14 2.00150789 6 4.05263158 12 2.00150789 6 -8.8817842e-16"></polygon>
+                        <polyline id="路径" stroke-linecap="round" points="-3.05286099e-14 5.34210526 6 7.36842105 12 5.34210526"></polyline>
+                        <polyline id="路径" stroke-linecap="round" points="-3.05286099e-14 8.97368421 6 11 12 8.97368421"></polyline>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

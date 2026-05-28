@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="逆变器-白" transform="translate(-63.000000, -264.000000)">
+            <g id="良信备份-4" transform="translate(63.000000, 264.000000)">
+                <rect id="矩形" stroke="#fff" x="1.5" y="3.5" width="11" height="9" rx="2"></rect>
+                <rect id="矩形" fill="#fff" x="3" y="6" width="4" height="1"></rect>
+                <rect id="矩形" fill="#fff" x="3" y="1" width="3" height="1"></rect>
+                <rect id="矩形备份" fill="#fff" x="8" y="1" width="3" height="1"></rect>
+                <path d="M6.5,10.4394143 C6.78672252,10.0741061 7.14438669,9.90397662 7.57299252,9.92902601 C8.21590125,9.96660009 8.63392558,10.5667925 9.16039541,10.6084906 C9.5113753,10.6362893 9.88136951,10.5255314 10.270378,10.2762169" id="路径-2" stroke="#fff" stroke-linecap="round"></path>
+            </g>
+        </g>
+    </g>
+</svg>

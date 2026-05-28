@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="23px" height="22px" viewBox="0 0 23 22" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="0829" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="声音icon" transform="translate(-204.000000, -22.000000)" stroke="#829199" stroke-width="1.86">
+            <g id="编组-3备份" transform="translate(204.500000, 22.000000)">
+                <g id="声音1" transform="translate(1.000000, 1.133331)">
+                    <g id="编组" transform="translate(0.789671, 0.789671)">
+                        <polygon id="矩形" stroke-linejoin="round" points="-3.55271368e-15 5.00132517 5.42053527 5.00132517 10.8410705 0.264483063 10.8410705 18.2644831 5.42053527 13.527641 -3.55271368e-15 13.527641"></polygon>
+                        <line x1="14.8176877" y1="6.8264612" x2="14.8176877" y2="11.7025049" id="路径" stroke-linecap="round"></line>
+                        <line x1="18.7943049" y1="4.87604372" x2="18.7943049" y2="13.6529224" id="路径" stroke-linecap="round"></line>
+                    </g>
+                    <line x1="2.67145814" y1="2.67145814" x2="18.26333" y2="18.26333" id="路径-3" stroke-linecap="round"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>展开</title>
+    <g id="事件管理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="事件管理-报警策略-添加报警策略3" transform="translate(-152, -117)" stroke="#FFFFFF" stroke-width="2.25">
+            <g id="编组-7" transform="translate(152, 117)">
+                <g id="展开" transform="translate(11.25, 12) rotate(90) translate(-11.25, -12)translate(3.75, 8.25)">
+                    <path d="M15,2.7554553e-16 L9.62132034,5.37867966 C8.44974747,6.55025253 6.55025253,6.55025253 5.37867966,5.37867966 L8.8817842e-16,2.7554553e-16 L8.8817842e-16,2.7554553e-16" id="路径"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

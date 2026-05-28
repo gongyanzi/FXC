@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>搜索</title>
+    <g id="事件管理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="事件管理-报警策略" transform="translate(-994, -567)" stroke="#00D8C3">
+            <g id="编组-12备份-11" transform="translate(152, 546)">
+                <g id="搜索" transform="translate(844, 23)">
+                    <circle id="椭圆形" cx="5" cy="5" r="4.5"></circle>
+                    <line x1="10" y1="10" x2="7.87867966" y2="7.87867966" id="路径"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

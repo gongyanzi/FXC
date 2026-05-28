@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <defs>
+        <linearGradient x1="0%" y1="3.061617e-15%" x2="100%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FF7966" offset="0%"></stop>
+            <stop stop-color="#FF524D" offset="100%"></stop>
+        </linearGradient>
+        <path d="M3.8458278,-3.82084581e-16 L10.1411861,-1.60638631e-15 C10.9158104,4.13087955e-16 11.183767,0.028047879 11.4807547,0.0964961909 C11.7777424,0.164944503 12.0405265,0.273793248 12.2989288,0.43539498 C12.557331,0.596996712 12.7666378,0.766637789 13.3143799,1.3143799 L18.6856201,6.6856201 C19.2333622,7.23336221 19.4030033,7.44266898 19.564605,7.70107124 C19.7262068,7.95947351 19.8350555,8.22225762 19.9035038,8.51924529 C19.9719521,8.81623297 20,9.08418956 20,9.85881388 L20,16.1541722 C20,17.4914503 19.8607616,17.9763797 19.5993009,18.4652686 C19.3378403,18.9541574 18.9541574,19.3378403 18.4652686,19.5993009 C17.9763797,19.8607616 17.4914503,20 16.1541722,20 L3.8458278,20 C2.50854969,20 2.02362033,19.8607616 1.53473144,19.5993009 C1.04584256,19.3378403 0.662159695,18.9541574 0.400699056,18.4652686 C0.139238417,17.9763797 1.91909492e-16,17.4914503 -3.30292566e-16,16.1541722 L1.03584031e-16,3.8458278 C-6.01853049e-17,2.50854969 0.139238417,2.02362033 0.400699056,1.53473144 C0.662159695,1.04584256 1.04584256,0.662159695 1.53473144,0.400699056 C2.02362033,0.139238417 2.50854969,2.22002145e-16 3.8458278,-3.82084581e-16 Z" id="path-2"></path>
+        <path d="M12,0 L20,0 L20,8 L15.8458278,8 C14.5085497,8 14.0236203,7.86076158 13.5347314,7.59930094 C13.0458426,7.33784031 12.6621597,6.95415744 12.4006991,6.46526856 C12.1392384,5.97637967 12,5.49145031 12,4.1541722 L12,0 L12,0 Z" id="path-4"></path>
+        <filter x="-68.8%" y="-68.8%" width="262.5%" height="262.5%" filterUnits="objectBoundingBox" id="filter-5">
+            <feOffset dx="1" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.847058824   0 0 0 0 0.215686275   0 0 0 0 0.17254902  0 0 0 1 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="2023.8.30（故障预警最新）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="告警详情-有工单-待处理-验收信息弹窗" transform="translate(-680.000000, -651.000000)">
+            <g id="编组-2" transform="translate(640.000000, 155.000000)">
+                <g id="矩形" transform="translate(40.000000, 496.000000)">
+                    <mask id="mask-3" fill="white">
+                        <use xlink:href="#path-2"></use>
+                    </mask>
+                    <use id="蒙版" fill="url(#linearGradient-1)" xlink:href="#path-2"></use>
+                    <text id="PDF" mask="url(#mask-3)" font-family="PingFangSC-Medium, PingFang SC" font-size="8" font-weight="400" line-spacing="8" fill="#FFFFFF">
+                        <tspan x="2" y="17">PDF</tspan>
+                    </text>
+                    <g mask="url(#mask-3)">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-5)" xlink:href="#path-4"></use>
+                        <use fill="#FFBEB2" fill-rule="evenodd" xlink:href="#path-4"></use>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

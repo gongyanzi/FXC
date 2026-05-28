@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>切片</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" opacity="0.800000012">
+        <g id="08-图标" transform="translate(-1296.000000, -432.000000)" stroke="#FFFFFF" stroke-width="1.5">
+            <g id="编组-11备份-5" transform="translate(1278.000000, 432.000000)">
+                <g id="项目首页备份-5" transform="translate(18.000000, 0.000000)">
+                    <path d="M10,2.75 C12.0020322,2.75 13.8145322,3.56148389 15.1265242,4.87347584 C16.4385161,6.18546778 17.25,7.99796778 17.25,10 L17.25,15 C17.25,15.6213203 16.9981602,16.1838203 16.5909903,16.5909903 C16.1838203,16.9981602 15.6213203,17.25 15,17.25 L5,17.25 C4.37867966,17.25 3.81617966,16.9981602 3.40900974,16.5909903 C3.00183983,16.1838203 2.75,15.6213203 2.75,15 L2.75,5 C2.75,4.37867966 3.00183983,3.81617966 3.40900974,3.40900974 C3.81617966,3.00183983 4.37867966,2.75 5,2.75 Z" id="矩形"></path>
+                    <line x1="6.68421053" y1="7.79411765" x2="10.4736842" y2="7.79411765" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                    <line x1="6.68421053" y1="11.0294118" x2="9.21052632" y2="11.0294118" id="路径" stroke-linecap="round" stroke-linejoin="round"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="15px" viewBox="0 0 14 15" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="列表-白" transform="translate(-1798.000000, -595.000000)" stroke="#7DA1B3" stroke-width="1.33333333">
+            <g id="编组-39" transform="translate(1782.000000, 588.000000)">
+                <g id="导出_export" transform="translate(17.000000, 8.000000)">
+                    <path d="M12,7.52631579 C12,9.57894737 10.6666667,13 6,13 C1.33333333,13 0,9.57894737 0,7.52631579" id="路径"></path>
+                    <line x1="6.0026" y1="0.0344123684" x2="6.0026" y2="9.57898158" id="路径"></line>
+                    <polyline id="路径" points="2 4.10526316 6 0 10 4.10526316"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

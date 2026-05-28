@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>用户</title>
+    <g id="0901-FXC新增" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round">
+        <g id="工单详情" transform="translate(-1554, -253)" stroke="currentColor" stroke-width="1.2">
+            <g id="编组-10" transform="translate(1528, 229)">
+                <g id="用户" transform="translate(28, 26)">
+                    <rect id="矩形" stroke-linejoin="round" x="0" y="0" width="12" height="9"></rect>
+                    <line x1="2" y1="12" x2="10" y2="12" id="路径"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

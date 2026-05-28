@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="后台配置-白" transform="translate(-40.000000, -707.000000)">
+            <g id="项目配置备份" transform="translate(42.000000, 709.000000)">
+                <rect id="矩形" stroke="#fff" stroke-width="2.26022013" x="0" y="0" width="20" height="20" rx="1.8081761"></rect>
+                <g id="编组-40" transform="translate(4.811321, 5.754717)">
+                    <g id="编组-37">
+                        <circle id="椭圆形" fill="#2AD7C3" cx="1.88679245" cy="1.88679245" r="1.88679245"></circle>
+                        <line x1="1.88679245" y1="1.83267759" x2="1.88679245" y2="7.4967948" id="路径-7" stroke="#2AD7C3" stroke-width="2.26415094" stroke-linecap="round"></line>
+                    </g>
+                    <g id="编组-37" transform="translate(8.144907, 4.272340) rotate(-180.000000) translate(-8.144907, -4.272340) translate(6.258115, 0.054115)">
+                        <circle id="椭圆形" fill="#2AD7C3" cx="1.88679245" cy="1.88679245" r="1.88679245"></circle>
+                        <line x1="1.88679245" y1="1.83267759" x2="1.88679245" y2="7.4967948" id="路径-7" stroke="#2AD7C3" stroke-width="2.26415094" stroke-linecap="round"></line>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

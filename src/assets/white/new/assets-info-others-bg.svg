@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="130px" height="130px" viewBox="0 0 130 130" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="130" height="130" rx="10"></rect>
+        <filter id="filter-3">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.941176 0 0 0 0 0.952941 0 0 0 0 0.964706 0 0 0 1.000000 0"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="0509" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon" transform="translate(-622.000000, -138.000000)">
+            <g id="编组-97" transform="translate(622.000000, 138.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <use id="蒙版" fill-opacity="0" fill="#D8D8D8" xlink:href="#path-1"></use>
+                <g id="编组" stroke-linejoin="round">
+                    <g mask="url(#mask-2)">
+                        <g transform="translate(21.000000, -22.000000)" id="多边形" stroke="#F0F3F6" stroke-width="12.75">
+                            <polygon points="30.1662551 63.0748971 56.2909984 78.1580247 56.2909984 108.32428 30.1662551 123.407407 4.04151185 108.32428 4.04151185 78.1580247"></polygon>
+                            <polygon points="67.1884774 -4.8714576e-15 93.3132207 15.0831276 93.3132207 45.2493827 67.1884774 60.3325103 41.0637341 45.2493827 41.0637341 15.0831276"></polygon>
+                            <polygon points="104.2107 63.0748971 130.335443 78.1580247 130.335443 108.32428 104.2107 123.407407 78.0859563 108.32428 78.0859563 78.1580247"></polygon>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

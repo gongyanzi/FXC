@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#00B9EE" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#00B9EE" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-3">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <path d="M12,14 C9.23857625,14 7,11.8017989 7,9.09018036 C7,6.37995992 12,0 12,0 C12,0 17,6.37925852 17,9.09018036 C17,11.8017989 14.7614237,14 12,14 Z M9.29714286,6.84569138 C8.83071429,7.72665331 8.4949998,8.56763527 8.4949998,9.16242485 C8.49460067,10.3342618 9.09026503,11.4288645 10.0825825,12.0797928 C11.0749,12.7307211 12.3327342,12.8519538 13.435,12.4029058 C11.0021455,12.0278406 9.20938026,9.96954101 9.20928571,7.55130261 C9.20928571,7.33737475 9.24,7.101002 9.29714286,6.84639279 L9.29714286,6.84569138 Z" id="path-4"></path>
+        <filter x="0.0%" y="0.0%" width="100.0%" height="100.0%" filterUnits="objectBoundingBox" id="filter-5">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 0.5 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="首页白色站点信息" transform="translate(-1812.000000, -543.000000)">
+            <g id="能源费用占比分析" transform="translate(1496.000000, 462.000000)">
+                <g id="编组-21备份" transform="translate(288.000000, 71.000000)">
+                    <g id="矩形" transform="translate(28.000000, 10.000000)">
+                        <ellipse id="椭圆形备份" stroke="url(#linearGradient-1)" stroke-width="2" opacity="0.5" cx="12" cy="17" rx="8" ry="3"></ellipse>
+                        <ellipse id="椭圆形备份-2" stroke="url(#linearGradient-2)" stroke-width="0.5" opacity="0.200000003" cx="12" cy="17" rx="11.75" ry="6.75"></ellipse>
+                        <ellipse id="椭圆形" stroke="url(#linearGradient-1)" stroke-width="2" cx="12" cy="14" rx="8" ry="3"></ellipse>
+                        <g id="形状" fill-rule="nonzero">
+                            <use fill="url(#linearGradient-3)" xlink:href="#path-4"></use>
+                            <use fill="black" fill-opacity="1" filter="url(#filter-5)" xlink:href="#path-4"></use>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

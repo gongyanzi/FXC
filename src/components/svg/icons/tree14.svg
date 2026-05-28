@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="icon" transform="translate(-982.000000, -107.000000)" stroke="currentColor">
+            <g id="良信备份-18" transform="translate(982.000000, 107.000000)">
+                <g id="保护_protect" transform="translate(2.000000, 2.000000)">
+                    <path d="M0,1.41003256 L5.00238889,0 L10,1.41003256 L10,4.30167193 C10,7.34098852 7.98616667,10.0392288 5.00072222,11 C2.01447222,10.0392556 0,7.34039829 0,4.30033048 L0,1.41003256 Z" id="路径"></path>
+                    <polyline id="路径" points="2.5 5.09749881 4.44444444 6.97552469 7.77777778 3.75605176"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

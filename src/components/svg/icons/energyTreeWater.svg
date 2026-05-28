@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="11.8" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="用能分析-分项用能" transform="translate(-112.000000, -773.000000)" stroke="currentColor" stroke-width="1.2">
+            <g id="树-1级备份-15" transform="translate(80.000000, 761.000000)">
+                <g id="良信" transform="translate(32.000000, 12.000000)">
+                    <g id="水位线_water-level" transform="translate(3.000000, 1.000000)">
+                        <path d="M5,13.999965 C7.76143333,13.999965 10,11.6494759 10,8.74997813 C10,3.84999038 5,0 5,0 C5,0 0,3.84999038 0,8.74997813 C0,11.6494759 2.23856667,13.999965 5,13.999965 Z" id="路径" stroke-linecap="round"></path>
+                        <path d="M0,8.75001312 C0,11.6495109 2.23856667,14 5,14 C7.76143333,14 10,11.6495109 10,8.75001312 C10,8.75001312 7,9.8000105 5,8.75001312 C3,7.70001575 0,8.75001312 0,8.75001312 Z" id="路径"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

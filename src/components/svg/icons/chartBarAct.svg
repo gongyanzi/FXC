@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.8.11（分项用能）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="用能分析-分项用能-图表" transform="translate(-1352.000000, -337.000000)" stroke="#fff" stroke-width="1.2">
+            <g id="全屏备份-4" transform="translate(1352.000000, 337.000000)">
+                <g id="表格_table-file" transform="translate(1.500000, 2.000000)">
+                    <path d="M12.35,0 L0.65,0 C0.29101475,0 0,0.298476667 0,0.666666667 L0,11.3333333 C0,11.7015333 0.29101475,12 0.65,12 L12.35,12 C12.708995,12 13,11.7015333 13,11.3333333 L13,0.666666667 C13,0.298476667 12.708995,0 12.35,0 Z" id="路径"></path>
+                    <line x1="0" y1="4" x2="13" y2="4" id="路径" stroke-linecap="round"></line>
+                    <line x1="4.3875" y1="4" x2="4.3875" y2="12" id="路径" stroke-linecap="round"></line>
+                    <line x1="8.6125" y1="4" x2="8.6125" y2="12" id="路径" stroke-linecap="round"></line>
+                    <line x1="0" y1="8" x2="13" y2="8" id="路径" stroke-linecap="round"></line>
+                    <path d="M13,0.666666667 L13,11.3333333 C13,11.7015333 12.708995,12 12.35,12 L0.65,12 C0.29101475,12 0,11.7015333 0,11.3333333 L0,0.666666667" id="路径" stroke-linecap="round"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

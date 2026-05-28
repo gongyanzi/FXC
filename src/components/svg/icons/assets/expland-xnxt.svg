@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="08-图标" transform="translate(-610.000000, -3532.000000)" stroke="var(--fontColorTitle)" stroke-width="1.2">
+            <g id="配电系统备份-9" transform="translate(610.000000, 3532.000000)">
+                <g id="保护_protect" transform="translate(2.000000, 1.000000)">
+                    <path d="M0,1.7945869 L6.00286667,0 L12,1.7945869 L12,5.47485518 C12,9.3430763 9.5834,12.7772003 6.00086667,14 C2.41736667,12.7772344 0,9.34232509 0,5.47314789 L0,1.7945869 Z" id="路径"></path>
+                    <polyline id="路径" stroke-linecap="round" points="3 6.48772576 5.33333333 8.87794051 9.33333333 4.78042951"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

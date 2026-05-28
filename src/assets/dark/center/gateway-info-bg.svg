@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="289px" height="228px" viewBox="0 0 289 228" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#00D8C3" offset="0%"></stop>
+            <stop stop-color="#00D8C3" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#00D8C3" offset="0%"></stop>
+            <stop stop-color="#05141B" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="50%" x2="0%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#00D8C3" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="51.4341128%"></stop>
+            <stop stop-color="#00D8C3" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="首页暗黑设备信息" transform="translate(-1062.000000, -398.000000)">
+            <g id="编组-38" transform="translate(1062.000000, 398.000000)">
+                <path d="M278.792893,0.5 L288.5,10.2071068 L288.5,217.792893 L278.792893,227.5 L10.2071068,227.5 L0.5,217.792893 L0.5,10.2071068 L10.2071068,0.5 L278.792893,0.5 Z" id="矩形" stroke="url(#linearGradient-1)" fill-opacity="0.9" fill="#071425"></path>
+                <path d="M246.446,213.714 L252.343284,220 L247.567164,220 L241,213 L246.446,213.714 Z M251.892,214.429 L257.339,215.143 L261.895522,220 L257.119403,220 L251.892,214.429 Z M262.785,215.857 L268.231,216.572 L271.447761,220 L266.671642,220 L262.785,215.857 Z M273.677,217.286 L279.124,218.001 L281,220 L276.223881,220 L273.677,217.286 Z" id="形状结合备份-3" fill="url(#linearGradient-2)" transform="translate(261.000000, 216.500000) scale(-1, 1) translate(-261.000000, -216.500000) "></path>
+                <path d="M13.446,213.714 L19.3432836,220 L14.5671642,220 L8,213 L13.446,213.714 Z M18.892,214.429 L24.339,215.143 L28.8955224,220 L24.119403,220 L18.892,214.429 Z M29.785,215.857 L35.231,216.572 L38.4477612,220 L33.6716418,220 L29.785,215.857 Z M40.677,217.286 L46.124,218.001 L48,220 L43.2238806,220 L40.677,217.286 Z" id="形状结合备份-6" fill="url(#linearGradient-2)"></path>
+                <polygon id="矩形" fill="url(#linearGradient-3)" opacity="0.400000006" points="1 0 289 0 289 32 1 32"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

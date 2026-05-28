@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="9.5-电能质量" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="电能质量-详情展开" transform="translate(-945.000000, -195.000000)" stroke="var(--themeColor)" stroke-width="1.2">
+            <g id="1号楼备份-3" transform="translate(945.000000, 195.000000)">
+                <g id="速度_speed" transform="translate(1.500000, 1.500000)">
+                    <path d="M9.757605,0.87399325 C8.79983,0.318214 7.6870625,0 6.5,0 C2.9101475,0 0,2.9101475 0,6.5 C0,10.0898525 2.9101475,13 6.5,13 C10.0898525,13 13,10.0898525 13,6.5 C13,5.3211275 12.68618,4.2155425 12.1374825,3.2622525" id="路径"></path>
+                    <path d="M9.083685,3.9163475 C9.083685,3.9163475 7.9826825,6.85581 7.4750325,7.3634925 C6.96735,7.871175 6.1442225,7.871175 5.63654,7.3634925 C5.1288575,6.85581 5.1288575,6.0326825 5.63654,5.525 C6.1442225,5.0173175 9.083685,3.9163475 9.083685,3.9163475 Z" id="路径" stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

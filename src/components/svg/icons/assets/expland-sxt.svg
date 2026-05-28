@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linejoin="round">
+        <g id="08-图标" transform="translate(-1099.000000, -3420.000000)" stroke="var(--fontColorTitle)" stroke-width="1.2">
+            <g id="光伏系统备份-4" transform="translate(1099.000000, 3420.000000)">
+                <g id="水位线_water-level" transform="translate(3.000000, 1.000000)">
+                    <path d="M5,12.9999675 C7.76143333,12.9999675 10,10.8173705 10,8.12497969 C10,3.57499106 5,0 5,0 C5,0 0,3.57499106 0,8.12497969 C0,10.8173705 2.23856667,12.9999675 5,12.9999675 Z" id="路径" stroke-linecap="round"></path>
+                    <path d="M0,8.12501219 C0,10.817403 2.23856667,13 5,13 C7.76143333,13 10,10.817403 10,8.12501219 C10,8.12501219 7,9.10000975 5,8.12501219 C3,7.15001462 0,8.12501219 0,8.12501219 Z" id="路径"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="130px" height="130px" viewBox="0 0 130 130" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <rect id="path-1" x="0" y="0.496183206" width="130" height="129.007634" rx="10"></rect>
+        <filter id="filter-3">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.898039 0 0 0 0 0.917647 0 0 0 0 0.937255 0 0 0 1.000000 0"></feColorMatrix>
+        </filter>
+        <filter id="filter-4">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.047059 0 0 0 0 0.047059 0 0 0 0 0.047059 0 0 0 1.000000 0"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="0509" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon" transform="translate(-316.000000, -138.000000)">
+            <g id="编组-5" transform="translate(316.000000, 138.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <use id="蒙版" fill-opacity="0" fill="#D8D8D8" xlink:href="#path-1"></use>
+                <g id="编组-4">
+                    <g mask="url(#mask-2)">
+                        <g transform="translate(12.000000, -23.816794)">
+                            <g id="编组" stroke="#17242B" stroke-width="12.037037">
+                                <path d="M70.9839627,3.42846961 L115.238577,28.7838417 C118.98231,30.9287873 121.291651,34.913432 121.291651,39.2280962 L121.291651,89.7795374 C121.291651,94.0942016 118.98231,98.0788463 115.238577,100.223792 L70.9839627,125.579164 C67.2772937,127.702874 62.7227063,127.702874 59.0160373,125.579164 L14.7614231,100.223792 C11.0176903,98.0788463 8.70834875,94.0942016 8.70834875,89.7795374 L8.70834875,39.2280962 C8.70834875,34.913432 11.0176903,30.9287873 14.7614231,28.7838417 L59.0160373,3.42846961 C62.7227063,1.30475953 67.2772937,1.30475953 70.9839627,3.42846961 Z" id="多边形"></path>
+                            </g>
+                            <g id="编组-3" stroke-linecap="round">
+                                <g transform="translate(43.333333, 44.197060)">
+                                    <line x1="1.2037037" y1="33.5723437" x2="1.2037037" y2="13.2461041" id="路径-10" stroke="#17242B" stroke-width="12.037037"></line>
+                                    <line x1="21.6666667" y1="33.5723437" x2="21.6666667" y2="1.19451513" id="路径-10" stroke="#17242B" stroke-width="12.037037"></line>
+                                    <line x1="42.1296296" y1="33.5723437" x2="42.1296296" y2="23.4092239" id="路径-10" stroke="#17242B" stroke-width="12.037037"></line>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="296px" height="296px" viewBox="0 0 230 226" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="296" height="296"></rect>
+        <filter x="-93.8%" y="-93.8%" width="187.5%" height="287.5%" filterUnits="objectBoundingBox" id="filter-3">
+            <feGaussianBlur stdDeviation="40" in="SourceGraphic"></feGaussianBlur>
+        </filter>
+    </defs>
+    <g id="7.13（电力监控）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="头像下拉" transform="translate(-1709.000000, -56.000000)">
+            <g id="编组-8" transform="translate(1709.000000, 56.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <g id="矩形"></g>
+                <circle id="椭圆形" fill="var(--themeColor)" opacity="0.100000001" filter="url(#filter-3)" mask="url(#mask-2)" cx="196" cy="0" r="80"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

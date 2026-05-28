@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="9.7-电力监控-配电室" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="电力监控-配电室" transform="translate(-629.000000, -802.000000)">
+            <g id="编组-2备份-3" transform="translate(452.000000, 802.000000)">
+                <g id="故障图标备份" transform="translate(177.000000, 0.000000)">
+                    <g id="无线网络_wifi" transform="translate(1.000000, 4.000000)">
+                        <path d="M0,2.74665411 C0.20608,2.55424029 0.418327,2.37192992 0.63609,2.199723 C4.562985,-0.905439527 10.283735,-0.723132604 14,2.74665411" id="路径" stroke="#00D8C3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M11.9,5.10310273 C9.1938,2.43689544 4.8062,2.43689544 2.1,5.10310273" id="路径" stroke="#00D8C3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M9.8,7.34955134 C8.253595,5.82599939 5.746405,5.82599939 4.2,7.34955134" id="路径" stroke="#00D8C3" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M7,10 C7.483245,10 7.875,9.61403443 7.875,9.13793091 C7.875,8.66182739 7.483245,8.27586182 7,8.27586182 C6.516755,8.27586182 6.125,8.66182739 6.125,9.13793091 C6.125,9.61403443 6.516755,10 7,10 Z" id="路径" fill="#00D8C3"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

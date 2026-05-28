@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.5.7" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="新建报表备份" transform="translate(-40.000000, -137.000000)" stroke="#334365" stroke-width="1.2">
+            <g id="电压偏差备份" transform="translate(40.000000, 137.000000)">
+                <g id="文件添加1_file-addition-one" transform="translate(2.000000, 1.000000)">
+                    <path d="M12,7.125 L12,3.75 L8.625,0 L0.75,0 C0.33578625,0 0,0.33578625 0,0.75 L0,13.25 C0,13.664225 0.33578625,14 0.75,14 L5.25,14" id="路径"></path>
+                    <line x1="9.375" y1="8.375" x2="9.375" y2="13.625" id="路径"></line>
+                    <polyline id="路径" points="6.75 11 9.375 11 12 11"></polyline>
+                    <polyline id="路径" points="8.25 0 8.25 3.75 12 3.75"></polyline>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

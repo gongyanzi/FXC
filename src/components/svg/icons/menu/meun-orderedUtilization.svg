@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="08-图标" transform="translate(-1073.000000, -847.000000)">
+            <g id="数据概览" transform="translate(1073.000000, 847.000000)">
+                <path d="M7.60093384,9.90814599 L7.6,14 C7.6,14.3313708 7.33137085,14.6 7,14.6 C6.66862915,14.6 6.4,14.3313708 6.4,14 L6.400077,9.90846373 C6.58946287,9.96793793 6.79098719,10 7,10 C7.20938472,10 7.41125427,9.96782372 7.60093384,9.90814599 Z M3.60093384,13.908146 L3.6,14 C3.6,14.3313708 3.33137085,14.6 3,14.6 C2.66862915,14.6 2.4,14.3313708 2.4,14 L2.39991103,13.9084116 C2.58934513,13.9679192 2.79092613,14 3,14 C3.20938472,14 3.41125427,13.9678237 3.60093384,13.908146 Z M3,7.4 C3.33137085,7.4 3.6,7.66862915 3.6,8 L3.60093384,10.091854 C3.41125427,10.0321763 3.20938472,10 3,10 C2.79092613,10 2.58934513,10.0320808 2.39991103,10.0915884 L2.4,8 C2.4,7.66862915 2.66862915,7.4 3,7.4 Z M7,4.4 C7.33137085,4.4 7.6,4.66862915 7.6,5 L7.60093384,6.09185401 C7.41125427,6.03217628 7.20938472,6 7,6 C6.79098719,6 6.58946287,6.03206207 6.400077,6.09153627 L6.4,5 C6.4,4.66862915 6.66862915,4.4 7,4.4 Z" id="形状结合" fill="currentColor" fill-rule="nonzero"></path>
+                <circle id="椭圆形" stroke="currentColor" stroke-width="1.2" cx="7" cy="8" r="1.4"></circle>
+                <circle id="椭圆形备份" stroke="currentColor" stroke-width="1.2" cx="3" cy="12" r="1.4"></circle>
+                <path d="M14,4 L14,7 M11,7 L11,6" id="形状" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+                <g id="消费_consume" transform="translate(10.000000, 9.000000)" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2">
+                    <polyline id="路径" points="0.333333333 0 2 1.5625 3.66666667 0"></polyline>
+                    <line x1="0" y1="1.875" x2="4" y2="1.875" id="路径"></line>
+                    <line x1="0" y1="3.75" x2="4" y2="3.75" id="路径"></line>
+                    <line x1="2" y1="1.875" x2="2" y2="5" id="路径"></line>
+                </g>
+                <polyline id="路径-3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" points="2 6 7 1.99090669 10 4 14 1.00053918"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>

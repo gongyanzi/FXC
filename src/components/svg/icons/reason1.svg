@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="18px" viewBox="0 0 18 18" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="2023.8.30（故障预警最新）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="告警详情-有工单-待处理-验收信息弹窗" transform="translate(-664.000000, -244.000000)">
+            <g id="编组-2" transform="translate(640.000000, 155.000000)">
+                <g id="客户信息" transform="translate(24.000000, 89.000000)">
+                    <g id="警示文件_file-tips" transform="translate(2.250000, 2.250000)">
+                        <path
+                            d="M0.703125,13.5 L12.796875,13.5 C13.1852109,13.5 13.5,13.1978025 13.5,12.825 L13.5,3.375 L9.984375,3.375 L9.984375,0 L0.703125,0 C0.314799609,0 0,0.302207625 0,0.675 L0,12.825 C0,13.1978025 0.314799609,13.5 0.703125,13.5 Z"
+                            id="路径" stroke="var(--fontColorTitle)" stroke-width="1.2"
+                            stroke-linecap="round" stroke-linejoin="round"></path>
+                        <line x1="9.984375" y1="0" x2="13.5" y2="3.375" id="路径"
+                            stroke="var(--fontColorTitle)" stroke-width="1.2" stroke-linecap="round"
+                            stroke-linejoin="round"></line>
+                        <line x1="6.75" y1="3.9375" x2="6.75" y2="7.3125" id="路径"
+                            stroke="var(--fontColorTitle)" stroke-width="1.2" stroke-linecap="round"
+                            stroke-linejoin="round"></line>
+                        <path
+                            d="M6.75,10.6875 C7.23540234,10.6875 7.62890625,10.3097362 7.62890625,9.84375 C7.62890625,9.37776375 7.23540234,9 6.75,9 C6.26459766,9 5.87109375,9.37776375 5.87109375,9.84375 C5.87109375,10.3097362 6.26459766,10.6875 6.75,10.6875 Z"
+                            id="路径" fill="var(--fontColorTitle)"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

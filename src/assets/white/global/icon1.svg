@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="25px" height="25px" viewBox="0 0 25 25" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <defs>
+        <linearGradient x1="70.457604%" y1="50%" x2="15.2574633%" y2="81.4878197%" id="linearGradient-1">
+            <stop stop-color="#57D9C4" offset="0%"></stop>
+            <stop stop-color="#26BFA6" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="50%" x2="0%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#CEFEF6" offset="0%"></stop>
+            <stop stop-color="#B7FEF2" offset="100%"></stop>
+        </linearGradient>
+        <path d="M0.807476671,4.59941401 L5.80747667,0.885730778 C6.51552431,0.359837848 7.48447569,0.359837848 8.19252333,0.885730778 L13.1925233,4.59941401 C13.7005279,4.9767276 14,5.57219564 14,6.20499431 L14,12 C14,13.1045695 13.1045695,14 12,14 L2,14 C0.8954305,14 1.3527075e-16,13.1045695 0,12 L0,6.20499431 C3.66593723e-16,5.57219564 0.299472131,4.9767276 0.807476671,4.59941401 Z" id="path-3"></path>
+        <filter x="-58.8%" y="-49.0%" width="217.5%" height="198.0%" filterUnits="objectBoundingBox" id="filter-5">
+            <feGaussianBlur stdDeviation="4" in="SourceGraphic"></feGaussianBlur>
+        </filter>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="电站概览暗黑" transform="translate(-243.000000, -17.000000)">
+            <g id="编组-66" transform="translate(243.000000, 17.000000)">
+                <g id="平台icon" transform="translate(0.000000, 0.500000)">
+                    <rect id="矩形" fill="url(#linearGradient-1)" x="0" y="0" width="20.4226382" height="24.5" rx="3"></rect>
+                    <rect id="矩形" fill="#FFFFFF" x="6.21131912" y="5.11511417" width="8" height="2" rx="1"></rect>
+                    <rect id="矩形" fill="#FFFFFF" x="6.21131912" y="5.11511417" width="8" height="2" rx="1"></rect>
+                    <rect id="矩形" fill="#FFFFFF" x="6.21131912" y="11.0573618" width="4.99833733" height="2" rx="1"></rect>
+                    <g id="矩形" transform="translate(10.211319, 10.500000)">
+                        <mask id="mask-4" fill="white">
+                            <use xlink:href="#path-3"></use>
+                        </mask>
+                        <use id="蒙版" fill="url(#linearGradient-2)" xlink:href="#path-3"></use>
+                        <rect fill="#26BFA6" opacity="0.456807454" filter="url(#filter-5)" mask="url(#mask-4)" x="-10.2113191" y="-10.5" width="20.4226382" height="24.5" rx="3"></rect>
+                        <path d="M4.08766182,9.09270024 L8.91233818,9.09270024 C9.46462293,9.09270024 9.91233818,9.54041549 9.91233818,10.0927002 L9.91233818,12.0826234 C9.91233818,12.6349081 9.46462293,13.0826234 8.91233818,13.0826234 L4.08766182,13.0826234 L4.08766182,13.0826234 L4.08766182,9.09270024 Z" fill="#FFFFFF" mask="url(#mask-4)" transform="translate(7.000000, 11.087662) rotate(-90.000000) translate(-7.000000, -11.087662) "></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

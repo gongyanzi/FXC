@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="88px" height="92px" viewBox="0 0 88 92" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title></title>
+    <defs>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#66B3FF" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#66B3FF" offset="0%"></stop>
+            <stop stop-color="#00D8C3" offset="100%"></stop>
+        </linearGradient>
+        <path d="M44,81.88 C63.7441798,81.88 79.75,65.8159768 79.75,46 C79.75,26.1840232 63.7441798,10.12 44,10.12 C24.2558202,10.12 8.25,26.1840232 8.25,46 C8.25,65.8159768 24.2558202,81.88 44,81.88 Z" id="path-3"></path>
+        <mask id="mask-4" maskContentUnits="userSpaceOnUse" maskUnits="objectBoundingBox" x="0" y="0" width="71.5" height="71.76" fill="white">
+            <use xlink:href="#path-3"></use>
+        </mask>
+        <polygon id="path-5" points="11 14.0166667 11 8.6 6 16.1833333 9 16.1833333 9 21.6 14 14.0166667"></polygon>
+        <filter x="-50.0%" y="-30.8%" width="200.0%" height="161.5%" filterUnits="objectBoundingBox" id="filter-6">
+            <feGaussianBlur stdDeviation="2.5" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="-3" dy="-3" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.184313725   0 0 0 0 0.976470588   0 0 0 0 0.984313725  0 0 0 0.5 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="11.29-微电网修改" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="源网荷储新-1207" transform="translate(-1569.000000, -816.000000)">
+            <g id="模块1备份-5" transform="translate(1542.000000, 746.000000)">
+                <g id="编组-40" transform="translate(16.000000, 62.000000)">
+                    <g id="编组-12" transform="translate(11.000000, 8.000000)">
+                        <g id="编组-2">
+                            <ellipse id="椭圆形" stroke="url(#linearGradient-1)" stroke-width="1.2" cx="44" cy="46" rx="43.4" ry="43.56"></ellipse>
+                            <ellipse id="椭圆形" stroke="#2FF9FB" stroke-width="1.2" opacity="0.100000001" cx="44" cy="46" rx="25.0666667" ry="25.16"></ellipse>
+                            <ellipse id="椭圆形" fill="#2FF9FB" cx="44" cy="1.84" rx="1.83333333" ry="1.84"></ellipse>
+                            <ellipse id="椭圆形备份-43" fill="#2FF9FB" cx="44" cy="90.16" rx="1.83333333" ry="1.84"></ellipse>
+                        </g>
+                        <use id="椭圆形" stroke="url(#linearGradient-2)" mask="url(#mask-4)" stroke-width="14.6666667" opacity="0.400000006" stroke-dasharray="7.333333333333333,0.9166666666666666" xlink:href="#path-3"></use>
+                        <g id="编组-9" transform="translate(34.000000, 32.000000)">
+                            <ellipse id="椭圆形" stroke="#00D8C3" fill="#00D8C3" opacity="0.600000024" cx="10" cy="3" rx="9.5" ry="2.5"></ellipse>
+                            <ellipse id="椭圆形" stroke="#00D8C3" fill="#00D8C3" cx="10" cy="3" rx="3.5" ry="1"></ellipse>
+                            <path d="M0.5,4.577 L0.6539016,4.68182462 C1.18459591,5.02394873 1.9078283,5.3370045 2.78525825,5.60023349 C4.63167168,6.15415752 7.18210289,6.5 10,6.5 C12.7561357,6.5 15.2563916,6.16924308 17.0919831,5.63645808 C18.0708335,5.35234431 18.8660687,5.00784636 19.4255588,4.62947907 L19.489,23.415 L19.3460984,23.3181754 C18.8817409,23.0188168 18.2699714,22.7417136 17.5364751,22.5007725 L17.2147418,22.3997665 C15.3683283,21.8458425 12.8178971,21.5 10,21.5 C7.24386433,21.5 4.74360843,21.8307569 2.90801691,22.3635419 C1.92916651,22.6476557 1.13393127,22.9921536 0.574441176,23.3705209 L0.504983346,23.4185429 L0.5,4.577 Z" id="形状结合" stroke="#00D8C3" fill="#00D8C3" opacity="0.200000003"></path>
+                            <ellipse id="椭圆形备份" stroke="#00D8C3" fill="#00D8C3" opacity="0.300000012" cx="10" cy="25" rx="9.5" ry="2.5"></ellipse>
+                            <g id="路径">
+                                <use fill="#00D8C3" fill-rule="evenodd" xlink:href="#path-5"></use>
+                                <use fill="black" fill-opacity="1" filter="url(#filter-6)" xlink:href="#path-5"></use>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

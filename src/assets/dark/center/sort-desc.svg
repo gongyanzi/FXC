@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title>切片</title>
+    <g id="10-22-陈伟可视化" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="风格2备份-5" transform="translate(-1259.000000, -625.000000)" stroke="#FFFFFF" stroke-width="1.07142857">
+            <g id="降序" transform="translate(1259.000000, 625.000000)">
+                <g id="降序排序_sort-amount-down" transform="translate(2.000000, 2.500000)">
+                    <line x1="4.59459459" y1="0.264705882" x2="10" y2="0.264705882" id="路径"></line>
+                    <line x1="2.16216216" y1="9" x2="0" y2="6.88235294" id="路径"></line>
+                    <line x1="2.16216216" y1="0" x2="2.16216216" y2="9" id="路径"></line>
+                    <line x1="4.59459459" y1="2.91176471" x2="8.91891892" y2="2.91176471" id="路径"></line>
+                    <line x1="4.59459459" y1="5.55882353" x2="7.83783784" y2="5.55882353" id="路径"></line>
+                    <line x1="4.59459459" y1="8.20588235" x2="6.75675676" y2="8.20588235" id="路径"></line>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,96 @@
+{
+  "name": "magic_link_power",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint",
+    "prepare": "husky install",
+    "fix": "eslint --fix --ext .js,.vue src"
+  },
+  "dependencies": {
+    "@amap/amap-jsapi-loader": "^1.0.1",
+    "@antv/layout": "^0.3.25",
+    "@logicflow/core": "^2.0.0-beta.2",
+    "@logicflow/extension": "^2.0.0-beta.2",
+    "@vue-office/docx": "^1.6.3",
+    "@vue-office/pdf": "^2.0.10",
+    "axios": "^1.7.9",
+    "core-js": "^2.6.5",
+    "dayjs": "^1.8.36",
+    "drag-tree-table": "^2.2.0",
+    "echarts": "^5.6.0",
+    "echarts-gl": "^2.0.9",
+    "echarts-liquidfill": "^3.1.0",
+    "element-china-area-data": "^6.0.2",
+    "element-resize-detector": "^1.2.4",
+    "element-ui": "^2.12.0",
+    "file-saver": "^2.0.5",
+    "flv.js": "^1.6.2",
+    "jspdf": "^2.5.1",
+    "lodash": "^4.17.21",
+    "lodash-es": "^4.17.21",
+    "modern-screenshot": "^4.4.33",
+    "moment": "^2.29.4",
+    "numeral": "^2.0.6",
+    "pdfjs-dist": "^2.5.207",
+    "print-js": "^1.6.0",
+    "qs": "^6.11.2",
+    "sm-crypto": "^0.3.13",
+    "sortablejs": "^1.15.0",
+    "speak-tts": "^2.0.8",
+    "uglifyjs-webpack-plugin": "^2.2.0",
+    "v-charts": "^1.19.0",
+    "v-viewer": "^1.6.4",
+    "vue": "^2.6.10",
+    "vue-demi": "^0.14.10",
+    "vue-dragscroll": "^3.0.1",
+    "vue-grid-layout": "^2.3.12",
+    "vue-pdf": "^4.2.0",
+    "vue-printjs": "^1.0.0",
+    "vue-router": "^3.0.3",
+    "vue-seamless-scroll": "^1.1.23",
+    "vue-spinkit": "^1.4.1",
+    "vue-tree-color": "^2.3.2",
+    "vue-virtual-scroll-list": "^2.3.5",
+    "vuedraggable": "^2.24.3",
+    "vuex": "^3.0.1"
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-nullish-coalescing-operator": "^7.18.6",
+    "@babel/plugin-proposal-optional-chaining": "^7.21.0",
+    "@vue/cli-plugin-babel": "^3.8.0",
+    "@vue/cli-plugin-eslint": "^3.8.0",
+    "@vue/cli-service": "^3.8.0",
+    "babel-eslint": "^10.0.1",
+    "babel-plugin-component": "^1.1.1",
+    "babel-plugin-transform-remove-console": "^6.9.4",
+    "compression-webpack-plugin": "^3.0.0",
+    "css-vars-ponyfill": "^2.4.8",
+    "eslint": "^7.32.0",
+    "eslint-plugin-vue": "^9.15.1",
+    "husky": "^8.0.3",
+    "less": "^3.0.4",
+    "less-loader": "^4.1.0",
+    "style-resources-loader": "^1.5.0",
+    "svg-sprite-loader": "^6.0.11",
+    "vue-cli-plugin-style-resources-loader": "^0.1.5",
+    "vue-template-compiler": "^2.6.10",
+    "xlsx": "^0.17.5"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "eslint --fix \"src/**/*.{js,vue,wpy}\""
+    }
+  },
+  "postcss": {
+    "plugins": {
+      "autoprefixer": {}
+    }
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions"
+  ]
+}

@@ -1,0 +1,21 @@
+var(--fontColorTitle)<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="var(--themeColorAlpha70Per)" offset="0%"></stop>
+            <stop stop-color="var(--themeColor)" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="08-图标" transform="translate(-144.000000, -2708.000000)" fill-rule="nonzero">
+            <g id="编组-5备份-19" transform="translate(120.000000, 2692.000000)">
+                <g id="电压保护" transform="translate(24.000000, 16.000000)">
+                    <rect id="矩形" fill="url(#linearGradient-1)" x="4" y="4" width="15" height="15" rx="3"></rect>
+                    <rect id="矩形备份-2" fill="url(#linearGradient-1)" x="4" y="21" width="15" height="15" rx="3"></rect>
+                    <rect id="矩形备份" fill-opacity="0.6" fill="var(--themeColorAlpha50Per)" transform="translate(28.500000, 11.500000) rotate(-315.000000) translate(-28.500000, -11.500000) " x="21.5" y="4.5" width="14" height="14" rx="3"></rect>
+                    <rect id="矩形备份-3" fill="url(#linearGradient-1)" x="21" y="21" width="15" height="15" rx="3"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

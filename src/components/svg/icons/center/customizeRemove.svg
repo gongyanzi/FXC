@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-1">
+            <stop stop-color="var(--themeColor)" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="var(--themeColor)" stop-opacity="0.5" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-2" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="集团首页浮动模块1" transform="translate(-904.1015, -176.8694)" stroke="var(--themeColor)" stroke-width="2">
+            <g id="关闭" transform="translate(904.1015, 176.8694)">
+                <rect id="矩形" x="1" y="1" width="26" height="26" rx="7" fill="url(#linearGradient-1)"></rect>
+                <line x1="9.87501024" y1="9.87501024" x2="18.4713061" y2="18.4713061" id="路径-5" stroke-linecap="round" stroke-linejoin="round"></line>
+                <line x1="18.1249898" y1="9.87501024" x2="9.52869388" y2="18.4713061" id="路径-5" stroke-linecap="round" stroke-linejoin="round"></line>
+            </g>
+        </g>
+    </g>
+</svg>

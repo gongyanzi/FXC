@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="50px" height="50px" viewBox="0 0 50 50" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>监测点</title>
+    <defs>
+        <linearGradient x1="41.9110447%" y1="23.3763662%" x2="41.9110447%" y2="205.552094%" id="linearGradient-1">
+            <stop stop-color="#00EFDD" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00EFDD" offset="100%"></stop>
+        </linearGradient>
+        <circle id="path-2" cx="24" cy="24" r="19.2"></circle>
+        <linearGradient x1="100%" y1="100%" x2="100%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#00EFDD" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00EFDD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="6.51298607%" x2="50%" y2="203.57738%" id="linearGradient-4">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#00EFDD" offset="100%"></stop>
+        </linearGradient>
+        <path d="M18,9.10863599 C18,4.07794988 13.9705532,0 8.99990205,0 C4.02939087,0 0,4.07794988 0,9.10863599 C0,9.2683002 0.0155318855,9.42263208 0.0236756308,9.57893581 C0.0162874907,9.65614341 0,9.73060153 0,9.80983652 C0,15.4161081 8.30771168,21.7664887 8.30771168,21.7664887 C8.30771168,21.7664887 8.99998601,22.2918892 9.69228832,21.7664887 C10.3845626,21.240505 18,15.4161081 18,9.80983652 C18,9.73060153 17.9837125,9.65614341 17.9763244,9.57893581 C17.9843842,9.42263208 18,9.2683002 18,9.10863599 L18,9.10863599 Z M8.99990205,12.612889 C7.08796893,12.612889 5.53847445,11.0443249 5.53847445,9.10863599 C5.53847445,7.1743079 7.08794094,5.60568832 8.99990205,5.60568832 C10.9119471,5.60568832 12.4615255,7.1743079 12.4615255,9.10863599 C12.4615255,11.0443249 10.9119471,12.612889 8.99990205,12.612889 L8.99990205,12.612889 Z" id="path-5"></path>
+        <filter x="-58.3%" y="-34.1%" width="216.7%" height="195.5%" filterUnits="objectBoundingBox" id="filter-6">
+            <feOffset dx="0" dy="3" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="3" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.186521909   0 0 0 0 0.217864256   0 0 0 0 0.252689085  0 0 0 0.576567963 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="页面-2" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="良信智慧管理平台4.0" transform="translate(-746, -816)">
+            <g id="编组-16" transform="translate(519.5, 217.0726)">
+                <g id="监测点-2" transform="translate(226.5, 598.9274)">
+                    <g id="监测点" transform="translate(1, 1)">
+                        <g id="编组-23">
+                            <g id="椭圆形">
+                                <use fill="#2B333D" xlink:href="#path-2"></use>
+                                <circle stroke="#89FFF6" stroke-width="1.8" stroke-linejoin="square" fill="url(#linearGradient-1)" cx="24" cy="24" r="18.3"></circle>
+                            </g>
+                            <path d="M48,24 C48,10.745166 37.254834,0 24,0 C10.745166,0 0,10.745166 0,24 C0,37.254834 10.745166,48 24,48" id="路径" stroke="url(#linearGradient-3)" stroke-width="1.2" stroke-linecap="round"></path>
+                        </g>
+                        <g id="形状" transform="translate(15, 13)">
+                            <use fill="black" fill-opacity="1" filter="url(#filter-6)" xlink:href="#path-5"></use>
+                            <use fill="url(#linearGradient-4)" fill-rule="evenodd" xlink:href="#path-5"></use>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

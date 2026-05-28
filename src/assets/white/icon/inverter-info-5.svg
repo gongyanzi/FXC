@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="逆变器详情-白" transform="translate(-1004.000000, -432.000000)">
+            <g id="编组-10" transform="translate(376.000000, 146.000000)">
+                <g id="编组-30" transform="translate(414.000000, 114.000000)">
+                    <g id="电压保护" transform="translate(214.000000, 172.000000)">
+                        <g id="编组-2" fill="#FF9F1A" opacity="0.100000001">
+                            <rect id="矩形" x="0" y="0" width="40" height="40" rx="8"></rect>
+                        </g>
+                        <path d="M27.95862,11.25 L12.0452718,11.25 C11.6060918,11.25 11.25,11.5997409 11.25,12.0310881 L11.25,29.2189119 C11.25,29.6502591 11.6060918,30 12.0452718,30 L27.9546635,30 C28.3938434,30 28.7499679,29.6502591 28.7499679,29.2189119 L28.7499679,12.0310881 C28.7538918,11.5997409 28.3978,11.25 27.95862,11.25 Z" id="路径" fill="#FF9F1A" fill-rule="nonzero"></path>
+                        <path d="M13.75,23.75 L16.2667758,23.75 C17.5087305,19.5833333 18.7566218,17.5 20.0104499,17.5 C21.2642779,17.5 22.5231328,19.5833333 23.7870147,23.75 L26.25,23.75" id="路径" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

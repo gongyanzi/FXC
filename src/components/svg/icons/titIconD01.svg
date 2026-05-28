@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="56px" height="56px" viewBox="0 0 56 56" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <title></title>
+    <g id="7.5（配电结构）" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="配电结构备份-2" transform="translate(-1128.000000, -217.000000)">
+            <g id="编组-15" transform="translate(444.000000, 209.000000)">
+                <g id="编组-5" transform="translate(668.000000, 0.000000)">
+                    <g id="图标" transform="translate(16.000000, 8.000000)">
+                        <rect id="矩形" x="0" y="0" width="56" height="56"></rect>
+                        <g id="编组-4" transform="translate(3.000000, 6.000000)">
+                            <path d="M39.9999964,26.459 L48.4819187,31.1237841 C49.1579633,31.4956086 49.1760946,32.4605336 48.5144958,32.8574929 L28.5144958,44.8574929 C28.2026166,45.0446204 27.8137284,45.0476584 27.4989637,44.8654263 L8.49896373,33.8654263 C7.84840351,33.4887862 7.83043417,32.5559255 8.46600701,32.1545111 L15.9999964,27.3959996 L15.9999964,29.7609996 L10.932,32.962 L27.992,42.839 L45.994,32.037 L39.9999964,28.74 L39.9999964,26.459 Z" id="形状结合" fill="var(--themeColor)" fill-rule="nonzero" opacity="0.5"></path>
+                            <g id="编组-2" transform="translate(40.000000, 7.000000)">
+                                <path d="M2,0 L8,4 L3,7 L3,10.667 L0,8.667 L0,7.4 L1.895,6.263 L0,5 L0,1.2 L2,0 Z M8,7.667 L9.884,8.922 L8,10 L8,7.667 Z" id="形状结合" fill="var(--themeColor)" opacity="0.300000012"></path>
+                                <polygon id="矩形" fill="var(--themeColor)" points="4.99600361e-15 5 3 7 3 19 4.99600361e-15 17"></polygon>
+                                <path d="M8,4 L8,10 L10,8.856 L10,15 L3,19 L3,7 L8,4 Z" id="形状结合" fill="var(--themeColor)" opacity="0.600000024"></path>
+                            </g>
+                            <g id="编组-2备份" transform="translate(11.000000, 18.500000) scale(-1, 1) translate(-11.000000, -18.500000) translate(6.000000, 10.000000)">
+                                <path d="M3,5 L0,3 L5,0 L8,2 L6.684,2.789 L3,5 Z M8,3.666 L9.884,4.922 L8,6 L8,3.666 Z" id="形状结合" fill="var(--themeColor)" opacity="0.300000012"></path>
+                                <polygon id="矩形" fill="var(--themeColor)" opacity="0.600000024" points="4.99600361e-15 3 3 5 3 17 4.99600361e-15 15"></polygon>
+                                <path d="M8,2 L8,6 L10,4.856 L10,8.599 L6,11 L6,15.285 L3,17 L3,5 L8,2 Z" id="形状结合" fill="var(--themeColor)"></path>
+                            </g>
+                            <polygon id="矩形" fill="var(--themeColor)" points="16 7 28 14 28 40 16 33"></polygon>
+                            <path d="M40,7 L40,33 L28,40 L28,14 L40,7 Z M32,23.75 L30,25 L30,36 L32,34.75 L32,23.75 Z M35,21.875 L33,23.125 L33,34.125 L35,32.875 L35,21.875 Z M38,20 L36,21.25 L36,32.25 L38,31 L38,20 Z M32,18.75 L30,20 L30,24 L32,22.75 L32,18.75 Z M35,16.875 L33,18.125 L33,22.125 L35,20.875 L35,16.875 Z M38,15 L36,16.25 L36,20.25 L38,19 L38,15 Z M32,13.75 L30,15 L30,19 L32,17.75 L32,13.75 Z M35,11.875 L33,13.125 L33,17.125 L35,15.875 L35,11.875 Z M38,10 L36,11.25 L36,15.25 L38,14 L38,10 Z" id="形状结合" fill="var(--themeColor)" opacity="0.600000024"></path>
+                            <path d="M28,0 L40,7 L28,14 L16,7 L22.207,3.379 L28,7 L37,7 L28,2 L24.571,2 L28,0 Z" id="形状结合" fill="var(--themeColor)" opacity="0.300000012"></path>
+                            <polygon id="矩形" fill="var(--themeColor)" points="20 2 28 7 28 12 20 7"></polygon>
+                            <polygon id="矩形" fill="var(--themeColor)" opacity="0.5" points="20 2 28 7 37 7 28 2"></polygon>
+                            <polygon id="矩形" fill="var(--themeColor)" opacity="0.600000024" points="28 7 37 7 28 12"></polygon>
+                            <g id="编组-3" transform="translate(0.000000, 18.000000)">
+                                <polygon id="矩形" fill="var(--themeColor)" points="0 3 5 6 5 14 0 11"></polygon>
+                                <polygon id="矩形" fill="var(--themeColor)" opacity="0.300000012" points="0 3 5 6 10 3 5 -1.16573418e-14"></polygon>
+                                <polygon id="矩形备份" fill="var(--themeColor)" opacity="0.600000024" transform="translate(7.500000, 8.500000) scale(-1, 1) translate(-7.500000, -8.500000) " points="5 3 10 6 10 14 5 11"></polygon>
+                            </g>
+                            <g id="编组-3备份" transform="translate(3.000000, 33.000000)">
+                                <polygon id="矩形" fill="var(--themeColor)" points="0 1.75 3 3.5 3 7 2.13828955e-14 5.25"></polygon>
+                                <polygon id="矩形" fill="var(--themeColor)" opacity="0.300000012" points="0 1.75 3 3.5 6 1.75 3 -6.80011603e-15"></polygon>
+                                <polygon id="矩形备份" fill="var(--themeColor)" opacity="0.600000024" transform="translate(4.500000, 4.375000) scale(-1, 1) translate(-4.500000, -4.375000) " points="3 1.75 6 3.5 6 7 3 5.25"></polygon>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

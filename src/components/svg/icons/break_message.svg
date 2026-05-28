@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>电话备份</title>
+    <g id="0408-消防图标" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="消防故障告警" transform="translate(-1659, -271)" stroke="#B8C2CC" stroke-width="1.2">
+            <g id="信息成功_message-success" transform="translate(1660, 273)">
+                <polygon id="路径" points="7.525 10.2857143 5.95 10.2857143 2.45 12 2.45 10.2857143 0 10.2857143 0 0 14 0 14 3.77142857 14 10.2857143"></polygon>
+                <polyline id="路径" points="2.8 2.74285714 3.85 2.74285714 4.9 2.74285714"></polyline>
+                <polyline id="路径" points="2.8 4.8 4.9 4.8 7 4.8"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
